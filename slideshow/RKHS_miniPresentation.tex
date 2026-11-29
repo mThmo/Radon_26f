@@ -1,0 +1,155 @@
+\documentclass{beamer}
+\usepackage{graphicx}
+\usepackage{amsfonts}
+\usefonttheme[onlymath]{serif}
+
+\title{X-ray reconstruction using RKHS}
+\author{Matthew}
+\institute{EWU}
+\date{2026}
+\usetheme{Madrid}
+
+\begin{document}
+
+\frame{\titlepage}
+%--------------------------------------
+\begin{frame}
+\frametitle{Euclidean projection operator}
+
+Given an orientation $R \in SO(n)$,
+
+$P_R: \mathbb{B}^n \to \mathbb{B}^{n-1}$
+
+\begin{figure}[centering]
+\includegraphics[page=1]{Some_figures/some_figures.pdf}
+\caption{The Euclidean projection ${\bf P}_R$ applied to the vector ${\bf z} \in \mathbb{B}^n$ }
+\end{figure}
+
+$R{\bf z} = [{\bf x} : z]$ for a unique $z \in \mathbb{R}$
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Euclidean projection adjoint operator}
+
+$ P_R^* = P_R^T = R^T \cdot P_I^*$
+
+$ P_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
+
+\begin{figure}[centering]
+\includegraphics[page=2]{Some_figures/some_figures.pdf}
+\caption{The adjoint projection ${\bf P}_R^*$ applied to the vector ${\bf x} \in \mathbb{B}^{n-1}$ }
+\end{figure}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{X-ray projection operator}
+
+\begin{figure}[centering]
+\includegraphics[page=3]{Some_figures/some_figures.pdf}
+\caption{}
+\end{figure}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{X-ray projection adjoint operator}
+
+\begin{figure}[centering]
+\includegraphics[page=4]{Some_figures/some_figures.pdf}
+\caption{}
+\end{figure}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Representer Theorem}
+
+\end{frame}
+%-------------------------------------
+\begin{frame}
+\frametitle{Point-evaluation in a Hilbert space}
+
+\end{frame}
+%-------------------------------------
+\begin{frame}
+\frametitle{Reproducing Kernels}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Moore-Arosnajz Theorem}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Choosing x-ray projection as the generator}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Induced kernel}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Choosing a Gaussian kernel}
+
+\begin{block}{Gaussian Kernel}
+    $K(z_1, z_2) := \exp(-\gamma||z_1 - z_2||^2)$, $z_1, z_2 \in \mathbb{B}^n$ 
+\end{block}
+
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Representer Theorem (again)}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Normal equation without noise or regularization}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Tuning gaussian kernel variance}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Tuning regulariztion constant}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Empirical risk functional with noise and regularization}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Normal equation}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Summary}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Demonstration}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Comparison with ramm-lak FBP}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Comparison with windowed FBP}
+
+\end{frame}
+\end{document}
