@@ -1,14 +1,16 @@
 \documentclass{article}
 \usepackage[active,pdftex,tightpage]{preview}
 \usepackage{tikz}
+\usepackage{tikz-3dplot}
+\usepackage{mathrsfs}
 
 \PreviewEnvironment{tikzpicture}
 
 \begin{document}
 
-
-\begin{tikzpicture}
+%--------------------------------------------------------
 % The euclidean projector P_R
+\begin{tikzpicture}
 \draw (0,0) circle(2);
 \draw (-2, 0) -- (2,0);
 \fill (0,0) circle[radius=1pt];
@@ -21,8 +23,9 @@
 \draw[->, thick, green] (0,0) -- (1.299, 0) node[black] at (-12:1.1) {${\bf x} = {\bf P}_R(\bf{z})$};
 \end{tikzpicture}
 
-\begin{tikzpicture}
+%--------------------------------------------------------
 % The adjoint operator P*_R
+\begin{tikzpicture}
 \draw (0,0) circle(2);
 \draw (-2, 0) -- (2,0);
 \fill (0,0) circle[radius=1pt];
@@ -44,17 +47,84 @@
 \draw[->, thick, green] (0,0) -- (118: 1.333);
 
 \draw[green] (154.49: 2) -- (55.47: 2);
-
 \end{tikzpicture}
 
+%--------------------------------------------------------
+% The x ray projection \mathscr{P}_R(\bf x)
+\tdplotsetmaincoords{45}{0}
+\begin{tikzpicture}[tdplot_main_coords, scale=1.5]
+\begin{scope}[canvas is xy plane at z=0]
+\draw (0,0) circle(2);
+\draw (-2, 0) -- (2,0);
+\fill (0,0) circle[radius=1pt];
+\draw[->, thick, red] (0,0) -- (1.299, 0) node[black, transform shape=false] at (-12:1.1) {${\bf x}$};
 
-\begin{tikzpicture}
+\draw[->, thick, dashed, black] (0,0) -- (1.299, 0.75);
+\draw[->, dotted, black] (0.9797, 0) -- (0.9797, 0.5656);
+\draw[->] (30:1) arc (30:135:1cm) node[midway, font=\small, fill=white, transform shape=false] {$R^{\top}$};
+\draw[->, black] (0,0) -- (-1.06, 1.06);
+
+\draw[->, thick, dashed, black] (0,0) -- (1.299, 1.4);
+\draw[->, dotted, black] (1.18, 0) -- (1.18, 1.272);
+\draw[->] (47.14:1.25) arc (47.14:152.14:1.25cm);
+\draw[->, black] (0,0) -- (152.14: 1.91);
+
+\draw[->, thick, dashed, black] (0,0) -- (1.299, 0.3);
+\draw[->, dotted, black] (0.7794, 0) -- (0.7794, 0.18);
+\draw[->] (13:0.75) arc (13:118:0.75cm);
+\draw[->, black] (0,0) -- (118: 1.333);
+
+\draw[green, dashed] (154.49: 2) -- (55.47: 2)  node[right, yshift= 3pt, black, transform shape= false] {$[{\bf x}: z]$};
+\end{scope}
+
+\coordinate (P1) at ({2*cos(154.49)}, {2*sin(154.49)}, 0);
+\coordinate (P2) at ({2*cos(55.47)},  {2*sin(55.47)},  0);
+
+\draw[dashed, green!70!black, opacity=0.6] (P1) -- ++(0,0,0.2);
+\draw[dashed, green!70!black, opacity=0.6] (P2) -- ++(0,0,0.2);
+
+\draw[green, thick, domain=0:1, samples=80, variable=\t] 
+  plot (
+    {(1-\t)*2*cos(154.49) + \t*2*cos(55.47)}, 
+    {(1-\t)*2*sin(154.49) + \t*2*sin(55.47)}, 
+    {2.5 * (0.2 + 1.2*\t*(1-\t)^1.8 * (1.2 + 0.65*sin(540*\t) + 0.35*cos(900*\t)))}
+  ) node[above right, black, transform shape= false] {$f(s)$};
+ 
+
+\fill[green, opacity=0.12] 
+  (P1) -- 
+  plot[domain=0:1, samples=80, variable=\t] (
+    {(1-\t)*2*cos(154.49) + \t*2*cos(55.47)},
+    {(1-\t)*2*sin(154.49) + \t*2*sin(55.47)},
+    {2.5 * (0.2 + 1.2*\t*(1-\t)^1.8 * (1.2 + 0.65*sin(540*\t) + 0.35*cos(900*\t)))}
+  ) -- 
+  (P2) -- cycle;
+
+\node[green!40!black, font=\small, transform shape=false] at (
+  {0.62*2*cos(154.49) + 0.7*2*cos(55.47)}, 
+  {0.62*2*sin(154.49) + 0.7*2*sin(55.47)}, 
+  0.1
+) {$\mathscr{P}_R({\bf x})$};
+\end{tikzpicture}
     
+%--------------------------------------------------------
+% 
+\begin{tikzpicture}
+  
 \end{tikzpicture}
 
+%--------------------------------------------------------
+% 
 \begin{tikzpicture}
-    
+  
 \end{tikzpicture}
+
+%--------------------------------------------------------
+% 
+\begin{tikzpicture}
+  
+\end{tikzpicture}
+    
 
 
 \end{document} 

@@ -1,6 +1,7 @@
 \documentclass{beamer}
 \usepackage{graphicx}
 \usepackage{amsfonts}
+\usepackage{mathrsfs}
 \usefonttheme[onlymath]{serif}
 
 \title{X-ray reconstruction using RKHS}
@@ -32,7 +33,7 @@ $R{\bf z} = [{\bf x} : z]$ for a unique $z \in \mathbb{R}$
 \begin{frame}
 \frametitle{Euclidean projection adjoint operator}
 
-$ P_R^* = P_R^T = R^T \cdot P_I^*$
+$ P_R^* = P_R^{\top} = R^{\top} \cdot P_I^*$
 
 $ P_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
 
@@ -46,9 +47,15 @@ $ P_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
 \begin{frame}
 \frametitle{X-ray projection operator}
 
+$\mathscr{P}f(R, {\bf x}) =: \mathscr{P}_Rf({\bf x}) = \int_{-\infty}^{\infty} f(R^{\top}[{\bf x} : z]) dz$
+
+If the support is contained in the disk of radius $B$, then
+
+$\qquad \qquad  \; \; = \mathscr{P}_Rf({\bf x}) = \int_{-B}^{B} f(R^{\top}[{\bf x} : z]) dz$
+
 \begin{figure}[centering]
 \includegraphics[page=3]{Some_figures/some_figures.pdf}
-\caption{}
+\caption{X-ray projection $\mathscr{P}_Rf({\bf x})$, where $f$ has compact support. }
 \end{figure}
 
 \end{frame}
@@ -56,20 +63,57 @@ $ P_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
 \begin{frame}
 \frametitle{X-ray projection adjoint operator}
 
-\begin{figure}[centering]
-\includegraphics[page=4]{Some_figures/some_figures.pdf}
-\caption{}
-\end{figure}
+
 
 \end{frame}
 %------------------------------------
 \begin{frame}
+\frametitle{Bounded support, mapping of Schwartz space}
+
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Compatibility}
+
+
+When ${\bf r}_1$ and ${\bf r}_2$ (The axes of rotation for $R_1, R_2$) are parallel, we have
+\begin{block}{Compatibility principle}
+$\mathcal{R}({\bf P}^* _{R_1}) = \mathcal{R}({\bf P}^* _{R_2}) = {\bf r}_1 ^{\perp}$, and \\
+$\mathscr{P}_{R_1}f({\bf x}_1) = \mathscr{P}_{R_2}f({\bf x}_2) $ whenever  ${\bf P}^* _{R_1}({\bf x}_1) = {\bf P}^* _{R_2}({\bf x}_2) \in {\bf r}_1 ^{\perp}$.
+\end{block}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Helgason-Ludwig consistency condition}
+
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+%MAYBE DELETE THIS SLIDE AND JUST DEFINE IT LATER WHEN ITS INTRODUCED
 \frametitle{Representer Theorem}
+
+Before we define a RKHS, a preview of what we're building toward:
+
+\begin{block}{Representer theorem}
+
+\end{block}
 
 \end{frame}
 %-------------------------------------
 \begin{frame}
 \frametitle{Point-evaluation in a Hilbert space}
+
+Given a hilbert space $\mathbb{H}$ of functions defined on the set $E$, 
+
+for each $x \in E$ we could define a point-evaluation operator $L_x$ such that 
+
+$L_x(f) = f(x)$ for all $f \in \mathbb{H}$.
 
 \end{frame}
 %-------------------------------------
@@ -79,7 +123,14 @@ $ P_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
 \end{frame}
 %--------------------------------------
 \begin{frame}
-\frametitle{Moore-Arosnajz Theorem}
+\frametitle{Moore-Aronszajn Theorem}
+
+The definition of a RKHS requires that the any kernel be symmetric positive definite. The Moore-Aronszajn theorem gives the converse:
+
+\begin{block}{Moore-Aronszajn theorem}
+For any symmetric positive definite kernel $K$ on a set $X$, there is a unique hilbert 
+space of functions $f:X \to \mathbb{C}$ for which $K$ is a reproducing kernel.
+\end{block}
 
 \end{frame}
 %--------------------------------------
