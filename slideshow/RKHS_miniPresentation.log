@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.11)  30 NOV 2026 08:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.11)  30 NOV 2026 12:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -689,26 +689,26 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [2
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 42--42
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 47--47
  [][][][]  
  []
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 42.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 47.
 (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 42.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 47.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 42.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 47.
  (C:\Program Files\MiKTeX\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-<Some_figures/some_figures.pdf, id=114, page=1, 115.41219pt x 115.21443pt>
+<Some_figures/some_figures.pdf, id=108, page=1, 115.41219pt x 115.21443pt>
 File: Some_figures/some_figures.pdf Graphic file (type pdf)
 <use Some_figures/some_figures.pdf, page 1>
-Package pdftex.def Info: Some_figures/some_figures.pdf , page1 used on input line 42.
+Package pdftex.def Info: Some_figures/some_figures.pdf , page1 used on input line 47.
 (pdftex.def)             Requested size: 115.4119pt x 115.21414pt.
 
 Overfull \hbox (4.10701pt too wide) has occurred while \output is active
@@ -718,14 +718,14 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [3
 
  <./Some_figures/some_figures.pdf>]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 56--56
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 65--65
  [][][][]  
  []
 
-<Some_figures/some_figures.pdf, id=188, page=2, 115.21443pt x 115.21443pt>
+<Some_figures/some_figures.pdf, id=182, page=2, 115.21443pt x 115.21443pt>
 File: Some_figures/some_figures.pdf Graphic file (type pdf)
 <use Some_figures/some_figures.pdf, page 2>
-Package pdftex.def Info: Some_figures/some_figures.pdf , page2 used on input line 56.
+Package pdftex.def Info: Some_figures/some_figures.pdf , page2 used on input line 65.
 (pdftex.def)             Requested size: 115.21414pt x 115.21414pt.
 
 Overfull \hbox (4.10701pt too wide) has occurred while \output is active
@@ -735,14 +735,14 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [4
 
  <./Some_figures/some_figures.pdf>]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 72--72
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 81--81
  [][][][]  
  []
 
-<Some_figures/some_figures.pdf, id=249, page=3, 232.94528pt x 144.40149pt>
+<Some_figures/some_figures.pdf, id=243, page=3, 232.94528pt x 144.40149pt>
 File: Some_figures/some_figures.pdf Graphic file (type pdf)
 <use Some_figures/some_figures.pdf, page 3>
-Package pdftex.def Info: Some_figures/some_figures.pdf , page3 used on input line 72.
+Package pdftex.def Info: Some_figures/some_figures.pdf , page3 used on input line 81.
 (pdftex.def)             Requested size: 232.9447pt x 144.40112pt.
 
 Overfull \hbox (4.10701pt too wide) has occurred while \output is active
@@ -752,7 +752,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [5
 
  <./Some_figures/some_figures.pdf>]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 80--80
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 89--89
  [][][][]  
  []
 
@@ -764,7 +764,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [6
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 88--88
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 99--99
  [][][][]  
  []
 
@@ -776,7 +776,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [7
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 107--107
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 118--118
  [][][][]  
  []
 
@@ -788,7 +788,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [8
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 119--119
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 123--123
  [][][][]  
  []
 
@@ -800,7 +800,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [9
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 125--125
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 138--138
  [][][][]  
  []
 
@@ -812,7 +812,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [10
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 136--136
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 149--149
  [][][][]  
  []
 
@@ -824,7 +824,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [11
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 159--159
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 172--172
  [][][][]  
  []
 
@@ -836,7 +836,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [12
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 165--165
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 178--178
  [][][][]  
  []
 
@@ -848,7 +848,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [13
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 171--171
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 184--184
  [][][][]  
  []
 
@@ -860,7 +860,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [14
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 178--178
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 191--191
  [][][][]  
  []
 
@@ -872,7 +872,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [15
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 185--185
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 198--198
  [][][][]  
  []
 
@@ -884,7 +884,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [16
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 194--194
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 207--207
  [][][][]  
  []
 
@@ -896,7 +896,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [17
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 200--200
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 213--213
  [][][][]  
  []
 
@@ -908,7 +908,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [18
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 213--213
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 226--226
  [][][][]  
  []
 
@@ -920,7 +920,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [19
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 234--234
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 247--247
  [][][][]  
  []
 
@@ -932,7 +932,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [20
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 238--238
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 251--251
  [][][][]  
  []
 
@@ -944,7 +944,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [21
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 252--252
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 265--265
  [][][][]  
  []
 
@@ -956,7 +956,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [22
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 269--269
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 282--282
  [][][][]  
  []
 
@@ -968,12 +968,12 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [23
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 290--290
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 301--301
  [][][][]  
  []
 
 
-Overfull \vbox (12.06477pt too high) detected at line 290
+Overfull \vbox (0.41563pt too high) detected at line 301
  []
 
 
@@ -984,7 +984,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [24
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 304--304
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 317--317
  [][][][]  
  []
 
@@ -996,7 +996,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [25
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 309--309
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 322--322
  [][][][]  
  []
 
@@ -1008,7 +1008,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [26
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 314--314
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 327--327
  [][][][]  
  []
 
@@ -1020,7 +1020,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [27
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 324--324
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 337--337
  [][][][]  
  []
 
@@ -1032,7 +1032,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [28
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 329--329
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 342--342
  [][][][]  
  []
 
@@ -1044,7 +1044,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [29
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 334--334
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 347--347
  [][][][]  
  []
 
@@ -1056,7 +1056,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [30
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 339--339
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 352--352
  [][][][]  
  []
 
@@ -1068,7 +1068,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [31
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 344--344
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 357--357
  [][][][]  
  []
 
@@ -1080,7 +1080,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [32
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 349--349
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 362--362
  [][][][]  
  []
 
@@ -1092,7 +1092,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [33
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 354--354
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 367--367
  [][][][]  
  []
 
@@ -1104,7 +1104,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [34
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 359--359
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 372--372
  [][][][]  
  []
 
@@ -1116,7 +1116,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [35
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 364--364
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 377--377
  [][][][]  
  []
 
@@ -1128,7 +1128,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [36
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 369--369
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 382--382
  [][][][]  
  []
 
@@ -1140,7 +1140,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [37
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 373--373
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 386--386
  [][][][]  
  []
 
@@ -1152,7 +1152,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [38
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 388--388
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 401--401
  [][][][]  
  []
 
@@ -1164,7 +1164,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [39
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 405--405
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 423--423
  [][][][]  
  []
 
@@ -1176,7 +1176,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [40
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 412--412
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 432--432
  [][][][]  
  []
 
@@ -1188,7 +1188,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [41
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 417--417
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 437--437
  [][][][]  
  []
 
@@ -1200,7 +1200,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [42
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 422--422
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 442--442
  [][][][]  
  []
 
@@ -1212,7 +1212,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [43
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 427--427
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 451--451
  [][][][]  
  []
 
@@ -1224,7 +1224,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [44
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 432--432
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 456--456
  [][][][]  
  []
 
@@ -1236,7 +1236,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [45
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 437--437
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 461--461
  [][][][]  
  []
 
@@ -1248,7 +1248,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [46
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 442--442
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 466--466
  [][][][]  
  []
 
@@ -1260,11 +1260,11 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [47
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 446--446
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 479--479
  [][][][]  
  []
 
-(RKHS_miniPresentation.toc)
+
 Overfull \hbox (4.10701pt too wide) has occurred while \output is active
  [][][][]  
  []
@@ -1272,7 +1272,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [48
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 451--451
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 484--484
  [][][][]  
  []
 
@@ -1284,7 +1284,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [49
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 456--456
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 493--493
  [][][][]  
  []
 
@@ -1294,18 +1294,6 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
  []
 
 [50
-
-]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 461--461
- [][][][]  
- []
-
-
-Overfull \hbox (4.10701pt too wide) has occurred while \output is active
- [][][][]  
- []
-
-[51
 
 ]
 \tf@nav=\write6
@@ -1323,20 +1311,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `RKHS_miniPresentation.out' has not changed.
-(rerunfilecheck)             Checksum: 1CAD6735FE905DCEAE295F288D88AAE0;863.
+(rerunfilecheck)             Checksum: 86E081753155E1ABFE46D24CF2A986C7;747.
  ) 
 Here is how much of TeX's memory you used:
- 22184 strings out of 467865
- 428740 string characters out of 5428347
+ 22174 strings out of 467865
+ 428555 string characters out of 5428347
  808560 words of memory out of 5000000
- 50489 multiletter control sequences out of 15000+600000
- 639331 words of font info for 86 fonts, out of 8000000 for 9000
+ 50484 multiletter control sequences out of 15000+600000
+ 639625 words of font info for 87 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,15n,123p,484b,827s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb>
-Output written on RKHS_miniPresentation.pdf (51 pages, 641738 bytes).
+Output written on RKHS_miniPresentation.pdf (50 pages, 636203 bytes).
 PDF statistics:
- 1760 PDF objects out of 2073 (max. 8388607)
- 107 named destinations out of 1000 (max. 500000)
- 336 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1722 PDF objects out of 1728 (max. 8388607)
+ 104 named destinations out of 1000 (max. 500000)
+ 328 words of extra memory for PDF output out of 10000 (max. 10000000)
 

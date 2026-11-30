@@ -28,37 +28,46 @@
 \begin{frame}
 \frametitle{Euclidean projection}
 
-Given an orientation $R \in SO(n)$,
+Given an orientation $R \in SO(n)$, and any ${\bf z} \in \mathbb{B}^{n}$, define
 
-$P_R: \mathbb{B}^n \to \mathbb{B}^{n-1}$
+${\bf P}_R: \mathbb{B}^n \to \mathbb{B}^{n-1}$
+
+${\bf P}_R({\bf z}) := {\bf x}$, 
+
+where $R{\bf z} = [{\bf x} : z]$ for unique ${\bf x} \in \mathbb{B}^{n-1}$, $z \in \mathbb{R}$
+
+
 
 \begin{figure}[centering]
 \includegraphics[page=1]{Some_figures/some_figures.pdf}
 \caption{The Euclidean projection ${\bf P}_R$ applied to the vector ${\bf z} \in \mathbb{B}^n$ }
 \end{figure}
 
-$R{\bf z} = [{\bf x} : z]$ for a unique $z \in \mathbb{R}$
 
 \end{frame}
 %------------------------------------
 \begin{frame}
 \frametitle{Euclidean projection adjoint operator}
 
-$ P_R^* = P_R^{\top} = R^{\top} \cdot P_I^*$
+$ {\bf P}_R^* = {\bf P}_R^{\top} = R^{\top} \cdot {\bf P}_I^*$
 
-$ P_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
+$ {\bf P}_R^*: \mathbb{B}^{n-1} \to \mathbb{B}^{n}$
 
 \begin{figure}[centering]
 \includegraphics[page=2]{Some_figures/some_figures.pdf}
 \caption{The adjoint projection ${\bf P}_R^*$ applied to the vector ${\bf x} \in \mathbb{B}^{n-1}$ }
 \end{figure}
 
+This operation is multi-valued, with 
+
+$ {\bf P}_R^*({\bf x}) = R^{\top}[{\bf x}: z]$ for any suitable $z$.
+
 \end{frame}
 %------------------------------------
 \begin{frame}
 \frametitle{X-ray projection operator}
 
-$\mathscr{P}f(R, {\bf x}) =: \mathscr{P}_Rf({\bf x}) = \int_{-\infty}^{\infty} f(R^{\top}[{\bf x} : z]) dz$
+$\mathscr{P}f(R, {\bf x}) = \mathscr{P}_Rf({\bf x}) := \int_{-\infty}^{\infty} f(R^{\top}[{\bf x} : z]) dz$
 
 If the support is contained in the disk of radius $B$, then
 
@@ -73,7 +82,7 @@ $\qquad \qquad  \; \; = \mathscr{P}_Rf({\bf x}) = \int_{-B}^{B} f(R^{\top}[{\bf 
 %------------------------------------
 \begin{frame}
 \frametitle{Bounded support, compact support}
-Any function $f$ with bounded support can, with a change of coordinates, be considered to have support contained in the closed unit disk $\mathbb{B}^n$.
+Any function $f$ with compact support can, with a change of coordinates, be considered to have support contained in the closed unit disk $\mathbb{B}^n$.
 
 
 
@@ -81,6 +90,8 @@ Any function $f$ with bounded support can, with a change of coordinates, be cons
 %------------------------------------
 \begin{frame}
 \frametitle{Mapping of Schwartz space}
+
+$\mathscr{P}(\mathcal{S}(\mathbb{R}^n)) \subseteq \mathcal{S}(SO(n) \times \mathbb{R}^{n-1})$.
 
 For a rapidly decreasing function $f \in \mathcal{S}(\mathbb{R}^n) = \{ \}$,
 
@@ -96,31 +107,33 @@ $\mathscr{P}: \mathcal{L}_2(\mathbb{R}^n) \to \mathcal{L}_2(SO(n) \times \mathbb
 If $f$ has compact support or if $f \in \mathcal{S}(\mathbb{R}^n)$, then the dual transform is well-defined:
 
 \begin{align*}
-\mathscr{P}^*\mathscr{P}f(R, {\bf x}) = \mathscr{P}^*g({\bf z}) 
+\mathscr{P}^*(\mathscr{P}f)(R, {\bf x}) = (\mathscr{P}^*g)({\bf z}) 
 &= \int_{(R, {\bf x}) \# {\bf z}} g(R, {\bf x}) d(R, {\bf x}) \\
 &= \int_{(R, {\bf x}) \# {\bf z}} \mathscr{P}_Rf({\bf x}) d(R, {\bf x}),
 \end{align*}
-where $(R, {\bf x}) \# {\bf z}$ denotes $(R, {\bf x}) \cap {\bf z} \neq \emptyset \in \mathbb{R}^n$.
+where $(R, {\bf x}) \# {\bf z}$ denotes $(R, {\bf x}) \cap {\bf z} \neq \emptyset \in \mathbb{R}^n$. 
 
-It is never the case that $\mathscr{P}^* \circ \mathscr{P} = I$.
+(With an abuse of notation "$d(R, x)$".)
 
 \end{frame}
 %------------------------------------
 \begin{frame}
 \frametitle{Sinogram}
-attempting to reconstruct $f$ by simply applying the adjoint operator to a sinogram
-
-\begin{align*}
-(\mathscr{P}^* \circ \mathscr{P}) ({\bf x}) = \mathscr{P}^*(g({\bf z}))
-\end{align*}
-
-results in smearing and artifacts.
 
 \end{frame}
 %------------------------------------
 \begin{frame}
 \frametitle{Simple back projection fails to invert the Radon transform}
-simply applying the adjoint operator to a sinogram 
+
+Attempting to reconstruct $f$ by simply applying the adjoint operator to a sinogram
+
+\begin{align*}
+(\mathscr{P}^* \circ \mathscr{P}) ({\bf x}) = \mathscr{P}^*(g({\bf z}))
+\end{align*}
+
+results in smearing and artifacts. 
+
+In other words, $\mathscr{P}^* \neq \mathscr{P}^{-1}$.
 
 \end{frame}
 %------------------------------------
@@ -269,7 +282,7 @@ a UNIQUE $k_x(\cdot)$ such that $L_x(f) = \langle f, k_x \rangle_{\mathbb{H}}$ f
 \end{frame}
 %--------------------------------------
 \begin{frame}
-\frametitle{Reproducing kernels are symmetric semi-positive definite}
+\frametitle{Reproducing kernels are symmetric and positive definite}
 
 For any ${\bf z}, {\bf y} \in E$,
 \begin{align*} 
@@ -285,21 +298,21 @@ For any $\{c_i\}_{i=1}^n \subset \mathbb{R}$, $\{x_i\}_{i=1}^n$, $d \leq n$,
     &= \biggl \lVert \sum_{i=1}^d c_i k_{x_i} \biggr \rVert_{\mathbb{H}} ^2 \geq 0. \tag{by definition of norm} \\
 \end{align*}
 
-which is the definition of positive definite for kernels.
-
 \end{frame}
 %--------------------------------------
 %--------------------------------------
 \begin{frame}
 \frametitle{Moore-Aronszajn Theorem}
 
-The definition of a RKHS requires that the any kernel be symmetric positive definite. The Moore-Aronszajn theorem gives the converse:
+The definition of a RKHS requires that the any reproducing kernel be symmetric positive definite. The Moore-Aronszajn theorem gives the converse:
 
 \begin{block}{Moore-Aronszajn theorem}
 Given a set $E$, each symmetric positive definite kernel $K$ on $E$ induces a unique RKHS, denoted $\mathbb{H}(K)$.
 \end{block}
 
-(Aronszajn, 1950) contains the proofs for existence and uniqueness of reproducing kernels, and he credits the Moore-Aronszajn theorem to E.H. Moore.
+\vspace*{15pt}
+
+(Aronszajn, 1950) contains proofs for existence and uniqueness of reproducing kernels, and the Moore-Aronszajn theorem, which he credits to E.H. Moore.
 
 \end{frame}
 %--------------------------------------
@@ -376,7 +389,7 @@ Given a set $E$, each symmetric positive definite kernel $K$ on $E$ induces a un
 \frametitle{Photon count noise}
 There are two main sources of noise in CT settings: 
 \begin{enumerate}
-    \item the afformentioned \textbf{Gaussian white noise} $(\epsilon)$, which comes from noise in 
+    \item the aformentioned \textbf{Gaussian white noise} $(\epsilon)$, which comes from noise in 
     the electronic components and is stationary (applied evenly globally)
     \begin{align*} \epsilon_{ij} \sim N(0, \sigma^2) \end{align*}
     \item Poisson-disributed \textbf{Shot noise} comes from quantum effects causing 
@@ -389,22 +402,29 @@ There are two main sources of noise in CT settings:
 %------------------------------------
 \begin{frame}
 \frametitle{}
-
-Denote the recorded attenuation $v_{ij} := \mathscr{P}_{R_i}f^0({\bf x}_j)$.
+Denote the recorded attenuation $\hat{v}_{ij} := \mathscr{P}_{R_i}f^0({\bf x}_j)$.
 
 \begin{align*}  
 \lambda_{ij} &= I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
 1/ \lambda_{ij} &= \frac{e^{v_{ij}}}{I_0} \\
-v_{ij} &= -\log(\frac{\lambda_{ij}}{I_0}) \\
-&\\
-N_{ij} & \sim  \operatorname{Poisson}(I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
-\operatorname{Var}[N_{ij}] &= I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
-&=  
+\hat{v}_{ij} &= -\log(\frac{\lambda_{ij}}{I_0}) \\ 
 \end{align*}
+
+This is the log-likelihood.
+
+This is an estimator for the actual attenuation $v_{ij}$, since $N_{ij}$ is affected by quantum noise. 
+What we seek is $E[N_{ij}]$. 
+
+Also, we know $\operatorname{Var}[N_{ij}] = \lambda_{ij}$.
+
+
+(... something to do with delta method?)
     
 \end{frame}
 %------------------------------------
 \begin{frame}
+\frametitle{}
+
 \begin{align*}
 y_{ij} = \mathscr{P}_{R_i}f^0({\bf x}_j) + \epsilon_{ij} + \lambda_{ij}(N), 
 \end{align*}
@@ -423,6 +443,10 @@ y_{ij} = \mathscr{P}_{R_i}f^0({\bf x}_j) + \epsilon_{ij} + \lambda_{ij}(N),
 %------------------------------------
 \begin{frame}
 \frametitle{Normal Equations}
+
+($A^\dagger Ax = A^\dagger b$)
+
+
 
 \end{frame}
 %------------------------------------
@@ -443,20 +467,30 @@ y_{ij} = \mathscr{P}_{R_i}f^0({\bf x}_j) + \epsilon_{ij} + \lambda_{ij}(N),
 
 %----------------------------------------
 %----------------------------------------
-\section{Further topics}
+
 %------------------------------------
 \begin{frame}
-\frametitle{Tuning paramters in the RKHS framework using ML}
-
+\frametitle{Further topics}
+\begin{itemize}
+    \item Tuning paramters in the RKHS framework using deep learning
+    \item Iterative and deep learning approaches to x-ray reconstruction
+    \item Generalized Radon transform
+\end{itemize}
 \end{frame}
 %------------------------------------
 \begin{frame}
-\frametitle{Iterative and deep learning approaches to x-ray reconstruction}
+\frametitle{Works Cited}
 
 \end{frame}
 %------------------------------------
+%------------------------------------
 \begin{frame}
-\frametitle{Generalized Radon transform}
+\frametitle{}
+
+\centering
+\textbf{\Large{Thank you!}}
 
 \end{frame}
+%------------------------------------
+
 \end{document}
