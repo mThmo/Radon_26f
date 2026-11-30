@@ -99,8 +99,19 @@
 \headcommand {\beamer@framepages {45}{45}}
 \headcommand {\slideentry {3}{0}{9}{46/46}{}{0}}
 \headcommand {\beamer@framepages {46}{46}}
-\headcommand {\beamer@partpages {1}{46}}
-\headcommand {\beamer@subsectionpages {38}{46}}
 \headcommand {\beamer@sectionpages {38}{46}}
-\headcommand {\beamer@documentpages {46}}
-\headcommand {\gdef \inserttotalframenumber {46}}
+\headcommand {\beamer@subsectionpages {38}{46}}
+\headcommand {\sectionentry {4}{Further topics}{47}{Further topics}{0}}
+\headcommand {\slideentry {4}{0}{1}{47/47}{}{0}}
+\headcommand {\beamer@framepages {47}{47}}
+\headcommand {\slideentry {4}{0}{2}{48/48}{}{0}}
+\headcommand {\beamer@framepages {48}{48}}
+\headcommand {\slideentry {4}{0}{3}{49/49}{}{0}}
+\headcommand {\beamer@framepages {49}{49}}
+\headcommand {\slideentry {4}{0}{4}{50/50}{}{0}}
+\headcommand {\beamer@framepages {50}{50}}
+\headcommand {\beamer@partpages {1}{50}}
+\headcommand {\beamer@subsectionpages {47}{50}}
+\headcommand {\beamer@sectionpages {47}{50}}
+\headcommand {\beamer@documentpages {50}}
+\headcommand {\gdef \inserttotalframenumber {50}}

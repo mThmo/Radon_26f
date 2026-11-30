@@ -215,7 +215,7 @@ $\mathscr{P}_{R_1}f({\bf x}_1) = \mathscr{P}_{R_2}f({\bf x}_2) $ whenever  ${\bf
 \begin{frame}
 \frametitle{}
 
-\begin{block}{Helgason-Ludwig consistency condition (Yun \& Parentos, Theorem 2.9)}
+\begin{block}{Helgason-Ludwig consistency (Yun \& Panaretos, Theorem 2.9)}
 For $g \in (SO(n) \times \mathbb{B}^{n-1})$, there exists an $f \in \mathcal{S}(\mathbb{B}^n)$ 
 such that $g = \mathscr{P}f$ if and only if the following hold:
 \begin{itemize}
@@ -225,7 +225,7 @@ such that $g = \mathscr{P}f$ if and only if the following hold:
     of degree $l$, independent on $R \in SO(n)$, such that \begin{align*}
     \int_{}^{} ({\bf x}^\top {\bf y})^l g(R, {\bf x}) d{\bf x} = q_l({\bf P}_R ^* ({\bf y})),
     \end{align*}
-    for some ${\bf y} \in \mathbb{R}^n$
+    for all ${\bf y} \in \mathbb{R}^n$
 \end{itemize} 
 \end{block}
 
@@ -237,18 +237,6 @@ such that $g = \mathscr{P}f$ if and only if the following hold:
 %------------------------------------
 \section{Reproducing Kernel Hilbert Space (RKHS) framework}
 %------------------------------------
-\begin{frame}
-%MAYBE DELETE THIS SLIDE AND JUST DEFINE IT LATER WHEN ITS INTRODUCED
-\frametitle{Representer Theorem}
-
-Before we define a RKHS, a preview of what we're building toward:
-
-\begin{block}{Representer theorem}
-
-\end{block}
-
-\end{frame}
-%-------------------------------------
 \begin{frame}
 \frametitle{Point-evaluation in a Hilbert space}
 
@@ -266,7 +254,7 @@ a UNIQUE $k_x(\cdot)$ such that $L_x(f) = \langle f, k_x \rangle_{\mathbb{H}}$ f
 \begin{frame}
 \frametitle{Reproducing Kernels}
 
-\begin{block}{Definition of RKHS (Yun \& Parentos, Definition 3.1)}
+\begin{block}{Definition of RKHS (Yun \& Panaretos, Definition 3.1)}
     Let $\mathbb{H}$ be a Hilbert space of real-valued functions defined on the set $E$. 
     A bivariate function $K: E \times E \to \mathbb{R}$ is called a \textbf{reproducing kernel} for $\mathbb{H}$
     if the following hold: 
@@ -281,7 +269,7 @@ a UNIQUE $k_x(\cdot)$ such that $L_x(f) = \langle f, k_x \rangle_{\mathbb{H}}$ f
 \end{frame}
 %--------------------------------------
 \begin{frame}
-\frametitle{Reproducing kernels are symmetric and positive definite}
+\frametitle{Reproducing kernels are symmetric semi-positive definite}
 
 For any ${\bf z}, {\bf y} \in E$,
 \begin{align*} 
@@ -336,12 +324,17 @@ Given a set $E$, each symmetric positive definite kernel $K$ on $E$ induces a un
 \end{frame}
 %--------------------------------------
 \begin{frame}
-\frametitle{Representer Theorem (again)}
+\frametitle{Representer Theorem}
 
 \end{frame}
 %--------------------------------------
 \begin{frame}
-\frametitle{Normal equation without noise or regularization}
+\frametitle{Gram matrix}
+
+\end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Cross-validation}
 
 \end{frame}
 %--------------------------------------
@@ -428,6 +421,25 @@ y_{ij} = \mathscr{P}_{R_i}f^0({\bf x}_j) + \epsilon_{ij} + \lambda_{ij}(N),
 %--------------------------------------
 \begin{frame}
 \frametitle{Comparison with windowed FBP}
+
+\end{frame}
+
+%----------------------------------------
+%----------------------------------------
+\section{Further topics}
+%------------------------------------
+\begin{frame}
+\frametitle{Tuning paramters in the RKHS framework using ML}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Iterative and deep learning approaches to x-ray reconstruction}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Generalized Radon transform}
 
 \end{frame}
 \end{document}
