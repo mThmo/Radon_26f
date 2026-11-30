@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795981926.10367 "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/slideshow/Some_figures/some_figures.tex" "some_figures.pdf" "some_figures" 1795981927.83762 0
+["pdflatex"] 1795999389.29562 "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/slideshow/Some_figures/some_figures.tex" "some_figures.pdf" "some_figures" 1795999391.13911 0
   "C:/Program Files/MiKTeX/fonts/tfm/public/cm/cmbx10.tfm" 1136765053 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/cm/cmbx5.tfm" 1136765053 1332 f817c21a1ba54560425663374f1b651a ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/cm/cmbx6.tfm" 1136765053 1344 8a0be4fe4d376203000810ad4dc81558 ""
@@ -21,6 +21,7 @@
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1247596667 32734 69e00a6b65cedb993666e42eedb3d48f ""
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb" 1247596666 33993 9b89b85fd2d9df0482bd47194d1d3bf3 ""
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb" 1247596667 32587 65067f817f408bc71a7312f3d9828a9b ""
+  "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb" 1247596666 32716 08e384dc442464e7285e891af9f45947 ""
   "C:/Program Files/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb" 893413860 16077 4737ac34f0fb5608550f3780a0202c22 ""
   "C:/Program Files/MiKTeX/tex/context/base/mkii/supp-pdf.mkii" 1580390158 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcore.code.tex" 1756451144 1016 1c2b89187d12a2768764b83b4945667c ""
@@ -115,9 +116,9 @@
   "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs5.tfm" 1765459921 684 3a51bd4fd9600428d5264cf25f04bb9a ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs7.tfm" 1765459923 692 1b6510779f0f05e9cbf03e0f6c8361e6 ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1770849994 13323860 9a918e9d000cbbaf03420821dee02d5e ""
-  "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/slideshow/Some_figures/some_figures.tex" 1795981923 4690 17a8d64eccbfe7cb823c93186d17f054 ""
-  "some_figures.aux" 1795981927 32 77e0dffd05b653a64f0caf3eb9bb454a "pdflatex"
-  "some_figures.tex" 1795981923 4690 17a8d64eccbfe7cb823c93186d17f054 ""
+  "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/slideshow/Some_figures/some_figures.tex" 1795999388 4803 8359f648c7e0db95ff530694d6a2ff64 ""
+  "some_figures.aux" 1795999390 32 77e0dffd05b653a64f0caf3eb9bb454a "pdflatex"
+  "some_figures.tex" 1795999388 4803 8359f648c7e0db95ff530694d6a2ff64 ""
   (generated)
   "some_figures.aux"
   "some_figures.log"

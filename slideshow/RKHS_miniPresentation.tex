@@ -4,18 +4,29 @@
 \usepackage{mathrsfs}
 \usefonttheme[onlymath]{serif}
 
-\title{X-ray reconstruction using RKHS}
+\title{Tomographic X-ray reconstruction using RKHS}
 \author{Matthew}
 \institute{EWU}
 \date{2026}
 \usetheme{Madrid}
 
+\AtBeginSection[]
+{
+  \begin{frame}
+    \frametitle{Table of Contents}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+
 \begin{document}
 
 \frame{\titlepage}
+
+\section{Filtered Back Projection}
+
 %--------------------------------------
 \begin{frame}
-\frametitle{Euclidean projection operator}
+\frametitle{Euclidean projection}
 
 Given an orientation $R \in SO(n)$,
 
@@ -61,15 +72,129 @@ $\qquad \qquad  \; \; = \mathscr{P}_Rf({\bf x}) = \int_{-B}^{B} f(R^{\top}[{\bf 
 \end{frame}
 %------------------------------------
 \begin{frame}
-\frametitle{X-ray projection adjoint operator}
+\frametitle{Bounded support, compact support}
+Any function $f$ with bounded support can, with a change of coordinates, be considered to have support contained in the closed unit disk $\mathbb{B}^n$.
 
 
 
 \end{frame}
 %------------------------------------
 \begin{frame}
-\frametitle{Bounded support, mapping of Schwartz space}
+\frametitle{Mapping of Schwartz space}
 
+For a rapidly decreasing function $f \in \mathcal{S}(\mathbb{R}^n) = \{ \}$,
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{X-ray projection adjoint operator}
+
+In the $\mathcal{L}_2$ framework for the X-ray transform, 
+$\mathscr{P}: \mathcal{L}_2(\mathbb{R}^n) \to \mathcal{L}_2(SO(n) \times \mathbb{R}^{n-1})$,
+
+If $f$ has compact support or if $f \in \mathcal{S}(\mathbb{R}^n)$, then the dual transform is well-defined:
+
+\begin{align*}
+\mathscr{P}^*\mathscr{P}f(R, {\bf x}) = \mathscr{P}^*g({\bf z}) 
+&= \int_{(R, {\bf x}) \# {\bf z}} g(R, {\bf x}) d(R, {\bf x}) \\
+&= \int_{(R, {\bf x}) \# {\bf z}} \mathscr{P}_Rf({\bf x}) d(R, {\bf x}),
+\end{align*}
+where $(R, {\bf x}) \# {\bf z}$ denotes $(R, {\bf x}) \cap {\bf z} \neq \emptyset \in \mathbb{R}^n$.
+
+It is never the case that $\mathscr{P}^* \circ \mathscr{P} = I$.
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Sinogram}
+attempting to reconstruct $f$ by simply applying the adjoint operator to a sinogram
+
+\begin{align*}
+(\mathscr{P}^* \circ \mathscr{P}) ({\bf x}) = \mathscr{P}^*(g({\bf z}))
+\end{align*}
+
+results in smearing and artifacts.
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Simple back projection fails to invert the Radon transform}
+simply applying the adjoint operator to a sinogram 
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Ludwig's inversion formula}
+
+%(for the two dimensional case,)
+\begin{align*}
+f({\bf x}) = \mathscr{P}^{-1}\mathscr{P}f({\bf x}) 
+= \frac{1}{\pi} \int_{0}^{\pi} \frac{1}{2 \pi} \int_{-\infty}^{\infty} \frac{(\partial / \partial p)(\mathscr{P}f)(p, \alpha)}{x \cos \alpha + y \sin \alpha - p}dp d\alpha
+\end{align*}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Inversion in terms of a chosen basis function}
+%MUCH MORE CAN BE SAID
+
+Due to (Nievergelt, ) there is an elementary inversion technique which only uses calculus. 
+Finding the transfer function (convolutional kernel) $G$ which corresponds to the desired basis function $g$ 
+involves a Hilbert transform and follows from Ludwig's inversion formula:
+
+For any radial function $g$,
+\begin{align*}
+G = \bigl( \mathscr{H} \circ \frac{\partial}{\partial p} \circ \mathscr{P} \bigr) g
+\end{align*}
+
+such that 
+
+%(for the two dimensional case,)
+\begin{align*}
+f(x,y) = \lim_{c \to 0} \frac{1}{\pi} \int_{0}^{\pi} \int_{-\infty}^{\infty} \mathscr{P}f(p - x \cos \alpha - y\sin \alpha, \alpha) G_c(p) dp d\alpha
+\end{align*}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Approximations of the identity, examples of basis functions}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Fourier Slice Theorem}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Filtered Back Projection}
+
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Windowed ramp filter}
+
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Discretization artifacts}
+
+In practice, conventional approaches to FBP require a discretization of the sinogram input, 
+and also a discrete implementation of the fourier transform (usually FFT.)
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Sampling, Nyquist condition}
 
 
 \end{frame}
@@ -79,7 +204,7 @@ $\qquad \qquad  \; \; = \mathscr{P}_Rf({\bf x}) = \int_{-B}^{B} f(R^{\top}[{\bf 
 
 
 When ${\bf r}_1$ and ${\bf r}_2$ (The axes of rotation for $R_1, R_2$) are parallel, we have
-\begin{block}{Compatibility principle}
+\begin{block}{Compatibility}
 $\mathcal{R}({\bf P}^* _{R_1}) = \mathcal{R}({\bf P}^* _{R_2}) = {\bf r}_1 ^{\perp}$, and \\
 $\mathscr{P}_{R_1}f({\bf x}_1) = \mathscr{P}_{R_2}f({\bf x}_2) $ whenever  ${\bf P}^* _{R_1}({\bf x}_1) = {\bf P}^* _{R_2}({\bf x}_2) \in {\bf r}_1 ^{\perp}$.
 \end{block}
@@ -88,11 +213,29 @@ $\mathscr{P}_{R_1}f({\bf x}_1) = \mathscr{P}_{R_2}f({\bf x}_2) $ whenever  ${\bf
 \end{frame}
 %------------------------------------
 \begin{frame}
-\frametitle{Helgason-Ludwig consistency condition}
+\frametitle{}
+
+\begin{block}{Helgason-Ludwig consistency condition (Yun \& Parentos, Theorem 2.9)}
+For $g \in (SO(n) \times \mathbb{B}^{n-1})$, there exists an $f \in \mathcal{S}(\mathbb{B}^n)$ 
+such that $g = \mathscr{P}f$ if and only if the following hold:
+\begin{itemize}
+    \item \textbf{Compatability condition:} If $R_1 \sim R_2 \in SO(n)$ and  $\bf{P}^*_{R_1}f({\bf x}_1) = \bf{P}^*_{R_2}f({\bf x}_2)$,
+    then $g(R_1, {\bf x}_1) = g(R_2, {\bf x}_2)$.
+    \item \textbf{Moment condition:} for any $l \in \mathbb{Z}^+$, there exists some homogoeneous polynomial $q_l \in \mathcal{P}_l(\mathbb{R}^n)$
+    of degree $l$, independent on $R \in SO(n)$, such that \begin{align*}
+    \int_{}^{} ({\bf x}^\top {\bf y})^l g(R, {\bf x}) d{\bf x} = q_l({\bf P}_R ^* ({\bf y})),
+    \end{align*}
+    for some ${\bf y} \in \mathbb{R}^n$
+\end{itemize} 
+\end{block}
 
 
 
 \end{frame}
+
+%------------------------------------
+%------------------------------------
+\section{Reproducing Kernel Hilbert Space (RKHS) framework}
 %------------------------------------
 \begin{frame}
 %MAYBE DELETE THIS SLIDE AND JUST DEFINE IT LATER WHEN ITS INTRODUCED
@@ -115,12 +258,49 @@ for each $x \in E$ we could define a point-evaluation operator $L_x$ such that
 
 $L_x(f) = f(x)$ for all $f \in \mathbb{H}$.
 
+(... $L_x$ is a bounded linear functional and so by the Riesz representation theorem there exists 
+a UNIQUE $k_x(\cdot)$ such that $L_x(f) = \langle f, k_x \rangle_{\mathbb{H}}$ for all $f \in \mathbb{H}$.)
+
 \end{frame}
 %-------------------------------------
 \begin{frame}
 \frametitle{Reproducing Kernels}
 
+\begin{block}{Definition of RKHS (Yun \& Parentos, Definition 3.1)}
+    Let $\mathbb{H}$ be a Hilbert space of real-valued functions defined on the set $E$. 
+    A bivariate function $K: E \times E \to \mathbb{R}$ is called a \textbf{reproducing kernel} for $\mathbb{H}$
+    if the following hold: 
+    \begin{enumerate}
+        \item for any $z \in E$, a generator $k_{{\bf z}}(\cdot) := K(\cdot, {\bf z})$ at ${\bf z} \in E$ belongs to $\mathbb{H}$.
+        \item $K$ satisfies the reproducing property: for any $f \in \mathbb{H}$, point evaluation is given by 
+        $f(z) = \langle f , k_{{\bf z}} \rangle_{\mathbb{H}}$.
+    \end{enumerate}
+    A Hilbert space equipped with a reproducing kernel is called an RKHS.
+\end{block}
+
 \end{frame}
+%--------------------------------------
+\begin{frame}
+\frametitle{Reproducing kernels are symmetric and positive definite}
+
+For any ${\bf z}, {\bf y} \in E$,
+\begin{align*} 
+    K({\bf z}, {\bf y}) = k_{\bf y}({\bf z}) &= \langle k_{\bf y} , k_{\bf z} \rangle _{\mathbb{H}} \\
+    &= \langle k_{\bf z} , k_{\bf y} \rangle _{\mathbb{H}} \tag{by symmetry of inner product} \\
+    &= K({\bf y}, {\bf z}).
+\end{align*}
+
+For any $\{c_i\}_{i=1}^n \subset \mathbb{R}$, $\{x_i\}_{i=1}^n$, $d \leq n$, 
+\begin{align*}
+    \sum_{i=1}^d \sum_{j=1}^d c_i c_j K(x_i, x_j) &= \sum_{i=1}^d \sum_{j=1}^d c_i c_j \langle k_{x_i}, k_{x_j} \rangle_{\mathbb{H}} \\
+    &= \biggl \langle \sum_{i=1}^d c_i k_{x_i} , \sum_{j=1}^d c_j k_{x_j} \biggr \rangle_{\mathbb{H}} \tag{by linearity of $\langle \cdot , \cdot \rangle _{\mathbb{H}}$} \\
+    &= \biggl \lVert \sum_{i=1}^d c_i k_{x_i} \biggr \rVert_{\mathbb{H}} ^2 \geq 0. \tag{by definition of norm} \\
+\end{align*}
+
+which is the definition of positive definite for kernels.
+
+\end{frame}
+%--------------------------------------
 %--------------------------------------
 \begin{frame}
 \frametitle{Moore-Aronszajn Theorem}
@@ -128,9 +308,10 @@ $L_x(f) = f(x)$ for all $f \in \mathbb{H}$.
 The definition of a RKHS requires that the any kernel be symmetric positive definite. The Moore-Aronszajn theorem gives the converse:
 
 \begin{block}{Moore-Aronszajn theorem}
-For any symmetric positive definite kernel $K$ on a set $X$, there is a unique hilbert 
-space of functions $f:X \to \mathbb{C}$ for which $K$ is a reproducing kernel.
+Given a set $E$, each symmetric positive definite kernel $K$ on $E$ induces a unique RKHS, denoted $\mathbb{H}(K)$.
 \end{block}
+
+(Aronszajn, 1950) contains the proofs for existence and uniqueness of reproducing kernels, and he credits the Moore-Aronszajn theorem to E.H. Moore.
 
 \end{frame}
 %--------------------------------------
@@ -193,7 +374,53 @@ space of functions $f:X \to \mathbb{C}$ for which $K$ is a reproducing kernel.
 \frametitle{Demonstration}
 
 \end{frame}
+
 %--------------------------------------
+%------------------------------------
+\section{Including shot noise (photon count noise)}
+%------------------------------------
+\begin{frame}
+\frametitle{Photon count noise}
+There are two main sources of noise in CT settings: 
+\begin{enumerate}
+    \item the afformentioned \textbf{Gaussian white noise} $(\epsilon)$, which comes from noise in 
+    the electronic components and is stationary (applied evenly globally)
+    \begin{align*} \epsilon_{ij} \sim N(0, \sigma^2) \end{align*}
+    \item Poisson-disributed \textbf{Shot noise} $(\lambda)$, which comes from quantum effects causing 
+    the photon counts at each detector to vary from expectation. The paramater of the distribution from which the photon
+    counts are selected varies with expected photon count, so the shot noise is nonstationary (paramater varies between projections).
+    \begin{align*} \lambda_{ij} \sim \operatorname{Poisson}(\sqrt{N_{ij}}, \sqrt{N_{ij}}), \end{align*}
+    where $N_{ij} \propto \frac{I_0}{\mathscr{P}_{R_i}f^0({\bf x}_j)}$.
+\end{enumerate}
+\end{frame}
+%------------------------------------
+\begin{frame}
+\begin{align*}
+y_{ij} = \mathscr{P}_{R_i}f^0({\bf x}_j) + \epsilon_{ij} + \lambda_{ij}(N), 
+\end{align*}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Empirical risk functional}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Penalized Maximum Likelihood Estimator}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Normal Equations}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Demonstration}
+
+\end{frame}
+%------------------------------------
 \begin{frame}
 \frametitle{Comparison with ramm-lak FBP}
 

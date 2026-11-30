@@ -60,7 +60,7 @@
 \draw[->, thick, red] (0,0) -- (1.299, 0) node[black, transform shape=false] at (-12:1.1) {${\bf x}$};
 
 \draw[->, thick, dashed, black] (0,0) -- (1.299, 0.75);
-\draw[->, dotted, black] (0.9797, 0) -- (0.9797, 0.5656);
+\draw[->, dotted, black] (0.9797, 0) -- (0.9797, 0.5656) node[right, xshift= 6pt, black, transform shape= false] {$[{\bf x}: z]$};
 \draw[->] (30:1) arc (30:135:1cm) node[midway, font=\small, fill=white, transform shape=false] {$R^{\top}$};
 \draw[->, black] (0,0) -- (-1.06, 1.06);
 
@@ -74,7 +74,7 @@
 \draw[->] (13:0.75) arc (13:118:0.75cm);
 \draw[->, black] (0,0) -- (118: 1.333);
 
-\draw[green, dashed] (154.49: 2) -- (55.47: 2)  node[right, yshift= 3pt, black, transform shape= false] {$[{\bf x}: z]$};
+\draw[green, dashed] node[left, yshift= 3pt, black, transform shape= false] at (154.5:2) {$R^{\top}[{\bf x}: z]$} (154.49: 2) -- (55.47: 2) ;
 \end{scope}
 
 \coordinate (P1) at ({2*cos(154.49)}, {2*sin(154.49)}, 0);
@@ -88,7 +88,7 @@
     {(1-\t)*2*cos(154.49) + \t*2*cos(55.47)}, 
     {(1-\t)*2*sin(154.49) + \t*2*sin(55.47)}, 
     {2.5 * (0.2 + 1.2*\t*(1-\t)^1.8 * (1.2 + 0.65*sin(540*\t) + 0.35*cos(900*\t)))}
-  ) node[above right, black, transform shape= false] {$f(s)$};
+  ) node[above right, black, transform shape= false] {$f(R^{\top}[{\bf x}: z])$};
  
 
 \fill[green, opacity=0.12] 
@@ -104,7 +104,7 @@
   {0.62*2*cos(154.49) + 0.7*2*cos(55.47)}, 
   {0.62*2*sin(154.49) + 0.7*2*sin(55.47)}, 
   0.1
-) {$\mathscr{P}_R({\bf x})$};
+) {$\mathscr{P}_Rf({\bf x})$};
 \end{tikzpicture}
     
 %--------------------------------------------------------

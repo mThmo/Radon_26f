@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.11)  29 NOV 2026 12:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.11)  29 NOV 2026 21:38
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -570,24 +570,24 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 ) (RKHS_miniPresentation.aux)
 \openout1 = `RKHS_miniPresentation.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 13.
-LaTeX Font Info:    ... okay on input line 13.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -642,7 +642,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 13.
+Package hyperref Info: Link coloring OFF on input line 21.
  (RKHS_miniPresentation.out) (RKHS_miniPresentation.out)
 \@outlinefile=\write5
 \openout5 = `RKHS_miniPresentation.out'.
@@ -659,85 +659,593 @@ Dictionary: translator-months-dictionary, Language: English
 Dictionary: translator-numbers-dictionary, Language: English 
 ) (C:\Program Files\MiKTeX\tex/latex/translator\translator-theorem-dictionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
-) (RKHS_miniPresentation.nav) [1
+) (RKHS_miniPresentation.nav)
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 21--21
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 23--23
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[1
 
 {C:/Users/Administrator/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 31.
- (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 25--25
+ [][][][]  
+ []
+
+(RKHS_miniPresentation.toc)
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[2
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 42--42
+ [][][][]  
+ []
+
+LaTeX Font Info:    Trying to load font information for U+msa on input line 42.
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 31.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 42.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 31.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 42.
  (C:\Program Files\MiKTeX\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-<Some_figures/some_figures.pdf, id=59, page=1, 115.41219pt x 115.21443pt>
+<Some_figures/some_figures.pdf, id=108, page=1, 115.41219pt x 115.21443pt>
 File: Some_figures/some_figures.pdf Graphic file (type pdf)
 <use Some_figures/some_figures.pdf, page 1>
-Package pdftex.def Info: Some_figures/some_figures.pdf , page1 used on input line 31.
+Package pdftex.def Info: Some_figures/some_figures.pdf , page1 used on input line 42.
 (pdftex.def)             Requested size: 115.4119pt x 115.21414pt.
- [2
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[3
 
  <./Some_figures/some_figures.pdf>]
-<Some_figures/some_figures.pdf, id=133, page=2, 115.21443pt x 115.21443pt>
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 56--56
+ [][][][]  
+ []
+
+<Some_figures/some_figures.pdf, id=182, page=2, 115.21443pt x 115.21443pt>
 File: Some_figures/some_figures.pdf Graphic file (type pdf)
 <use Some_figures/some_figures.pdf, page 2>
-Package pdftex.def Info: Some_figures/some_figures.pdf , page2 used on input line 45.
+Package pdftex.def Info: Some_figures/some_figures.pdf , page2 used on input line 56.
 (pdftex.def)             Requested size: 115.21414pt x 115.21414pt.
- [3
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[4
 
  <./Some_figures/some_figures.pdf>]
-<Some_figures/some_figures.pdf, id=194, page=3, 172.09395pt x 143.41179pt>
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 72--72
+ [][][][]  
+ []
+
+<Some_figures/some_figures.pdf, id=243, page=3, 232.94528pt x 144.40149pt>
 File: Some_figures/some_figures.pdf Graphic file (type pdf)
 <use Some_figures/some_figures.pdf, page 3>
-Package pdftex.def Info: Some_figures/some_figures.pdf , page3 used on input line 61.
-(pdftex.def)             Requested size: 172.0935pt x 143.41144pt.
- [4
+Package pdftex.def Info: Some_figures/some_figures.pdf , page3 used on input line 72.
+(pdftex.def)             Requested size: 232.9447pt x 144.40112pt.
 
- <./Some_figures/some_figures.pdf>] [5
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
 
-] [6
+[5
 
-] [7
+ <./Some_figures/some_figures.pdf>]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 80--80
+ [][][][]  
+ []
 
-] [8
 
-] [9
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
 
-] [10
+[6
 
-] [11
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 88--88
+ [][][][]  
+ []
 
-] [12
 
-] [13
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
 
-] [14
+[7
 
-] [15
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 107--107
+ [][][][]  
+ []
 
-] [16
 
-] [17
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
 
-] [18
+[8
 
-] [19
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 119--119
+ [][][][]  
+ []
 
-] [20
 
-] [21
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
 
-] [22
+[9
 
-] [23
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 125--125
+ [][][][]  
+ []
 
-] [24
 
-] [25
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[10
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 136--136
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[11
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 159--159
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[12
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 165--165
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[13
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 171--171
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[14
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 178--178
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[15
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 185--185
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[16
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 194--194
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[17
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 200--200
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[18
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 213--213
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[19
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 234--234
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[20
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 238--238
+ [][][][]  
+ []
+
+(RKHS_miniPresentation.toc)
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[21
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 250--250
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[22
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 264--264
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[23
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 281--281
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[24
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 302--302
+ [][][][]  
+ []
+
+
+Overfull \vbox (12.06477pt too high) detected at line 302
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[25
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 316--316
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[26
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 321--321
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[27
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 326--326
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[28
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 336--336
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[29
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 341--341
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[30
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 346--346
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[31
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 351--351
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[32
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 356--356
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[33
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 361--361
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[34
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 366--366
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[35
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 371--371
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[36
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 376--376
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[37
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 380--380
+ [][][][]  
+ []
+
+(RKHS_miniPresentation.toc)
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[38
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 395--395
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[39
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 402--402
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[40
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 407--407
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[41
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 412--412
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[42
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 417--417
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[43
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 422--422
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[44
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 427--427
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[45
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 432--432
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[46
 
 ]
 \tf@nav=\write6
@@ -755,20 +1263,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `RKHS_miniPresentation.out' has not changed.
-(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+(rerunfilecheck)             Checksum: 86E081753155E1ABFE46D24CF2A986C7;747.
  ) 
 Here is how much of TeX's memory you used:
- 21919 strings out of 467865
- 423295 string characters out of 5428347
- 802401 words of memory out of 5000000
- 50289 multiletter control sequences out of 15000+600000
- 639037 words of font info for 85 fonts, out of 8000000 for 9000
+ 22163 strings out of 467865
+ 428651 string characters out of 5428347
+ 808560 words of memory out of 5000000
+ 50481 multiletter control sequences out of 15000+600000
+ 639331 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,15n,123p,484b,605s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb>
-Output written on RKHS_miniPresentation.pdf (25 pages, 407767 bytes).
+ 128i,15n,123p,484b,827s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb>
+Output written on RKHS_miniPresentation.pdf (46 pages, 612645 bytes).
 PDF statistics:
- 966 PDF objects out of 1000 (max. 8388607)
- 51 named destinations out of 1000 (max. 500000)
- 244 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1623 PDF objects out of 1728 (max. 8388607)
+ 96 named destinations out of 1000 (max. 500000)
+ 364 words of extra memory for PDF output out of 10000 (max. 10000000)
 
