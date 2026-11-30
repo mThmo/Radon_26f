@@ -379,12 +379,29 @@ There are two main sources of noise in CT settings:
     \item the afformentioned \textbf{Gaussian white noise} $(\epsilon)$, which comes from noise in 
     the electronic components and is stationary (applied evenly globally)
     \begin{align*} \epsilon_{ij} \sim N(0, \sigma^2) \end{align*}
-    \item Poisson-disributed \textbf{Shot noise} $(\lambda)$, which comes from quantum effects causing 
-    the photon counts at each detector to vary from expectation. The paramater of the distribution from which the photon
-    counts are selected varies with expected photon count, so the shot noise is nonstationary (paramater varies between projections).
-    \begin{align*} \lambda_{ij} \sim \operatorname{Poisson}(\sqrt{N_{ij}}, \sqrt{N_{ij}}), \end{align*}
-    where $N_{ij} \propto \frac{I_0}{\mathscr{P}_{R_i}f^0({\bf x}_j)}$.
+    \item Poisson-disributed \textbf{Shot noise} comes from quantum effects causing 
+    the photon counts $(N)$ at each detector to vary from expectation. The paramater $(\lambda)$ of the distribution from which the photon
+    counts are selected varies with expected photon count $(\lambda)$, so the shot noise is nonstationary (varies between projections).
+    \begin{align*}  N_{ij} \sim \operatorname{Poisson}(\lambda_{ij}). \end{align*}
+    By Beer's law, $\lambda_{ij} = I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)})$.
 \end{enumerate}
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{}
+
+Denote the recorded attenuation $v_{ij} := \mathscr{P}_{R_i}f^0({\bf x}_j)$.
+
+\begin{align*}  
+\lambda_{ij} &= I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
+1/ \lambda_{ij} &= \frac{e^{v_{ij}}}{I_0} \\
+v_{ij} &= -\log(\frac{\lambda_{ij}}{I_0}) \\
+&\\
+N_{ij} & \sim  \operatorname{Poisson}(I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
+\operatorname{Var}[N_{ij}] &= I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
+&=  
+\end{align*}
+    
 \end{frame}
 %------------------------------------
 \begin{frame}

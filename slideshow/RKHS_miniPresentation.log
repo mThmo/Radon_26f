@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.11)  29 NOV 2026 22:46
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.11)  30 NOV 2026 08:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1164,7 +1164,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [39
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 395--395
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 405--405
  [][][][]  
  []
 
@@ -1176,7 +1176,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [40
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 400--400
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 412--412
  [][][][]  
  []
 
@@ -1188,7 +1188,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [41
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 405--405
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 417--417
  [][][][]  
  []
 
@@ -1200,7 +1200,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [42
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 410--410
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 422--422
  [][][][]  
  []
 
@@ -1212,7 +1212,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [43
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 415--415
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 427--427
  [][][][]  
  []
 
@@ -1224,7 +1224,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [44
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 420--420
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 432--432
  [][][][]  
  []
 
@@ -1236,7 +1236,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [45
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 425--425
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 437--437
  [][][][]  
  []
 
@@ -1248,7 +1248,19 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [46
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 429--429
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 442--442
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[47
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 446--446
  [][][][]  
  []
 
@@ -1257,22 +1269,10 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
  [][][][]  
  []
 
-[47
-
-]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 434--434
- [][][][]  
- []
-
-
-Overfull \hbox (4.10701pt too wide) has occurred while \output is active
- [][][][]  
- []
-
 [48
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 439--439
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 451--451
  [][][][]  
  []
 
@@ -1284,7 +1284,7 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
 [49
 
 ]
-Overfull \hbox (4.10701pt too wide) in paragraph at lines 444--444
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 456--456
  [][][][]  
  []
 
@@ -1294,6 +1294,18 @@ Overfull \hbox (4.10701pt too wide) has occurred while \output is active
  []
 
 [50
+
+]
+Overfull \hbox (4.10701pt too wide) in paragraph at lines 461--461
+ [][][][]  
+ []
+
+
+Overfull \hbox (4.10701pt too wide) has occurred while \output is active
+ [][][][]  
+ []
+
+[51
 
 ]
 \tf@nav=\write6
@@ -1314,17 +1326,17 @@ Package rerunfilecheck Info: File `RKHS_miniPresentation.out' has not changed.
 (rerunfilecheck)             Checksum: 1CAD6735FE905DCEAE295F288D88AAE0;863.
  ) 
 Here is how much of TeX's memory you used:
- 22180 strings out of 467865
- 428703 string characters out of 5428347
+ 22184 strings out of 467865
+ 428740 string characters out of 5428347
  808560 words of memory out of 5000000
- 50487 multiletter control sequences out of 15000+600000
+ 50489 multiletter control sequences out of 15000+600000
  639331 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,15n,123p,484b,827s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb>
-Output written on RKHS_miniPresentation.pdf (50 pages, 634934 bytes).
+Output written on RKHS_miniPresentation.pdf (51 pages, 641738 bytes).
 PDF statistics:
- 1733 PDF objects out of 2073 (max. 8388607)
- 105 named destinations out of 1000 (max. 500000)
+ 1760 PDF objects out of 2073 (max. 8388607)
+ 107 named destinations out of 1000 (max. 500000)
  336 words of extra memory for PDF output out of 10000 (max. 10000000)
 
