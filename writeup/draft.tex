@@ -7,8 +7,10 @@
 \usepackage{cleveref}
 \usepackage{booktabs}
 
-%NOTES TO SELF ABOUT FORMATTING:
-%   ask nievergelt about spacing and indenting and title page... journal style?
+%QUESTIONS FOR NIEVERGELT/NOTES TO SELF:
+%   spacing and indenting and title page... journal style?
+%   how much FBP stuff to cut/keep? 
+%   should I include a pretty complete re-stating of RKHS (I think yes), or largely just cite Yun?
 %   should in-line theorem-references using \cref be formatted differently? So that they appear bold or something?
 %   should theorems cited from Yun match their theorem numbers? How should they be cited?
 %
@@ -332,7 +334,7 @@ Theorem 3.4 from \cite{yun2025} states
 
 \subsection{Normal equations}
 
-\subsection{Fisher scoring / Iterative Reweighted Least Squares}
+\subsection{Fisher scoring / IRLS}
 
 \subsection{Cross-validation}
 %RK-GP contains both the RK and RK-Poisson models, for $I_0=$High and $\sigma^2=0$, respectively.
@@ -387,24 +389,30 @@ Theorem 3.4 from \cite{yun2025} states
 \section{Further topics}
 
 \subsection{RK-Residual model} 
-%idea, derivation
-%impracticality of each of the two options: 
-%   separate pilot and refinement scans on breathing targets, or
-%   unnecesary dosage from unused scans
-%improved efficiency CV, surrogate tuning
-%stacked bar chart for runtime of each stage, comparing between methods.
-%edge masking from data, vary \gamma on one image
+%(maybe just give this 4-5 sentences/one paragraph, instead of a whole subsection?)
+    % idea, derivation
+    % impracticality of each of the two options: 
+    %   separate pilot and refinement scans on breathing (moving) subjects, or
+    %   unnecesary dosage from unused scans 
+    %   (unless "unused" scans still give us information; and make reconstruction better by NOT including them?)
+    % improved efficiency CV, surrogate tuning
+    % stacked bar chart for runtime of each stage, comparing between methods.
+    % edge masking from data, vary \gamma on one image
 
-\subsection{Other topics} %(a couple sentences each)
-% stability
-% on-detector gaussian noise
-% optimizing for industry-standard hardware (detectors and computation), instead of my cheap laptop
-% state of the art (post-processing, iterative methods, deep learning methods, etc)
-% sampling theory, nyquist condition
-% "band-limiting" as it relates to RKHS kernel width
-% KR is a weiner filter, in terms of the kernel
-% generalized radon transform
-% etc.
+\subsection{Other topics} 
+%(One paragraph; a couple sentences each)
+    % stability
+    % on-detector gaussian noise
+    % other physical factors in low dose: scatter, cupping, blur, polychromatic beam, etc. 
+    % optimizing for industry-standard hardware (detectors and computation), instead of my cheap laptop
+    % approximate kernel methods, to speed up CV, maybe bridge gap between KR-PG and KR compute time?
+    % state of the art (post-processing, iterative methods, deep learning, etc)
+    % cone beam, 3d x-ray, variable I_0 (bowtie)
+    % sampling theory, nyquist condition
+    % "band-limiting" as it relates to RKHS kernel width
+    % KR is a weiner filter, in terms of the kernel (MSE minimizer)
+    % generalized radon transform, symmetric spaces
+    % etc.
 
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
@@ -421,10 +429,10 @@ Theorem 3.4 from \cite{yun2025} states
 
 %(Maybe cut all of this, just provide github links? Should add documentation to my github, in that case.)
 %link to data sources
-%explanation of image Noising 
-%explanation of RKHS julia implementation
+%explanation of image Noising, forward radon 
+%explanation of RK-PG julia implementation
 %explanation of Cross-Validation julia implementation
-%explanation of RK-Res julia implementation
 %explanation of experimental pipeline
+%explanation of RK-Res julia implementation
 
 \end{document}
