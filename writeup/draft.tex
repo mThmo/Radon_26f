@@ -1,17 +1,23 @@
-\documentclass{article}
+\documentclass[12pt]{article}
 \usepackage{amsfonts}
 \usepackage{setspace}
 \usepackage{amsthm}
 \usepackage{amssymb}
 \usepackage{amsmath}
 \usepackage{cleveref}
+\usepackage{booktabs}
 
-%Notes to self about formatting:
-%   should in-line theorem-references using \cref be formatted differently? So that they appear bold or something?
+%NOTES TO SELF ABOUT FORMATTING:
 %   ask nievergelt about spacing and indenting and title page... journal style?
-%   .
+%   should in-line theorem-references using \cref be formatted differently? So that they appear bold or something?
+%   should theorems cited from Yun match their theorem numbers? How should they be cited?
+%
+%       (Answer from MathStackExchange):        
+%           Smith proved the following, which appears as theorem 13.b of [4]
+%           Theorem 3: All objects have property
 
-\fontsize{12pt}{14pt}
+
+
 \onehalfspacing
 
 \newtheoremstyle{breakthm}
@@ -45,21 +51,31 @@
 \date{4th December, 2026}
 \author{Matthew Thompson \\ Eastern Washington University}
 
-
-
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
 
 \begin{document}
+
 \maketitle
 
 \section{Introduction}
 
 Computed tomography is an inverse problem. Measuring the attenuation of x-ray beams 
 
-%Define Beer's Law, \cite{Natterer, pg. 1}
+%Define Beer's Law, 
+\cite{natterer2001}
 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
 
+\newpage
 
-\section{Filtered Back Projection}
+\section{Filtered Back Projection} 
+%CAN CUT A LOT OF STUFF FROM THIS SECTION
 
 \begin{definition}[Radon transform in $\mathbb{R}^n$]
     radon definition
@@ -106,6 +122,28 @@ proof
 (stated without proof) %\cite{Helgason}
 \end{theorem}
 
+%\begin{proposition}[Sampling theorem, Nyquist condition]
+%maybe don't include. reserve for further topics section.
+%(stated without proof, but give some explanation) %\cite{natterer2001}
+%\end{proposition}
+
+
+\subsection{Ludwig inversion theorem, Nievergelt's elementary inversion technique, finding transfer function for a desired basis, etc}
+
+\begin{theorem}[Ludwig inversion theorem]
+ludwig inversion theorem
+%\cite{Nievergelt or ludwig}
+\end{theorem}
+
+\begin{theorem}[Nievergelt's technique for finding the convolutional kernel corresponding to a desired basis function]
+$G = \left( \mathcal{H} \circ \frac{\partial}{\partial p} \circ \mathcal{R} \right) g$
+%\cite{Nievergelt, elementary inversion}}
+\end{theorem} 
+
+%Give transfer function for a gaussian basis,
+%\cite{Nievergelt, exact reconstruction filters}
+%remark: Gaussian kernels are nice because we can read stuff straight off t-tables \cite{Nievergelt}
+
 
 \subsection{Ramp filter}
 
@@ -115,8 +153,13 @@ proof
 %Introduce ramp filter as solution
 %\cite{Natterer}
 
-\subsection{Ludwig inversion theorem, Nievergelt's elementary inversion technique, finding transfer function for a desired basis, etc}
-%\cite{Nievergelt}
+%remark: ramp filter introduces the new problem of high-frequency amplification, which makes noise very problematic
+
+%Introduce filter window/transfer function
+%Define common filter windows, such as shepp-logan, hamming, hann, cosine, etc.
+
+
+
 
 
 \subsection{Weiner filter as the MSE-minimizing ramp window}
@@ -126,10 +169,11 @@ proof
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
+\newpage
 
 \section{Reproducing Kernel Hilbert Space (RKHS)}
 
-\subsection{Euclidean Projection, revisited}
+\subsection{Euclidean Projection, revisited} %relegate this subsection to section 2? or even 1?
 
 Given an orientation $R \in SO(n)$ with $r = R^T e_n \in S^{n-1}$ 
 the unit vector mapped to $e_n$ by $R$, for any $z \in \mathbb{R}^n$ 
@@ -139,7 +183,7 @@ Since $x$ is a linear function of $z$, we define $P_R: \mathbb{R}^{n} \to \mathb
 as $x = P_R(z)$. (SOURCE: Yun)
 
 \begin{proposition}[] %yun Proposition 2.1:
-
+proposition 2.1
 \end{proposition}
 
 
@@ -201,14 +245,14 @@ Conversely, any symmetric positive definite kernel induces a unique RKHS, denote
 For a reproducing kernel $K: \mathbb{B}^{n} \times \mathbb{B}^{n} \to \mathbb{R}$ and an orientation $R \in SO(n)$, a kernel $\tilde{K}^R: \mathbb{B}^{n-1} \times \mathbb{B}^{n-1} \to \mathbb{R}$, 
 
 \begin{align*} 
-\tilde{K}^R({\bf x}_1, {\bf x}_2) := \int_{I_{||{\bf x}_2||}} \int_{I_{||{\bf x}_1||}} K(R^T[{\bf x}_1: z_1], R^T[{\bf x}_2, z_2]) dz_1 dz_2 
+\tilde{K}^R({\bf x}_1, {\bf x}_2) := \int_{I_{||{\bf x}_2||}} \int_{I_{||{\bf x}_1||}} K(R^T[{\bf x}_1: z_1], R^T[{\bf x}_2: z_2]) dz_1 dz_2 
 \end{align*}
 is induced. 
 \end{definition}
 
 Notice that this formulation is performing the X-ray projection on each component. $\tilde{K}^R = (\mathcal{P}_R \times \mathcal{P}_R)K$. If we 
 require $K: \mathbb{B}^{n} \times \mathbb{B}^{n} \to \mathbb{R}$ be continuous, then (since $\mathbb{B}^{n}$ is compact), $K$ is bounded and 
-the above integral is well defined for all $x_1, x_2 \in \mathbb{B}^{n-1}$. %\cite{yun 3.??}
+the above integral is well-defined for all $x_1, x_2 \in \mathbb{B}^{n-1}$. %\cite{yun 3.??}
 
 \begin{proposition} %[Yun \& Panaretos, proposition 3.3] 
 \label{prop:Y3.3}
@@ -227,10 +271,38 @@ For ${\bf z} = R^{\top}[{\bf x} : z]$, the generator $\tilde{k}_{\bf z}^R(\cdot)
 \end{proposition}
 
 \begin{proof}
-Since $\tilde{K}$ is positive definite by \cref{prop:Y3.3}, it is the unique reproducing kernel for $\mathbb{H}(\tilde{K})$ by \cref{thm:MA}, 
-and so by \cref{def:RKHS} we define the generator $\tilde{k}_{\bf z}^R(\cdot)$ as such. 
+Since $\tilde{K}$ is positive definite by \Cref{prop:Y3.3}, it is the unique reproducing kernel for $\mathbb{H}(\tilde{K})$ by \Cref{thm:MA}, 
+and so by \Cref{def:RKHS} we define the generator $\tilde{k}_{\bf z}^R(\cdot)$ as such. 
 \end{proof}
 
+\subsection{Kernel decomposition}
+
+Theorem 3.4 from \cite{yun2025} states 
+\begin{theorem}
+(theorem 3.4 from yun and panaretos)
+\end{theorem}
+
+%The projection $\mathcal{P}_{\bf F}^{\bf R}f$ onto $\mathbb{H}_{\bf F}^{\bf R}$ ...
+
+\subsection{Vectorization, Gram matrix}
+
+\subsection{Gaussian kernel}
+% Gaussian kernel is positive definite, i.e it is a RK
+% Gram matrix elements have closed form solution
+% (maybe don't include,) kernel width paramater lets us trades smoothness for sharpness;
+%   capped above by detector spacing. Analagous to Nyquist.
+
+\subsection{Representer theorem}
+
+\subsection{Regularization, penalized MLE}
+
+\subsection{Risk functional}
+
+\subsection{Normal equations}
+
+\subsection{MAP}
+
+\subsection{Cross-Validation, paramaters $(\gamma, \upsilon, \sigma^2)$}
 
 
 
@@ -238,19 +310,115 @@ and so by \cref{def:RKHS} we define the generator $\tilde{k}_{\bf z}^R(\cdot)$ a
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
+\newpage
 
-\section{RKHS with shot noise}
+\section{RKHS with shot noise. RK-PG model}
+
+\subsection{Shot noise}
+%state the low-dose scenario, and explain quantum mottling/shot noise.
+%explain why our model is contrived and not realistic (...or why not?)
+
+\subsection{Derivation of (penalized) MLE}
+%negative log likelihood
+%negative binomial distribution
+%delta method (\cite{})
+
+\subsection{Risk functional, representer theorem}
+
+\subsection{Normal equations}
+
+\subsection{Fisher scoring}
+
+\subsection{Cross-validation, paramaters $(\gamma, \omega, \sigma^2)$}
+%RK-GP contains both the RK and RK-Poisson models, for $I_0=$High and $\sigma^2=0$, respectively.
+
+
+
+
 
 
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
 %-------------------------------------------------------------- 
+\newpage
 
-\section*{Appendix}
+\section{Experiment(al Results)}
+
+\subsection{Experimental design}
+%models: 
+%   FBP-WeinerOracle  
+%   RK
+%   RK-PG
+%   (other models, maybe?: FBP-Ramp, RK-Untuned, RK-Residual.)
+
+%images: Shepp-phantom, Chest-ct, (other images?)
+
+%noise levels:
+%   Gaussian: 
+%   Poisson:
+
+%I_0 dosage levels: 
+
+%error functions: NRMSE, PSNR-HVS
+%   (get rid of MSE and relative error)
+
+\subsection{Results}
+% lots of pictures.
+% 1 good table (or a few), instead of a bunch of flimsy ones.
+% conclusions
+
+\subsection{Discussion}
+%hardware limitations
+%extra time in CV vs increased image accuracy, at same dose
 
 
-\section*{Bibliography}
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
 
+\section{Further topics}
+
+\subsection{RK-Residual model} 
+%idea, derivation
+%impracticality of each of the two options: 
+%   separate pilot and refinement scans on breathing targets, or
+%   unnecesary dosage from unused scans
+%improved efficiency CV, surrogate tuning
+%stacked bar chart for runtime of each stage, comparing between methods.
+
+\subsection{Other topics} %(a couple sentences each)
+% stability
+% on-detector gaussian noise
+% optimizing for industry-standard hardware (detectors and computation), instead of my cheap laptop
+% state of the art (post-processing, iterative methods, deep learning methods, etc)
+% sampling theory, nyquist condition
+% "band-limiting" as it relates to RKHS kernel width
+% KR is a weiner filter, in terms of the kernel
+% generalized radon transform
+% etc.
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\section*{} 
+%link to Yun and Panaretos github
+%link to my github
+
+%(Maybe cut all of this, just provide github links? Should add documentation to my github, in that case.)
+%link to data sources
+%explanation of image Noising 
+%explanation of RKHS julia implementation
+%explanation of Cross-Validation julia implementation
+%explanation of RK-Res julia implementation
+%explanation of experimental pipeline
 
 \end{document}
