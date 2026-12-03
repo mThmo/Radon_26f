@@ -288,9 +288,9 @@ Theorem 3.4 from \cite{yun2025} states
 
 \subsection{Gaussian kernel}
 % Gaussian kernel is positive definite, i.e it is a RK
-% Gram matrix elements have closed form solution
-% (maybe don't include,) kernel width paramater lets us trades smoothness for sharpness;
-%   capped above by detector spacing. Analagous to Nyquist.
+% Gram matrix elements have closed form solution $\exp(\gamma||x_1 - x_2||)$
+% Kernel width paramater lets us trades smoothness for sharpness;
+%       capped above by detector spacing. Analagous to Nyquist.
 
 \subsection{Representer theorem}
 
@@ -318,8 +318,13 @@ Theorem 3.4 from \cite{yun2025} states
 %state the low-dose scenario, and explain quantum mottling/shot noise.
 %explain why our model is contrived and not realistic (...or why not?)
 
+\subsection{Deriving KR-Poisson, summary}
+% we can derive KR-Poisson, quick informal rundown, 1 paragraph of prose.
+% 
+
 \subsection{Derivation of (penalized) MLE}
 %negative log likelihood
+%explanation of Fisher scoring, why we're using gamma gain instead of gaussian noise
 %negative binomial distribution
 %delta method (\cite{})
 
@@ -327,9 +332,9 @@ Theorem 3.4 from \cite{yun2025} states
 
 \subsection{Normal equations}
 
-\subsection{Fisher scoring}
+\subsection{Fisher scoring / Iterative Reweighted Least Squares}
 
-\subsection{Cross-validation, paramaters $(\gamma, \omega, \sigma^2)$}
+\subsection{Cross-validation}
 %RK-GP contains both the RK and RK-Poisson models, for $I_0=$High and $\sigma^2=0$, respectively.
 
 
@@ -388,6 +393,7 @@ Theorem 3.4 from \cite{yun2025} states
 %   unnecesary dosage from unused scans
 %improved efficiency CV, surrogate tuning
 %stacked bar chart for runtime of each stage, comparing between methods.
+%edge masking from data, vary \gamma on one image
 
 \subsection{Other topics} %(a couple sentences each)
 % stability

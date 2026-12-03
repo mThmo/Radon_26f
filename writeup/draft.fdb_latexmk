@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex draft"] 1796282101.55057 "draft.aux" "draft.bbl" "draft" 1796282687.73256 0
-  "./references.bib" 1796273088 431 29f1f341c142284ca475ac1f2c8458c8 ""
+["bibtex draft"] 1796309846.03532 "draft.aux" "draft.bbl" "draft" 1796309912.35484 0
+  "./references.bib" 1796297106 873 663cc663013b8a056e4eefda5d216be9 ""
   "C:/Program Files/MiKTeX/bibtex/bst/bibtex/plain.bst" 1291864736 20613 bd3fbfa9f64872b81ac57a0dd2ed855f ""
-  "draft.aux" 1796282686 4305 24c85ba8861f16c2f9133792e175f065 "pdflatex"
+  "draft.aux" 1796309911 4419 8a9e087391a5a0f9febf2c11d0f39eae "pdflatex"
   (generated)
   "draft.bbl"
   "draft.blg"
   (rewritten before read)
-["pdflatex"] 1796282685.74747 "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" "draft.pdf" "draft" 1796282687.73341 0
+["pdflatex"] 1796309910.64479 "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" "draft.pdf" "draft" 1796309912.3556 0
   "C:/Program Files/MiKTeX/fonts/tfm/jknappen/ec/tcrm1200.tfm" 993062508 1444 95ffe0f19b974d50849790c8225c7ef7 ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -68,10 +68,10 @@
   "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1770849939 81088 29d6fa367ac022d1b69251d68c0742e6 ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1200.pk" 1791244556 14064 e4d412dd20edaaa087ea8c5cf59e0272 ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1770849994 13323860 9a918e9d000cbbaf03420821dee02d5e ""
-  "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" 1796282684 14161 313fa7a361f8adbf2b872dd26193deec ""
-  "draft.aux" 1796282686 4305 24c85ba8861f16c2f9133792e175f065 "pdflatex"
-  "draft.bbl" 1796282101 370 a2338f71ad6b78edbd6499d8a09ed7dc "bibtex draft"
-  "draft.tex" 1796282684 14161 313fa7a361f8adbf2b872dd26193deec ""
+  "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" 1796309909 14427 23ad5accdfa72efc1d0f372ea175e352 ""
+  "draft.aux" 1796309911 4419 8a9e087391a5a0f9febf2c11d0f39eae "pdflatex"
+  "draft.bbl" 1796309846 370 a2338f71ad6b78edbd6499d8a09ed7dc "bibtex draft"
+  "draft.tex" 1796309909 14427 23ad5accdfa72efc1d0f372ea175e352 ""
   (generated)
   "draft.aux"
   "draft.log"
