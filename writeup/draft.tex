@@ -1,4 +1,45 @@
 \documentclass{article}
+\usepackage{amsfonts}
+\usepackage{setspace}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{cleveref}
+
+%Notes to self about formatting:
+%   should in-line theorem-references using \cref be formatted differently? So that they appear bold or something?
+%   ask nievergelt about spacing and indenting and title page... journal style?
+%   .
+
+\fontsize{12pt}{14pt}
+\onehalfspacing
+
+\newtheoremstyle{breakthm}
+  {\topsep}   
+  {\topsep}   
+  {\itshape} 
+  {}          
+  {\bfseries} 
+  {}         
+  {\newline}  
+  {}          
+
+\newtheoremstyle{breakdef}
+  {\topsep}   
+  {\topsep}   
+  {\normalfont}
+  {}          
+  {\bfseries} 
+  {}         
+  {\newline}  
+  {}          
+
+\theoremstyle{breakthm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+
+\theoremstyle{breakdef}
+\newtheorem{definition}[theorem]{Definition}
 
 \title{RKHS Computed Tomography with Shot Noise}
 \date{4th December, 2026}
@@ -10,15 +51,206 @@
 \begin{document}
 \maketitle
 
+\section{Introduction}
+
 Computed tomography is an inverse problem. Measuring the attenuation of x-ray beams 
 
-\section{X-ray projection}
+%Define Beer's Law, \cite{Natterer, pg. 1}
 
 
-\section{Filtered Back Projection inversion}
+
+\section{Filtered Back Projection}
+
+\begin{definition}[Radon transform in $\mathbb{R}^n$]
+    radon definition
+\end{definition}
+
+\begin{definition}[X-ray transform in $\mathbb{R}^n$]
+    x-ray definition
+\end{definition}
+
+In $\mathbb{R}^2$, the Radon transform is equivalent to the x-ray transform.
+
+\begin{definition}[Adjoint radon transform]
+    adjoint radon transform
+\end{definition}
+
+\subsection{Some results about the x-ray transform in $\mathbb{R}^2$}
+
+%remark: assumptions about continuity and smoothness of f
+
+\begin{theorem}[Fourier slice theorem]
+fourier slice theorem
+\end{theorem}
+
+\begin{proof}
+proof
+\end{proof}
+
+%remark: space of square-integrable functions contains both Schwartz space and compactly supported functions. 
+%(but neither contains the other.)
+
+\begin{proposition}[Mapping of Schwartz space uner the x-ray transform]
+mapping of schwartz space
+\end{proposition}
+
+\begin{proof}
+proof
+\end{proof}
+
+\begin{definition}[Helgason Ludwig consistency conditions]
+    helgason ludwig consistency conditions
+\end{definition}
+
+\begin{theorem}[Compact support theorem]
+(stated without proof) %\cite{Helgason}
+\end{theorem}
 
 
-\section{Reproducing Kernel Hilbert Space framework}
+\subsection{Ramp filter}
+
+%remark: adjoint radon transform fails to invert radon transform.
+%remark: low-frequency amplification, smearing artifacts, etc.
+
+%Introduce ramp filter as solution
+%\cite{Natterer}
+
+\subsection{Ludwig inversion theorem, Nievergelt's elementary inversion technique, finding transfer function for a desired basis, etc}
+%\cite{Nievergelt}
+
+
+\subsection{Weiner filter as the MSE-minimizing ramp window}
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+
+\section{Reproducing Kernel Hilbert Space (RKHS)}
+
+\subsection{Euclidean Projection, revisited}
+
+Given an orientation $R \in SO(n)$ with $r = R^T e_n \in S^{n-1}$ 
+the unit vector mapped to $e_n$ by $R$, for any $z \in \mathbb{R}^n$ 
+there is a unique element $x \in \mathbb{R}^{n-1}$ such that $Rz = [x : z'_n]$ 
+for some $z'_n \in \mathbb{R}$, which is seen to be $z'_n = z^T r$. 
+Since $x$ is a linear function of $z$, we define $P_R: \mathbb{R}^{n} \to \mathbb{R}^{n-1}$ 
+as $x = P_R(z)$. (SOURCE: Yun)
+
+\begin{proposition}[] %yun Proposition 2.1:
+
+\end{proposition}
+
+
+\subsection{RKHS definition}
+
+For a Hilbert space $\mathbb{H}$ of real-valued functions defined on the set $E$, for each 
+$z \in E$ we could consider a point-evaluation functional $L_z(f) := f(z)$.
+
+
+\begin{definition}[Reproducing Kernel Hilbert Space] %yun definition 3.1
+\label{def:RKHS}
+We say that $K: E \times E \to \mathbb{R}$ is a reproducing kernel for $\mathbb{H}$ if the following hold:
+\begin{itemize}
+\item For each point $z \in E$, a generator $k_z(\cdot) := K(\cdot, z)$ exists in $\mathbb{H}$.
+\item $K$ satisfies the \textit{reproducing property}: for any $f \in \mathbb{H}$, point evaluation at $z \in E$ is given by $f(z) = \langle f, k_z \rangle _\mathbb{H}$.
+\end{itemize}
+A hilbert space equipped with a reproducing kernel is a RKHS. %\cite{}
+    
+\end{definition}
+
+
+\begin{theorem} 
+Reproducing kernels are symmetric and positive definite.
+\end{theorem}
+
+\begin{proof}
+For any ${\bf z}, {\bf y} \in E$,
+
+\begin{align*}
+K({\bf z}, {\bf y}) = k_{\bf y}({\bf z}) &= \langle k_{\bf y} , k_{\bf z} \rangle _{\mathbb{H}} \\
+&= \langle k_{\bf z} , k_{\bf y} \rangle _{\mathbb{H}} \tag{by symmetry of inner product} \\
+&= K({\bf y}, {\bf z}).
+\end{align*}
+
+For any $\{c_i\}_{i=1}^n \subset \mathbb{R}$, $\{x_i\}_{i=1}^n$, $d \leq n$, 
+
+\begin{align*}
+\sum_{i=1}^d \sum_{j=1}^d c_i c_j K(x_i, x_j) &= \sum_{i=1}^d \sum_{j=1}^d c_i c_j \langle k_{x_i}, k_{x_j} \rangle_{\mathbb{H}} \\
+&= \biggl \langle \sum_{i=1}^d c_i k_{x_i} , \sum_{j=1}^d c_j k_{x_j} \biggr \rangle_{\mathbb{H}} \tag{by linearity of $\langle \cdot , \cdot \rangle _{\mathbb{H}}$} \\
+&= \biggl \lVert \sum_{i=1}^d c_i k_{x_i} \biggr \rVert_{\mathbb{H}} ^2 \geq 0, \tag{by definition of norm} \\
+\end{align*}
+
+which is the definition of a positive definite kernel. %\cite{}
+\end{proof}
+
+
+\vspace{15pt}
+
+\begin{theorem}[Moore-Aronszajn] 
+\label{thm:MA} 
+Conversely, any symmetric positive definite kernel induces a unique RKHS, denoted $\mathbb{H}(K)$.
+\end{theorem} %(SOURCE: Aronszaj, Rudin)
+
+%\begin{proof} 
+%(see Aronszajn, or Rudin's Functional Analysis.) 
+%\end{proof}
+
+\begin{definition}[Induced kernel]
+For a reproducing kernel $K: \mathbb{B}^{n} \times \mathbb{B}^{n} \to \mathbb{R}$ and an orientation $R \in SO(n)$, a kernel $\tilde{K}^R: \mathbb{B}^{n-1} \times \mathbb{B}^{n-1} \to \mathbb{R}$, 
+
+\begin{align*} 
+\tilde{K}^R({\bf x}_1, {\bf x}_2) := \int_{I_{||{\bf x}_2||}} \int_{I_{||{\bf x}_1||}} K(R^T[{\bf x}_1: z_1], R^T[{\bf x}_2, z_2]) dz_1 dz_2 
+\end{align*}
+is induced. 
+\end{definition}
+
+Notice that this formulation is performing the X-ray projection on each component. $\tilde{K}^R = (\mathcal{P}_R \times \mathcal{P}_R)K$. If we 
+require $K: \mathbb{B}^{n} \times \mathbb{B}^{n} \to \mathbb{R}$ be continuous, then (since $\mathbb{B}^{n}$ is compact), $K$ is bounded and 
+the above integral is well defined for all $x_1, x_2 \in \mathbb{B}^{n-1}$. %\cite{yun 3.??}
+
+\begin{proposition} %[Yun \& Panaretos, proposition 3.3] 
+\label{prop:Y3.3}
+if $K$ is strictly positive definite, then the restriction of $\tilde{K}^R$ to the interior of $B^{n-1}$ is also strictly positive definite.
+\end{proposition}
+
+\begin{proof}
+(See Yun \& Panaretos Supplemental Material.) %(SOURCE: y\&p, SM6.???)
+\end{proof}
+
+\begin{proposition} 
+For ${\bf z} = R^{\top}[{\bf x} : z]$, the generator $\tilde{k}_{\bf z}^R(\cdot)$ corresponding to $\tilde{K}^R$ is $\tilde{K}^R(\cdot, {\bf x})$.
+\begin{align*} 
+\tilde{k}_z^R(\cdot) = \tilde{K}^R(\cdot, {\bf x}) = \int_{I_{||x||}} \int_{I_{||\cdot||}} K(R^{\top}[\cdot : z_1], R^{\top}[{\bf x}: z_2]) dz_1 dz_2 
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+Since $\tilde{K}$ is positive definite by \cref{prop:Y3.3}, it is the unique reproducing kernel for $\mathbb{H}(\tilde{K})$ by \cref{thm:MA}, 
+and so by \cref{def:RKHS} we define the generator $\tilde{k}_{\bf z}^R(\cdot)$ as such. 
+\end{proof}
+
+
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+
+\section{RKHS with shot noise}
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+
+\section*{Appendix}
+
+
+\section*{Bibliography}
 
 
 \end{document}
