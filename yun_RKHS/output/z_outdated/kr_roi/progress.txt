@@ -1,0 +1,17 @@
+05:51:06  checks: gram_rays vs thrd_gweight 0.0e+00 | render_rays vs kr_render 0.0e+00 | sl_image vs shepp_logan 0.0e+00
+05:51:07  analytic vs skimage radon (512 px): rel. L2 diff 0.009
+05:51:07  start: base M=128 N=64 (NM=8192); threads=8
+05:53:50  CV γ=2^8: [14.7802, 11.2601, 11.0836, 12.6567, 15.9776, 21.6846, 32.7238]
+05:55:40  CV γ=2^10: [8.3256, 6.2029, 5.2308, 5.514, 7.3515, 12.6719, 29.3638]
+05:57:16  CV γ=2^12: [5.6522, 4.6047, 4.2764, 4.953, 7.7306, 19.929, 73.2409]
+05:57:16  chosen γ=2^12 ω=2^-2
+05:57:33  base fit done; full-image rel. error (256 grid) 0.3228
+05:57:34  patch A_highest_variance: centre (0.375, 0.750), side 0.250
+05:57:34  patch B_interior_detail: centre (0.562, 0.188), side 0.250
+05:57:34  refined scan: 7164 extra rays -> NM = 15356
+05:57:44  refined Gram built (11 s)
+05:59:03  refined fit done (78 s)
+05:59:04  full-image rel. error (256 grid): base 0.3228  refined 0.3136
+05:59:36  patch A_highest_variance (1024^2): rel. error FBP(base) 0.3164 | KR(base) 0.2555 | KR(refined) 0.2304
+06:00:18  patch B_interior_detail (1024^2): rel. error FBP(base) 0.3424 | KR(base) 0.2978 | KR(refined) 0.2646
+06:00:21  ALL DONE

@@ -1,0 +1,28 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\title{Limited-angle tomography: a quick heuristic look}
+\author{Matt}
+\begin{document}\maketitle
+\section*{Question}
+Does the Gaussian-kernel reconstruction (KR) keep its advantage over filtered backprojection (FBP) when the projections cover only an arc $[0,A]$ of the half-circle $[0,180^\circ]$ instead of all of it?
+
+\section*{Setup (\texttt{experiments/limited\_angle.jl})}
+Shepp--Logan phantom, $M=64$, $N=32$ random angles in $[0,A]$ for $A\in\{180^\circ,135^\circ,90^\circ\}$, Poisson--Gaussian noise with $I_0=300$, $\sigma=0.05$.
+FBP: hann/ramp windows, best by true RMSE (an oracle, so generous to FBP), with quadrature weights adapted to the arc. KR: Gaussian kernel, $\gamma=2^{10}$; the penalty
+$\nu$ (Gaussian loss on $\hat p$) or $(\omega,\sigma^2)$ (Poisson--Gaussian, KR-PG) is chosen by hold-out-angle cross-validation, with no ground truth.
+
+\section*{Result}
+\begin{center}\begin{tabular}{lccc}\toprule
+Arc $A$ & FBP (best, oracle) & KR-Gauss(log) & KR-PG\\\midrule
+$180^\circ$ & 1.56 & 1.39 & 1.38\\
+$135^\circ$ & 1.78 & 1.57 & 1.55\\
+$90^\circ$ & 2.04 & 1.73 & 1.71\\\bottomrule\end{tabular}\end{center}
+RMSE against the true image (same normalization as Yun \& Panaretos). All methods degrade as the arc shrinks; KR stays ahead of FBP, and the gap grows a little
+(0.18, 0.23, 0.33). KR-PG is only marginally better than the Gaussian-loss KR here.
+\begin{center}\includegraphics[width=0.85\textwidth]{limited_angle.png}\end{center}
+
+\section*{Caveats}
+One phantom, one noise draw, one noise level; the 32 angles are packed more densely as the arc narrows, so this does not isolate the effect of missing angles.
+Resolution is low ($64\times64$), so much of the RMSE is the thin skull ring. The visual behaviour (streaks along the missing directions, blurred boundaries nearly parallel to the
+missing views) was not examined quantitatively. Treat this as a hint that KR's smoothness prior helps with missing data, not as a result.
+\end{document}

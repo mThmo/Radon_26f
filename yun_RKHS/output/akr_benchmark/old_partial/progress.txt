@@ -1,0 +1,6 @@
+22:51:32  start: M=128 N=64 P=512 threads=8 smoke=false filter=""
+22:51:46  [shepp_logan_quarter_s0] I0=25000 σ=0 (share 0.00) p_max=5: mean photons on the dimmest ray 168.45; 24576 candidates for refinement
+22:51:50  [shepp_logan_quarter_s0] FBP-oracle/base          rays   8192 |     0.2 s | full 0.4158 | edge 0.4158 | smooth NaN | PSNR 18.67 PSNR-HVS 14.57 UQI 0.296 UQI-HVS 0.291  best: local5+hann1.0
+22:51:52  [shepp_logan_quarter_s0] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.4163 | edge 0.4163 | smooth NaN | PSNR 18.66 PSNR-HVS 14.50 UQI 0.302 UQI-HVS 0.311  best: local9+hann0.5
+22:51:54  [shepp_logan_quarter_s0] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.4237 | edge 0.4237 | smooth NaN | PSNR 18.51 PSNR-HVS 14.19 UQI 0.315 UQI-HVS 0.308  best: local9+hann0.35
+22:55:01  [shepp_logan_quarter_s0] YunKR/base               rays   8192 |   186.2 s | full 0.3325 | edge 0.3325 | smooth NaN | PSNR 20.62 PSNR-HVS 17.13 UQI 0.311 UQI-HVS 0.310  γ=2^12.0 ν=2^-11.0

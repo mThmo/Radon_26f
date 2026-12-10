@@ -1,0 +1,195 @@
+\begin{thebibliography}{10}
+
+\bibitem{armato2011}
+Samuel~G. {Armato III} et~al.
+\newblock The {L}ung {I}mage {D}atabase {C}onsortium ({LIDC}) and {I}mage
+  {D}atabase {R}esource {I}nitiative ({IDRI}): A completed reference database
+  of lung nodules on {CT} scans.
+\newblock {\em Medical Physics}, 38(2):915--931, 2011.
+
+\bibitem{aronszajn1950}
+Nachman Aronszajn.
+\newblock Theory of reproducing kernels.
+\newblock {\em Transactions of the American Mathematical Society},
+  68(3):337--404, 1950.
+
+\bibitem{bezanson2017}
+Jeff Bezanson, Alan Edelman, Stefan Karpinski, and Viral~B. Shah.
+\newblock Julia: A fresh approach to numerical computing.
+\newblock {\em SIAM Review}, 59(1):65--98, 2017.
+
+\bibitem{casella2002}
+George Casella and Roger~L. Berger.
+\newblock {\em Statistical Inference}.
+\newblock Duxbury, 2nd edition, 2002.
+
+\bibitem{coban2020}
+Sophia~Bethany Coban, Vladyslav Andriiashen, Poulami~Somanya Ganguly, Maureen
+  van Eijnatten, and Kees~Joost Batenburg.
+\newblock Apple {CT} data: Simulated parallel-beam tomographic datasets.
+\newblock arXiv:2012.13346, 2020.
+
+\bibitem{egiazarian2006}
+Karen Egiazarian, Jaakko Astola, Nikolay Ponomarenko, Vladimir Lukin, Federica
+  Battisti, and Marco Carli.
+\newblock New full-reference quality metrics based on {HVS}.
+\newblock In {\em Proceedings of the Second International Workshop on Video
+  Processing and Quality Metrics ({VPQM})}, Scottsdale, AZ, 2006.
+
+\bibitem{feldkamp1984}
+L.~A. Feldkamp, L.~C. Davis, and J.~W. Kress.
+\newblock Practical cone-beam algorithm.
+\newblock {\em Journal of the Optical Society of America A}, 1(6):612--619,
+  1984.
+
+\bibitem{amoebaimage}
+Fritzmann2002.
+\newblock Amoeba proteus (light microscope).
+\newblock Wikimedia Commons,
+  \url{https://commons.wikimedia.org/wiki/File:Amoeba_proteus_(Light_Microscope).jpg}.
+\newblock CC BY-SA 4.0. Accessed 9 December 2026.
+
+\bibitem{genz2004}
+Alan Genz.
+\newblock Numerical computation of rectangular bivariate and trivariate normal
+  and $t$ probabilities.
+\newblock {\em Statistics and Computing}, 14:251--260, 2004.
+
+\bibitem{golub2013}
+Gene~H. Golub and Charles F.~Van Loan.
+\newblock {\em Matrix Computations}.
+\newblock Johns Hopkins University Press, 4th edition, 2013.
+
+\bibitem{kagglechest}
+Mohamed Hany.
+\newblock Chest {CT}-scan images dataset.
+\newblock Kaggle,
+  \url{https://www.kaggle.com/datasets/mohamedhanyyy/chest-ctscan-images},
+  2020.
+\newblock Accessed November 2026.
+
+\bibitem{hasinoff2014}
+Samuel~W. Hasinoff.
+\newblock Photon, {P}oisson noise.
+\newblock In {\em Computer Vision: A Reference Guide}. Springer, 2014.
+
+\bibitem{hastie2009}
+Trevor Hastie, Robert Tibshirani, and Jerome Friedman.
+\newblock {\em The Elements of Statistical Learning}.
+\newblock Springer, 2nd edition, 2009.
+
+\bibitem{kak1988}
+Avinash~C. Kak and Malcolm Slaney.
+\newblock {\em Principles of Computerized Tomographic Imaging}.
+\newblock IEEE Press, 1988.
+
+\bibitem{kimeldorf1971}
+George Kimeldorf and Grace Wahba.
+\newblock Some results on {T}chebycheffian spline functions.
+\newblock {\em Journal of Mathematical Analysis and Applications},
+  33(1):82--95, 1971.
+
+\bibitem{lange1984}
+Kenneth Lange and Richard Carson.
+\newblock {EM} reconstruction algorithms for emission and transmission
+  tomography.
+\newblock {\em Journal of Computer Assisted Tomography}, 8(2):306--316, 1984.
+
+\bibitem{lee1980}
+Jong-Sen Lee.
+\newblock Digital image enhancement and noise filtering by use of local
+  statistics.
+\newblock {\em IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  2(2):165--168, 1980.
+
+\bibitem{leuschner2021}
+Johannes Leuschner, Maximilian Schmidt, Daniel~Otero Baguer, and Peter Maass.
+\newblock {LoDoPaB-CT}, a benchmark dataset for low-dose computed tomography
+  reconstruction.
+\newblock {\em Scientific Data}, 8:109, 2021.
+
+\bibitem{liu2012}
+X.~Liu.
+\newblock {\em Appendix A: The Delta Method}, pages 405--406.
+\newblock John Wiley \& Sons, Ltd, 2012.
+
+\bibitem{mccullagh1989}
+Peter McCullagh and John~A. Nelder.
+\newblock {\em Generalized Linear Models}.
+\newblock Chapman and Hall, 2nd edition, 1989.
+
+\bibitem{natterer2001}
+Frank Natterer.
+\newblock {\em The Mathematics of Computerized Tomography}.
+\newblock Classics in Applied Mathematics. SIAM, 2001.
+
+\bibitem{nelder1972}
+J.~A. Nelder and R.~W.~M. Wedderburn.
+\newblock Generalized linear models.
+\newblock {\em Journal of the Royal Statistical Society, Series A},
+  135(3):370--384, 1972.
+
+\bibitem{nocedal2006}
+Jorge Nocedal and Stephen~J. Wright.
+\newblock {\em Numerical Optimization}.
+\newblock Springer, 2nd edition, 2006.
+
+\bibitem{osborne1992}
+M.~R. Osborne.
+\newblock Fisher's method of scoring.
+\newblock {\em International Statistical Review / Revue Internationale de
+  Statistique}, 60(1):99--117, 1992.
+
+\bibitem{rasmussen2006}
+Carl~Edward Rasmussen and Christopher K.~I. Williams.
+\newblock {\em Gaussian Processes for Machine Learning}.
+\newblock MIT Press, 2006.
+
+\bibitem{shepp1974}
+Lawrence~A. Shepp and Benjamin~F. Logan.
+\newblock The {F}ourier reconstruction of a head section.
+\newblock {\em IEEE Transactions on Nuclear Science}, 21(3):21--43, 1974.
+
+\bibitem{thibault2007}
+Jean-Baptiste Thibault, Ken~D. Sauer, Charles~A. Bouman, and Jiang Hsieh.
+\newblock A three-dimensional statistical approach to improved image quality
+  for multislice helical {CT}.
+\newblock {\em Medical Physics}, 34(11):4526--4544, 2007.
+
+\bibitem{vanderwalt2014}
+St{\'e}fan van~der Walt, Johannes~L. Sch{\"o}nberger, Juan Nunez-Iglesias,
+  Fran{\c{c}}ois Boulogne, Joshua~D. Warner, Neil Yager, Emmanuelle Gouillart,
+  Tony Yu, and {the scikit-image contributors}.
+\newblock scikit-image: Image processing in {P}ython.
+\newblock {\em PeerJ}, 2:e453, 2014.
+
+\bibitem{wang2006}
+Jing Wang, Tianfang Li, Hongbing Lu, and Zhengrong Liang.
+\newblock Penalized weighted least-squares approach to sinogram noise reduction
+  and image reconstruction for low-dose {X}-ray computed tomography.
+\newblock {\em IEEE Transactions on Medical Imaging}, 25(10):1272--1283, 2006.
+
+\bibitem{wedderburn1974}
+R.~W.~M. Wedderburn.
+\newblock Quasi-likelihood functions, generalized linear models, and the
+  {G}auss--{N}ewton method.
+\newblock {\em Biometrika}, 61(3):439--447, 1974.
+
+\bibitem{wiener1949}
+Norbert Wiener.
+\newblock {\em Extrapolation, Interpolation, and Smoothing of Stationary Time
+  Series}.
+\newblock MIT Press, 1949.
+
+\bibitem{williams2001}
+Christopher K.~I. Williams and Matthias Seeger.
+\newblock Using the {N}ystr{\"o}m method to speed up kernel machines.
+\newblock {\em Advances in Neural Information Processing Systems}, 13:682--688,
+  2001.
+
+\bibitem{yun2025}
+Ho~Yun and Victor~M. Panaretos.
+\newblock Computerized tomography and reproducing kernels.
+\newblock {\em SIAM Review}, 67(2), 2025.
+
+\end{thebibliography}

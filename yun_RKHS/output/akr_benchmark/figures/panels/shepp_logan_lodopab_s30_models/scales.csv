@@ -1,0 +1,10 @@
+panel,colormap,lo,hi
+truth,grays,-5.551115123125783e-16,10.0
+FBP-oracle_base,grays,-5.551115123125783e-16,10.0
+FBP-oracle_base_error,inferno,0,5.016770847168393
+YunKR_base,grays,-5.551115123125783e-16,10.0
+YunKR_base_error,inferno,0,5.016770847168393
+PoissonKR_base,grays,-5.551115123125783e-16,10.0
+PoissonKR_base_error,inferno,0,5.016770847168393
+PG-KR_base,grays,-5.551115123125783e-16,10.0
+PG-KR_base_error,inferno,0,5.016770847168393

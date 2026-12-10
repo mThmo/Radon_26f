@@ -203,7 +203,7 @@ For a Hilbert space $\mathbb{H}$ of real-valued functions $f$ defined on the set
 $z \in E$, consider a point-evaluation functional $L_z(f) := f(z)$. Assume $\mathbb{H}$ is such a hilbert space that we can define such a set of $L_z$ 
 which are continuous and bounded for all $z \in E,$ i.e for each $z$ there exists $C_z$ such that $ \vert L_z f \vert \leq C_z\Vert f \Vert_{\mathbb{H}}$ for all $f \in \mathbb{H}$,
 and also for each $z \in E$, $g(x) := L_z(x)$ is continuous for all $x \in E$.  
-(This boundedness requirement restricts the Hilbert spaces which can be RKHS. While not simple to construct, examples of Hilbert spaces which are not RKHS have been shown %\cite{}.) 
+(This boundedness requirement restricts the Hilbert spaces which can be RKHS. While not simple to construct, examples of Hilbert spaces which are not RKHS have been shown \cite{alpay2003}.) 
 For a reproducing kernel hilbert space, the idea is that
 for each point $z \in E$, there is a corresponding function $k_z \in \mathbb{H}$ called a generator, which performs point evaluation via the inner product:
 \begin{align*}
@@ -317,6 +317,13 @@ Theorem 3.4 from \cite{yun2025} states
 \end{theorem}
 
 %The projection $\mathcal{P}_{\bf F}^{\bf R}f$ onto $\mathbb{H}_{\bf F}^{\bf R}$ ...
+
+%(We had better define the norm/inner product for our hilbert space,) 
+note that for $f \in \mathbb{H}$, we define the inner product as 
+\begin{align}
+\Vert f \Vert_{\mathbb{H}} ^2 &= \int ,\\
+\Vert f \Vert_{\mathbb{H(\tilde{K})}} &= \Vert f \Vert_{\mathbb{H}}.
+\end{align}
 
 \subsection{Representer theorem}
 %\subsection{Risk functional}

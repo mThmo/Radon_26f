@@ -1,0 +1,11 @@
+panel,colormap,lo,hi
+truth_coronal_y_0,grays,0.0,0.45
+parallel_KR_coronal_y_0,grays,0.0,0.45
+parallel_KR-PG_coronal_y_0,grays,0.0,0.45
+cone_KR_coronal_y_0,grays,0.0,0.45
+cone_KR-PG_coronal_y_0,grays,0.0,0.45
+truth_axial_z_0.5,grays,0.0,0.45
+parallel_KR_axial_z_0.5,grays,0.0,0.45
+parallel_KR-PG_axial_z_0.5,grays,0.0,0.45
+cone_KR_axial_z_0.5,grays,0.0,0.45
+cone_KR-PG_axial_z_0.5,grays,0.0,0.45

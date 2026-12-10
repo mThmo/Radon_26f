@@ -1,0 +1,50 @@
+# Data-level parameters for synthetic experiments (bd blkMgc-83s).
+# Background, numbers and sources: writeup/primers/dose_levels.md.   Loader: src/DoseGrid.jl.
+# Inspect any change with:  julia --project=. experiments/dose_grid_report.jl   (writes output/dose_grid_report/)
+#
+# Noise model (NoiseGen.noisy_sinogram):  N ~ Poisson(I0 e^{-p}),  y = -log(max(N,1)/I0) + N(0, sigma^2).
+# A noise level = a DOSE (realistic incident photons) x a GAUSSIAN SHARE (model knob):
+#   share s = sigma^2 / (1/lambda_med + sigma^2) at the median ray through the object (lambda_med = I0 e^{-median p}),
+#   i.e. sigma^2 = s/(1-s) / lambda_med.  s = 0 is pure Poisson; s -> 1 is Gaussian-dominated.
+# A config is named "<dose>_s<100*share>", e.g. "quarter_s30".  An explicit sigma can be forced in [fixed] (legacy levels).
+
+[scan]
+dose_matching   = "per_view"   # "per_view": I0 below is per detector bin per view, as given.
+                               # "total":    I0 is a clinical per-view flux at reference_views views; with fewer views the
+                               #             same total dose is spread over them: I0_view = I0 * reference_views / angles.
+reference_views = 1000         # ~ clinical views per rotation (Zeng et al. 2015: 1160)
+median_p_floor  = 0.01         # rays with p < floor * p_max count as "outside the object" for lambda_med
+
+# Incident photons per detector bin per view.
+[doses]
+routine   = 1.0e5    # routine clinical dose (common simulation convention)
+quarter   = 2.5e4    # quarter dose (AAPM/Mayo Low Dose CT Grand Challenge convention)
+lodopab   = 4096.0   # LoDoPaB-CT benchmark
+ultra_low = 1.0e3    # below clinical protocols; photon starvation in thick regions
+stress    = 1.0e2    # non-clinical stress test (dimmest rays see < 1 photon)
+
+# Largest line integral after rescaling (p_max): ~4-5 head, ~7 chest (LoDoPaB median per-slice max 6.9), >= 7 abdomen.
+[phantoms]
+shepp_logan = { p_max = 5.0 }   # head phantom
+chest       = { p_max = 7.0 }   # chest X-ray image used as an attenuation map
+default     = { p_max = 5.0 }
+
+# Legacy fixed-sigma levels (the pre-2026-12 benchmark): name = [I0, sigma].
+[fixed]
+old_low       = [1.0e4, 0.02]
+old_high      = [1.0e3, 0.05]
+old_very_high = [1.0e2, 0.10]
+
+# What experiments/akr_benchmark.jl runs (every phantom x dose x share, plus the listed fixed levels).
+[benchmark]
+phantoms     = ["shepp_logan", "chest"]
+doses        = ["lodopab", "ultra_low"]   # where methods differ (routine/quarter: raw data error < 1.5%, all tie)
+gauss_shares = [0.3, 0.0]               # run order: mixed noise first
+fixed        = []              # e.g. ["old_very_high"]
+
+# What experiments/dose_grid_report.jl tabulates (every phantom x dose x share).
+[report]
+phantoms     = ["shepp_logan", "chest"]
+doses        = ["routine", "quarter", "lodopab", "ultra_low", "stress"]
+gauss_shares = [0.0, 0.1, 0.3, 0.5]
+fixed        = ["old_low", "old_high", "old_very_high"]

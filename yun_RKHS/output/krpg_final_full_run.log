@@ -1,0 +1,31 @@
+start: 4 images × 2 levels × 1 seeds, threads 8
+[head_ct_lodopab_s30_seed1] I0 4096, σ 0.0423, p_max 5, 8192 rays, γmax 2^11.0
+[head_ct_lodopab_s30_seed1] FBP         3 s (+Gram   0 s)  NRMSE 0.2965 (edge 0.2279, smooth 0.4382)  PSNR-HVS 20.22  filter=local5+hann1.0
+[head_ct_lodopab_s30_seed1] KR        125 s (+Gram  88 s)  NRMSE 0.2269 (edge 0.2079, smooth 0.2745)  PSNR-HVS 21.90  log2γ=10.0 log2ν=-8.0
+[head_ct_lodopab_s30_seed1] KR-PG     496 s (+Gram   0 s)  NRMSE 0.2271 (edge 0.2085, smooth 0.2740)  PSNR-HVS 21.91  log2γ=10.0 log2ω=-2.0
+[head_ct_ultra_low_s30_seed1] I0 1000, σ 0.0857, p_max 5, 8192 rays, γmax 2^11.0
+[head_ct_ultra_low_s30_seed1] FBP         5 s (+Gram   0 s)  NRMSE 0.3076 (edge 0.2384, smooth 0.4518)  PSNR-HVS 19.80  filter=local5+hann1.0
+[head_ct_ultra_low_s30_seed1] KR        241 s (+Gram 106 s)  NRMSE 0.2660 (edge 0.2534, smooth 0.2994)  PSNR-HVS 20.35  log2γ=9.0 log2ν=-6.0
+[head_ct_ultra_low_s30_seed1] KR-PG     861 s (+Gram   0 s)  NRMSE 0.2645 (edge 0.2539, smooth 0.2929)  PSNR-HVS 20.42  log2γ=9.0 log2ω=-2.0
+[abdomen_lodopab_100_lodopab_s30_seed1] I0 4096, σ 0.1015, p_max 7, 8192 rays, γmax 2^11.0
+[abdomen_lodopab_100_lodopab_s30_seed1] FBP         3 s (+Gram   0 s)  NRMSE 0.1537 (edge 0.2922, smooth 0.0987)  PSNR-HVS 19.69  filter=local9+hann0.7
+[abdomen_lodopab_100_lodopab_s30_seed1] KR        118 s (+Gram  89 s)  NRMSE 0.1618 (edge 0.3109, smooth 0.1016)  PSNR-HVS 19.15  log2γ=8.0 log2ν=-3.0
+[abdomen_lodopab_100_lodopab_s30_seed1] KR-PG     806 s (+Gram   0 s)  NRMSE 0.1538 (edge 0.2879, smooth 0.1016)  PSNR-HVS 19.68  log2γ=8.0 log2ω=-1.0
+[abdomen_lodopab_100_ultra_low_s30_seed1] I0 1000, σ 0.2054, p_max 7, 8192 rays, γmax 2^11.0
+[abdomen_lodopab_100_ultra_low_s30_seed1] FBP         5 s (+Gram   0 s)  NRMSE 0.1705 (edge 0.3154, smooth 0.1150)  PSNR-HVS 18.80  filter=local9+hann0.7
+[abdomen_lodopab_100_ultra_low_s30_seed1] KR        403 s (+Gram 234 s)  NRMSE 0.1899 (edge 0.3558, smooth 0.1254)  PSNR-HVS 17.83  log2γ=2.0 log2ν=-25.0
+[abdomen_lodopab_100_ultra_low_s30_seed1] KR-PG    1418 s (+Gram   0 s)  NRMSE 0.1770 (edge 0.3289, smooth 0.1185)  PSNR-HVS 18.46  log2γ=7.0 log2ω=-1.0
+[shepp_logan_lodopab_s30_seed1] I0 4096, σ 0.0418, p_max 5, 8192 rays, γmax 2^11.0
+[shepp_logan_lodopab_s30_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.4175 (edge 0.4376, smooth 0.3795)  PSNR-HVS 14.52  filter=local5+hann1.0
+[shepp_logan_lodopab_s30_seed1] KR        107 s (+Gram  76 s)  NRMSE 0.3613 (edge 0.3847, smooth 0.3158)  PSNR-HVS 16.15  log2γ=11.0 log2ν=-9.0
+[shepp_logan_lodopab_s30_seed1] KR-PG     685 s (+Gram   0 s)  NRMSE 0.3589 (edge 0.3839, smooth 0.3097)  PSNR-HVS 16.24  log2γ=11.0 log2ω=-3.0
+[shepp_logan_ultra_low_s30_seed1] I0 1000, σ 0.0847, p_max 5, 8192 rays, γmax 2^11.0
+[shepp_logan_ultra_low_s30_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.4219 (edge 0.4391, smooth 0.3895)  PSNR-HVS 14.40  filter=local5+hann1.0
+[shepp_logan_ultra_low_s30_seed1] KR        106 s (+Gram  77 s)  NRMSE 0.3952 (edge 0.4132, smooth 0.3611)  PSNR-HVS 15.10  log2γ=11.0 log2ν=-7.0
+[shepp_logan_ultra_low_s30_seed1] KR-PG     901 s (+Gram   0 s)  NRMSE 0.3924 (edge 0.4108, smooth 0.3577)  PSNR-HVS 15.18  log2γ=11.0 log2ω=-3.0
+[apple_31101_214_lodopab_s30_seed1] I0 4096, σ 0.0785, p_max 5, 8192 rays, γmax 2^11.0
+[apple_31101_214_lodopab_s30_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.1286 (edge 0.1496, smooth 0.1134)  PSNR-HVS 19.93  filter=local9+hann0.7
+[apple_31101_214_lodopab_s30_seed1] KR        104 s (+Gram  76 s)  NRMSE 0.1258 (edge 0.1651, smooth 0.0930)  PSNR-HVS 19.23  log2γ=8.0 log2ν=-5.0
+[apple_31101_214_lodopab_s30_seed1] KR-PG     377 s (+Gram   0 s)  NRMSE 0.1162 (edge 0.1367, smooth 0.1012)  PSNR-HVS 20.10  log2γ=9.0 log2ω=0.0
+deadline 21:50 reached: stopping
+ALL DONE

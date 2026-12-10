@@ -1,0 +1,15 @@
+[ Info: γ = 2^6: Gram matrix + CV
+[ Info: γ = 2^8: Gram matrix + CV
+[ Info: γ = 2^10: Gram matrix + CV
+[ Info: done; results in C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\phantom_study_hires
+
+Relative RMSE (mean over 2 test draws). *FBP best uses the true image to pick its window.
+phantom          I0 |     FBP ramp   FBP Wiener    FBP best*   KR untuned KR-PG γ=2^10     KR-Gauss   KR-Poisson        KR-PG| chosen γ (PG, Gauss, Poisson)
+shepp_logan      30 |        1.079        0.552        0.538        0.533        0.533        0.521        0.534        0.533| 2^10, 2^10, 2^10  (σ²_PG=0.01)
+shepp_logan     300 |        0.715        0.439        0.443        0.412        0.412        0.425        0.461        0.412| 2^10, 2^10, 2^8  (σ²_PG=0.01)
+chest_normal     30 |        1.495        0.306        0.288        0.508        0.508        0.288        0.257        0.255| 2^6, 2^6, 2^6  (σ²_PG=0.01)
+chest_normal    300 |        0.861        0.197        0.187        0.342        0.342        0.185        0.180        0.180| 2^6, 2^6, 2^6  (σ²_PG=0.01)
+
+Overall mean ± sd of the paired difference to KR-PG (positive = worse than KR-PG):
+I0=30: FBP ramp 1.287 (+0.893 ± 0.401) | FBP Wiener 0.429 (+0.035 ± 0.019) | FBP best* 0.413 (+0.019 ± 0.016) | KR untuned 0.520 (+0.126 ± 0.146) | KR-PG γ=2^10 0.520 (+0.126 ± 0.146) | KR-Gauss 0.405 (+0.011 ± 0.026) | KR-Poisson 0.396 (+0.002 ± 0.000) | KR-PG 0.394 (+0.000 ± 0.000)
+I0=300: FBP ramp 0.788 (+0.492 ± 0.218) | FBP Wiener 0.318 (+0.022 ± 0.006) | FBP best* 0.315 (+0.019 ± 0.014) | KR untuned 0.377 (+0.081 ± 0.093) | KR-PG γ=2^10 0.377 (+0.081 ± 0.093) | KR-Gauss 0.305 (+0.009 ± 0.005) | KR-Poisson 0.320 (+0.024 ± 0.029) | KR-PG 0.296 (+0.000 ± 0.000)

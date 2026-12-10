@@ -1,0 +1,9 @@
+start (sinogram) from krpg_study: 1 images × 4 levels × 1 seeds, threads 8
+[chest_bench_lodopab_s0_seed1] KR rerun: scale 0.55221, mismatch with the study 2.4e-08
+[chest_bench_lodopab_s0_seed1] sinogram  σ² 0.00095 (true 0.00000)  log2γ 11.0 log2ω  -1.0  NRMSE 0.1614   785 s
+[chest_bench_lodopab_s30_seed1] KR rerun: scale 0.55221, mismatch with the study 2.5e-08
+[chest_bench_lodopab_s30_seed1] sinogram  σ² 0.00710 (true 0.00398)  log2γ  9.0 log2ω  -1.0  NRMSE 0.1643   782 s
+[chest_bench_ultra_low_s0_seed1] no saved data: skipped
+[chest_bench_ultra_low_s30_seed1] KR rerun: scale 0.55221, mismatch with the study 2.5e-08
+[chest_bench_ultra_low_s30_seed1] sinogram  σ² 0.01900 (true 0.01629)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1914  1013 s
+ALL DONE

@@ -1,0 +1,6 @@
+panel,colormap,lo,hi
+truth,grays,0.0,10.0
+KR-PG,grays,0.0,10.0
+KR-PG_error,inferno,0,3.3758277221318584
+sum_kernel,grays,0.0,10.0
+sum_kernel_error,inferno,0,3.3758277221318584

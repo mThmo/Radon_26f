@@ -1,0 +1,11 @@
+[ Info: Gram matrix M=64 N=32
+[ Info: done
+I0=   30 σ=0.02 | FBP ramp 2.62 wien 1.75 best 1.76 | Gauss 1.65 (or 1.65) | Poisson 1.62 (or 1.62) | PG 1.62 (or 1.62) σ²cv=0.03
+I0=  100 σ=0.02 | FBP ramp 2.40 wien 1.66 best 1.67 | Gauss 1.53 (or 1.53) | Poisson 1.46 (or 1.46) | PG 1.47 (or 1.46) σ²cv=0.1
+I0=  300 σ=0.02 | FBP ramp 1.80 wien 1.54 best 1.54 | Gauss 1.38 (or 1.38) | Poisson 1.33 (or 1.33) | PG 1.36 (or 1.33) σ²cv=0.1
+I0=   30 σ=0.10 | FBP ramp 2.47 wien 1.75 best 1.76 | Gauss 1.67 (or 1.67) | Poisson 1.64 (or 1.64) | PG 1.64 (or 1.64) σ²cv=0.03
+I0=  100 σ=0.10 | FBP ramp 2.46 wien 1.68 best 1.69 | Gauss 1.58 (or 1.58) | Poisson 1.52 (or 1.51) | PG 1.52 (or 1.51) σ²cv=0.1
+I0=  300 σ=0.10 | FBP ramp 1.86 wien 1.54 best 1.53 | Gauss 1.41 (or 1.41) | Poisson 1.37 (or 1.37) | PG 1.39 (or 1.37) σ²cv=0.1
+I0=   30 σ=0.30 | FBP ramp 2.82 wien 1.80 best 1.80 | Gauss 1.72 (or 1.72) | Poisson 1.73 (or 1.73) | PG 1.70 (or 1.70) σ²cv=0.1
+I0=  100 σ=0.30 | FBP ramp 2.63 wien 1.72 best 1.73 | Gauss 1.61 (or 1.61) | Poisson 1.58 (or 1.58) | PG 1.59 (or 1.58) σ²cv=0.3
+I0=  300 σ=0.30 | FBP ramp 2.25 wien 1.65 best 1.64 | Gauss 1.54 (or 1.54) | Poisson 1.56 (or 1.56) | PG 1.53 (or 1.51) σ²cv=0.3

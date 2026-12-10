@@ -1,0 +1,19 @@
+19:53:14  start: base M=128 N=64 (NM=8192); threads=8; smoke=false
+19:53:16  stored fine scan: 24576 candidate rays (4x detector density, all angles)
+19:56:27  CV γ=2^8: [14.7802, 11.2601, 11.0836, 12.6567, 15.9776, 21.6846, 32.7238]
+19:58:53  CV γ=2^10: [8.3256, 6.2029, 5.2308, 5.514, 7.3515, 12.6719, 29.3638]
+20:01:14  CV γ=2^12: [5.6522, 4.6047, 4.2764, 4.953, 7.7306, 19.929, 73.2409]
+20:01:14  chosen γ=2^12 ω=2^-2 (kept fixed for every refit)
+20:01:36  base fit (21 s); full-image rel. error 0.3228
+20:01:39  budget: 7164 extra rays (= the variance-patch rule of kr_roi.jl; 29% of the stored candidates)
+20:01:53  round 1: residuals of 24576 unused rays (13 s); mean r² 6.771 (1 = noise level), max smoothed 213.08
+20:02:55  round 1: +3582 rays -> NM=11774, refit 60 s (warm start); full-image rel. error 0.2997
+20:03:11  round 2: residuals of 20994 unused rays (16 s); mean r² 1.744 (1 = noise level), max smoothed 8.55
+20:04:40  round 2: +3582 rays -> NM=15356, refit 87 s (warm start); full-image rel. error 0.2961
+20:06:49  variance: refit 127 s
+20:08:55  random: refit 125 s
+20:09:00  base      extra=    0 | full 0.3228 | patch A 0.2555 | patch B 0.2981
+20:09:13  variance  extra= 7164 | full 0.3133 | patch A 0.2324 | patch B 0.2652
+20:09:21  random    extra= 7164 | full 0.3172 | patch A 0.2506 | patch B 0.3007
+20:09:30  residual  extra= 7164 | full 0.2961 | patch A 0.2354 | patch B 0.2642
+20:22:07  ALL DONE

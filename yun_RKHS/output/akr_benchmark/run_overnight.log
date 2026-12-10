@@ -1,0 +1,137 @@
+start: M=128 N=64 P=512 threads=8 smoke=false filter=""
+[shepp_logan_lodopab_s30] I0=4096 σ=0.0418457 (share 0.30) p_max=5: mean photons on the dimmest ray 27.60; 24576 candidates for refinement
+[shepp_logan_lodopab_s30] FBP-oracle/base          rays   8192 |     0.1 s | full 0.4175 | edge 0.4376 | smooth 0.3795 | PSNR 18.64 PSNR-HVS 14.52 UQI 0.289 UQI-HVS 0.287  best: local5+hann1.0
+[shepp_logan_lodopab_s30] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.4160 | edge 0.4197 | smooth 0.4095 | PSNR 18.67 PSNR-HVS 14.52 UQI 0.296 UQI-HVS 0.310  best: local9+hann0.5
+[shepp_logan_lodopab_s30] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.4238 | edge 0.3598 | smooth 0.5179 | PSNR 18.51 PSNR-HVS 14.18 UQI 0.311 UQI-HVS 0.305  best: local9+hann0.35
+[shepp_logan_lodopab_s30] YunKR/base               rays   8192 |   154.4 s | full 0.3613 | edge 0.3847 | smooth 0.3158 | PSNR 19.89 PSNR-HVS 16.16 UQI 0.296 UQI-HVS 0.295  γ=2^11.0 ν=2^-9.0
+[shepp_logan_lodopab_s30] PG-KR/base               rays   8192 |  1910.6 s | full 0.3565 | edge 0.3886 | smooth 0.2913 | PSNR 20.01 PSNR-HVS 16.32 UQI 0.298 UQI-HVS 0.300  γ=2^11.0 ω=2^-2.0
+[shepp_logan_lodopab_s30] PoissonKR/base           rays   8192 |  1717.2 s | full 0.3578 | edge 0.3896 | smooth 0.2930 | PSNR 19.98 PSNR-HVS 16.28 UQI 0.298 UQI-HVS 0.299  γ=2^11.0 ω=2^-1.0
+[shepp_logan_lodopab_s30] YunKR/uniform256         rays  16384 |   209.9 s | full 0.3391 | edge 0.3727 | smooth 0.2695 | PSNR 20.45 PSNR-HVS 16.89 UQI 0.304 UQI-HVS 0.306  γ=2^11.0 ν=2^-8.5
+[shepp_logan_lodopab_s30] PG-KR/uniform256         rays  16384 |   315.3 s | full 0.3365 | edge 0.3708 | smooth 0.2650 | PSNR 20.51 PSNR-HVS 16.99 UQI 0.305 UQI-HVS 0.306  γ=2^11.0 ω=2^-2.0
+[shepp_logan_lodopab_s30]   AKR round 1: mean r² 2.75, 6533 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 2: mean r² 1.59, 3862 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 3: mean r² 1.39, 1095 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 4: mean r² 1.31, 292 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 5: mean r² 1.28, 60 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 6: mean r² 1.27, 43 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 7: mean r² 1.27, 15 significant candidates
+[shepp_logan_lodopab_s30]   AKR round 8: mean r² 1.26, 1 significant candidates
+[shepp_logan_lodopab_s30] AKR                      rays  13794 |  2125.7 s | full 0.3363 | edge 0.3665 | smooth 0.2749 | PSNR 20.52 PSNR-HVS 16.99 UQI 0.303 UQI-HVS 0.303  8 rounds, +5602 rays (base 1911 s + refinement 215 s)
+[chest_lodopab_s30] I0=4096 σ=0.0630715 (share 0.30) p_max=7: mean photons on the dimmest ray 3.74; 24576 candidates for refinement
+[chest_lodopab_s30] FBP-oracle/base          rays   8192 |     0.1 s | full 0.1830 | edge 0.2461 | smooth 0.1442 | PSNR 21.09 PSNR-HVS 16.72 UQI 0.366 UQI-HVS 0.329  best: local5+hann1.0
+[chest_lodopab_s30] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.1784 | edge 0.2357 | smooth 0.1440 | PSNR 21.31 PSNR-HVS 16.98 UQI 0.374 UQI-HVS 0.334  best: local9+hann0.5
+[chest_lodopab_s30] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.1863 | edge 0.2138 | smooth 0.1718 | PSNR 20.94 PSNR-HVS 16.59 UQI 0.386 UQI-HVS 0.335  best: local9+hann0.35
+[chest_lodopab_s30] YunKR/base               rays   8192 |   150.4 s | full 0.1728 | edge 0.2645 | smooth 0.1051 | PSNR 21.59 PSNR-HVS 17.09 UQI 0.368 UQI-HVS 0.372  γ=2^8.0 ν=2^-5.0
+[chest_lodopab_s30] PG-KR/base               rays   8192 |   197.8 s | full 0.1636 | edge 0.2473 | smooth 0.1032 | PSNR 22.07 PSNR-HVS 17.69 UQI 0.386 UQI-HVS 0.367  γ=2^9.0 ω=2^0.0
+[chest_lodopab_s30] PoissonKR/base           rays   8192 |  2991.7 s | full 0.1761 | edge 0.2569 | smooth 0.1208 | PSNR 21.43 PSNR-HVS 16.97 UQI 0.367 UQI-HVS 0.359  γ=2^8.0 ω=2^-12.0
+[chest_lodopab_s30] YunKR/uniform256         rays  16384 |   218.8 s | full 0.1590 | edge 0.2408 | smooth 0.0998 | PSNR 22.31 PSNR-HVS 18.00 UQI 0.396 UQI-HVS 0.377  γ=2^9.0 ν=2^-4.5
+[chest_lodopab_s30] PG-KR/uniform256         rays  16384 |   341.8 s | full 0.1518 | edge 0.2162 | smooth 0.1092 | PSNR 22.72 PSNR-HVS 18.44 UQI 0.414 UQI-HVS 0.377  γ=2^10.0 ω=2^-0.5
+[chest_lodopab_s30]   AKR round 1: mean r² 1.37, 2363 significant candidates
+[chest_lodopab_s30]   AKR round 2: mean r² 1.17, 312 significant candidates
+[chest_lodopab_s30]   AKR round 3: mean r² 1.14, 75 significant candidates
+[chest_lodopab_s30]   AKR round 4: mean r² 1.13, 12 significant candidates
+[chest_lodopab_s30]   AKR round 5: mean r² 1.13, 3 significant candidates
+[chest_lodopab_s30]   AKR round 6: mean r² 1.13, 2 significant candidates
+[chest_lodopab_s30]   AKR round 7: mean r² 1.13, 1 significant candidates
+[chest_lodopab_s30]   AKR round 8: mean r² 1.13, 3 significant candidates
+[chest_lodopab_s30] AKR                      rays  10648 |   387.1 s | full 0.1594 | edge 0.2383 | smooth 0.1035 | PSNR 22.29 PSNR-HVS 17.96 UQI 0.390 UQI-HVS 0.371  8 rounds, +2456 rays (base 198 s + refinement 189 s)
+[shepp_logan_ultra_low_s30] I0=1000 σ=0.0846897 (share 0.30) p_max=5: mean photons on the dimmest ray 6.74; 24576 candidates for refinement
+[shepp_logan_ultra_low_s30] FBP-oracle/base          rays   8192 |     0.1 s | full 0.4219 | edge 0.4391 | smooth 0.3895 | PSNR 18.55 PSNR-HVS 14.40 UQI 0.283 UQI-HVS 0.278  best: local5+hann1.0
+[shepp_logan_ultra_low_s30] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.4195 | edge 0.4201 | smooth 0.4183 | PSNR 18.60 PSNR-HVS 14.42 UQI 0.291 UQI-HVS 0.307  best: local9+hann0.5
+[shepp_logan_ultra_low_s30] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.4269 | edge 0.3634 | smooth 0.5207 | PSNR 18.44 PSNR-HVS 14.09 UQI 0.304 UQI-HVS 0.296  best: local9+hann0.35
+[shepp_logan_ultra_low_s30] YunKR/base               rays   8192 |   133.0 s | full 0.3952 | edge 0.4132 | smooth 0.3611 | PSNR 19.12 PSNR-HVS 15.10 UQI 0.283 UQI-HVS 0.283  γ=2^11.0 ν=2^-7.0
+[shepp_logan_ultra_low_s30] PG-KR/base               rays   8192 |   278.8 s | full 0.3942 | edge 0.4082 | smooth 0.3681 | PSNR 19.14 PSNR-HVS 15.14 UQI 0.282 UQI-HVS 0.282  γ=2^11.0 ω=2^-3.0
+[shepp_logan_ultra_low_s30] PoissonKR/base           rays   8192 |   728.3 s | full 0.3912 | edge 0.4245 | smooth 0.3238 | PSNR 19.20 PSNR-HVS 15.24 UQI 0.283 UQI-HVS 0.286  γ=2^11.0 ω=2^-1.0
+[shepp_logan_ultra_low_s30] YunKR/uniform256         rays  16384 |   210.9 s | full 0.3679 | edge 0.3916 | smooth 0.3218 | PSNR 19.74 PSNR-HVS 15.93 UQI 0.294 UQI-HVS 0.294  γ=2^11.0 ν=2^-7.0
+[shepp_logan_ultra_low_s30] PG-KR/uniform256         rays  16384 |   326.8 s | full 0.3663 | edge 0.3864 | smooth 0.3277 | PSNR 19.78 PSNR-HVS 16.00 UQI 0.294 UQI-HVS 0.291  γ=2^11.0 ω=2^-3.0
+[shepp_logan_ultra_low_s30]   AKR round 1: mean r² 1.73, 4414 significant candidates
+[shepp_logan_ultra_low_s30]   AKR round 2: mean r² 1.34, 1703 significant candidates
+[shepp_logan_ultra_low_s30]   AKR round 3: mean r² 1.21, 197 significant candidates
+[shepp_logan_ultra_low_s30]   AKR round 4: mean r² 1.19, 51 significant candidates
+[shepp_logan_ultra_low_s30]   AKR round 5: mean r² 1.18, 24 significant candidates
+[shepp_logan_ultra_low_s30]   AKR round 6: mean r² 1.18, 4 significant candidates
+[shepp_logan_ultra_low_s30]   AKR round 7: mean r² 1.18, 0 significant candidates
+[shepp_logan_ultra_low_s30] AKR                      rays  12219 |   475.2 s | full 0.3698 | edge 0.3823 | smooth 0.3465 | PSNR 19.69 PSNR-HVS 15.86 UQI 0.291 UQI-HVS 0.287  7 rounds, +4027 rays (base 279 s + refinement 196 s)
+[chest_ultra_low_s30] I0=1000 σ=0.127648 (share 0.30) p_max=7: mean photons on the dimmest ray 0.91; 24576 candidates for refinement
+[chest_ultra_low_s30] FBP-oracle/base          rays   8192 |     0.1 s | full 0.2029 | edge 0.2722 | smooth 0.1605 | PSNR 20.20 PSNR-HVS 15.75 UQI 0.346 UQI-HVS 0.315  best: spectral
+[chest_ultra_low_s30] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.1941 | edge 0.2733 | smooth 0.1426 | PSNR 20.58 PSNR-HVS 16.18 UQI 0.340 UQI-HVS 0.321  best: local9+hann0.35
+[chest_ultra_low_s30] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.2002 | edge 0.2315 | smooth 0.1837 | PSNR 20.31 PSNR-HVS 16.01 UQI 0.372 UQI-HVS 0.325  best: spectral
+[chest_ultra_low_s30] YunKR/base               rays   8192 |   127.6 s | full 0.1957 | edge 0.2899 | smooth 0.1299 | PSNR 20.51 PSNR-HVS 15.92 UQI 0.342 UQI-HVS 0.352  γ=2^8.0 ν=2^-3.0
+[chest_ultra_low_s30] PG-KR/base               rays   8192 |   261.0 s | full 0.1916 | edge 0.2802 | smooth 0.1308 | PSNR 20.69 PSNR-HVS 16.13 UQI 0.344 UQI-HVS 0.342  γ=2^8.0 ω=2^-1.0
+[chest_ultra_low_s30] PoissonKR/base           rays   8192 |   300.8 s | full 0.1997 | edge 0.2897 | smooth 0.1387 | PSNR 20.33 PSNR-HVS 15.80 UQI 0.327 UQI-HVS 0.331  γ=2^8.0 ω=2^1.0
+[chest_ultra_low_s30] YunKR/uniform256         rays  16384 |   213.2 s | full 0.1861 | edge 0.2755 | smooth 0.1237 | PSNR 20.95 PSNR-HVS 16.41 UQI 0.348 UQI-HVS 0.355  γ=2^8.0 ν=2^-3.5
+[chest_ultra_low_s30] PG-KR/uniform256         rays  16384 |   399.5 s | full 0.1836 | edge 0.2692 | smooth 0.1246 | PSNR 21.06 PSNR-HVS 16.56 UQI 0.352 UQI-HVS 0.349  γ=2^8.0 ω=2^-1.5
+[chest_ultra_low_s30]   AKR round 1: mean r² 1.17, 1170 significant candidates
+[chest_ultra_low_s30]   AKR round 2: mean r² 1.07, 117 significant candidates
+[chest_ultra_low_s30]   AKR round 3: mean r² 1.05, 23 significant candidates
+[chest_ultra_low_s30]   AKR round 4: mean r² 1.05, 17 significant candidates
+[chest_ultra_low_s30]   AKR round 5: mean r² 1.05, 1 significant candidates
+[chest_ultra_low_s30]   AKR round 6: mean r² 1.05, 0 significant candidates
+[chest_ultra_low_s30] AKR                      rays   9520 |   498.9 s | full 0.1877 | edge 0.2761 | smooth 0.1265 | PSNR 20.87 PSNR-HVS 16.33 UQI 0.346 UQI-HVS 0.345  6 rounds, +1328 rays (base 261 s + refinement 238 s)
+[shepp_logan_lodopab_s0] I0=4096 σ=0 (share 0.00) p_max=5: mean photons on the dimmest ray 27.60; 24576 candidates for refinement
+[shepp_logan_lodopab_s0] FBP-oracle/base          rays   8192 |     0.1 s | full 0.4171 | edge 0.4369 | smooth 0.3796 | PSNR 18.65 PSNR-HVS 14.53 UQI 0.291 UQI-HVS 0.288  best: local5+hann1.0
+[shepp_logan_lodopab_s0] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.4159 | edge 0.4192 | smooth 0.4101 | PSNR 18.67 PSNR-HVS 14.52 UQI 0.297 UQI-HVS 0.310  best: local9+hann0.5
+[shepp_logan_lodopab_s0] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.4239 | edge 0.3594 | smooth 0.5186 | PSNR 18.51 PSNR-HVS 14.18 UQI 0.312 UQI-HVS 0.306  best: local9+hann0.35
+[shepp_logan_lodopab_s0] YunKR/base               rays   8192 |   122.3 s | full 0.3525 | edge 0.3824 | smooth 0.2921 | PSNR 20.11 PSNR-HVS 16.44 UQI 0.300 UQI-HVS 0.302  γ=2^11.0 ν=2^-9.0
+[shepp_logan_lodopab_s0] PG-KR/base               rays   8192 |  1018.4 s | full 0.3486 | edge 0.3877 | smooth 0.2657 | PSNR 20.20 PSNR-HVS 16.58 UQI 0.303 UQI-HVS 0.307  γ=2^11.0 ω=2^-1.0
+[shepp_logan_lodopab_s0] YunKR/uniform256         rays  16384 |   206.3 s | full 0.3341 | edge 0.3681 | smooth 0.2634 | PSNR 20.57 PSNR-HVS 17.06 UQI 0.307 UQI-HVS 0.308  γ=2^11.0 ν=2^-9.0
+[shepp_logan_lodopab_s0] PG-KR/uniform256         rays  16384 |   291.6 s | full 0.3316 | edge 0.3732 | smooth 0.2409 | PSNR 20.64 PSNR-HVS 17.18 UQI 0.309 UQI-HVS 0.313  γ=2^11.0 ω=2^-0.5
+[shepp_logan_lodopab_s0]   AKR round 1: mean r² 7.37, 7782 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 2: mean r² 1.74, 5096 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 3: mean r² 1.48, 1961 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 4: mean r² 1.33, 366 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 5: mean r² 1.29, 103 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 6: mean r² 1.28, 33 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 7: mean r² 1.27, 22 significant candidates
+[shepp_logan_lodopab_s0]   AKR round 8: mean r² 1.27, 2 significant candidates
+[shepp_logan_lodopab_s0] AKR                      rays  14775 |  1164.5 s | full 0.3275 | edge 0.3624 | smooth 0.2543 | PSNR 20.75 PSNR-HVS 17.32 UQI 0.309 UQI-HVS 0.310  8 rounds, +6583 rays (base 1018 s + refinement 146 s)
+[chest_lodopab_s0] I0=4096 σ=0 (share 0.00) p_max=7: mean photons on the dimmest ray 3.74; 24576 candidates for refinement
+[chest_lodopab_s0] FBP-oracle/base          rays   8192 |     0.1 s | full 0.1812 | edge 0.2431 | smooth 0.1431 | PSNR 21.18 PSNR-HVS 16.83 UQI 0.370 UQI-HVS 0.332  best: local5+hann1.0
+[chest_lodopab_s0] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.1761 | edge 0.2330 | smooth 0.1418 | PSNR 21.43 PSNR-HVS 17.14 UQI 0.381 UQI-HVS 0.338  best: local9+hann0.5
+[chest_lodopab_s0] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.1834 | edge 0.2109 | smooth 0.1690 | PSNR 21.07 PSNR-HVS 16.75 UQI 0.393 UQI-HVS 0.339  best: local9+hann0.35
+[chest_lodopab_s0] YunKR/base               rays   8192 |   149.3 s | full 0.1707 | edge 0.2642 | smooth 0.1005 | PSNR 21.69 PSNR-HVS 17.19 UQI 0.371 UQI-HVS 0.377  γ=2^8.0 ν=2^-5.0
+[chest_lodopab_s0] PG-KR/base               rays   8192 |  1728.6 s | full 0.1640 | edge 0.2173 | smooth 0.1318 | PSNR 22.04 PSNR-HVS 17.63 UQI 0.404 UQI-HVS 0.361  γ=2^11.0 ω=2^-1.0
+[chest_lodopab_s0] YunKR/uniform256         rays  16384 |   234.8 s | full 0.1562 | edge 0.2366 | smooth 0.0981 | PSNR 22.47 PSNR-HVS 18.19 UQI 0.401 UQI-HVS 0.382  γ=2^9.0 ν=2^-5.0
+[chest_lodopab_s0] PG-KR/uniform256         rays  16384 |   334.0 s | full 0.1456 | edge 0.2010 | smooth 0.1104 | PSNR 23.08 PSNR-HVS 18.81 UQI 0.433 UQI-HVS 0.383  γ=2^11.0 ω=2^-0.5
+[chest_lodopab_s0]   AKR round 1: mean r² 1.85, 4200 significant candidates
+[chest_lodopab_s0]   AKR round 2: mean r² 1.33, 1517 significant candidates
+[chest_lodopab_s0]   AKR round 3: mean r² 1.21, 228 significant candidates
+[chest_lodopab_s0]   AKR round 4: mean r² 1.19, 73 significant candidates
+[chest_lodopab_s0]   AKR round 5: mean r² 1.18, 22 significant candidates
+[chest_lodopab_s0]   AKR round 6: mean r² 1.18, 4 significant candidates
+[chest_lodopab_s0]   AKR round 7: mean r² 1.18, 1 significant candidates
+[chest_lodopab_s0]   AKR round 8: mean r² 1.18, 1 significant candidates
+[chest_lodopab_s0] AKR                      rays  12086 |  1858.8 s | full 0.1548 | edge 0.2069 | smooth 0.1231 | PSNR 22.54 PSNR-HVS 18.16 UQI 0.419 UQI-HVS 0.371  8 rounds, +3894 rays (base 1729 s + refinement 130 s)
+[shepp_logan_ultra_low_s0] I0=1000 σ=0 (share 0.00) p_max=5: mean photons on the dimmest ray 6.74; 24576 candidates for refinement
+[shepp_logan_ultra_low_s0] FBP-oracle/base          rays   8192 |     0.1 s | full 0.4208 | edge 0.4376 | smooth 0.3894 | PSNR 18.57 PSNR-HVS 14.43 UQI 0.286 UQI-HVS 0.281  best: local5+hann1.0
+[shepp_logan_ultra_low_s0] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.4188 | edge 0.4188 | smooth 0.4188 | PSNR 18.61 PSNR-HVS 14.43 UQI 0.293 UQI-HVS 0.309  best: local9+hann0.5
+[shepp_logan_ultra_low_s0] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.4266 | edge 0.3623 | smooth 0.5214 | PSNR 18.45 PSNR-HVS 14.10 UQI 0.306 UQI-HVS 0.299  best: local9+hann0.35
+[shepp_logan_ultra_low_s0] YunKR/base               rays   8192 |   110.0 s | full 0.3836 | edge 0.4104 | smooth 0.3308 | PSNR 19.37 PSNR-HVS 15.43 UQI 0.288 UQI-HVS 0.290  γ=2^11.0 ν=2^-7.0
+[shepp_logan_ultra_low_s0] PG-KR/base               rays   8192 |   385.7 s | full 0.3753 | edge 0.4055 | smooth 0.3149 | PSNR 19.56 PSNR-HVS 15.69 UQI 0.290 UQI-HVS 0.291  γ=2^11.0 ω=2^-2.0
+[shepp_logan_ultra_low_s0] YunKR/uniform256         rays  16384 |   225.9 s | full 0.3592 | edge 0.3895 | smooth 0.2982 | PSNR 19.94 PSNR-HVS 16.19 UQI 0.297 UQI-HVS 0.299  γ=2^11.0 ν=2^-7.0
+[shepp_logan_ultra_low_s0] PG-KR/uniform256         rays  16384 |   325.9 s | full 0.3497 | edge 0.3818 | smooth 0.2840 | PSNR 20.18 PSNR-HVS 16.52 UQI 0.300 UQI-HVS 0.300  γ=2^11.0 ω=2^-2.0
+[shepp_logan_ultra_low_s0]   AKR round 1: mean r² 2.87, 4882 significant candidates
+[shepp_logan_ultra_low_s0]   AKR round 2: mean r² 1.41, 2259 significant candidates
+[shepp_logan_ultra_low_s0]   AKR round 3: mean r² 1.24, 354 significant candidates
+[shepp_logan_ultra_low_s0]   AKR round 4: mean r² 1.20, 76 significant candidates
+[shepp_logan_ultra_low_s0]   AKR round 5: mean r² 1.19, 30 significant candidates
+[shepp_logan_ultra_low_s0]   AKR round 6: mean r² 1.19, 12 significant candidates
+[shepp_logan_ultra_low_s0]   AKR round 7: mean r² 1.19, 0 significant candidates
+[shepp_logan_ultra_low_s0] AKR                      rays  12760 |   509.4 s | full 0.3521 | edge 0.3773 | smooth 0.3024 | PSNR 20.12 PSNR-HVS 16.41 UQI 0.297 UQI-HVS 0.297  7 rounds, +4568 rays (base 386 s + refinement 124 s)
+[chest_ultra_low_s0] I0=1000 σ=0 (share 0.00) p_max=7: mean photons on the dimmest ray 0.91; 24576 candidates for refinement
+[chest_ultra_low_s0] FBP-oracle/base          rays   8192 |     0.1 s | full 0.2006 | edge 0.2794 | smooth 0.1500 | PSNR 20.30 PSNR-HVS 15.85 UQI 0.334 UQI-HVS 0.314  best: local5+hann0.7
+[chest_ultra_low_s0] FBP-oracle/uniform256    rays  16384 |     0.1 s | full 0.1909 | edge 0.2700 | smooth 0.1391 | PSNR 20.73 PSNR-HVS 16.34 UQI 0.344 UQI-HVS 0.325  best: local9+hann0.35
+[chest_ultra_low_s0] FBP-oracle/all512        rays  32768 |     0.1 s | full 0.2014 | edge 0.2265 | smooth 0.1885 | PSNR 20.26 PSNR-HVS 15.99 UQI 0.374 UQI-HVS 0.325  best: spectral
+[chest_ultra_low_s0] YunKR/base               rays   8192 |   128.9 s | full 0.1943 | edge 0.2830 | smooth 0.1340 | PSNR 20.57 PSNR-HVS 16.01 UQI 0.344 UQI-HVS 0.352  γ=2^8.0 ν=2^-4.0
+[chest_ultra_low_s0] PG-KR/base               rays   8192 |   398.9 s | full 0.1847 | edge 0.2491 | smooth 0.1450 | PSNR 21.01 PSNR-HVS 16.44 UQI 0.366 UQI-HVS 0.343  γ=2^10.0 ω=2^-1.0
+[chest_ultra_low_s0] YunKR/uniform256         rays  16384 |   227.9 s | full 0.1821 | edge 0.2740 | smooth 0.1164 | PSNR 21.13 PSNR-HVS 16.62 UQI 0.355 UQI-HVS 0.364  γ=2^8.0 ν=2^-3.5
+[chest_ultra_low_s0] PG-KR/uniform256         rays  16384 |   363.9 s | full 0.1707 | edge 0.2343 | smooth 0.1306 | PSNR 21.70 PSNR-HVS 17.20 UQI 0.386 UQI-HVS 0.359  γ=2^10.0 ω=2^-1.0
+[chest_ultra_low_s0]   AKR round 1: mean r² 1.31, 1897 significant candidates
+[chest_ultra_low_s0]   AKR round 2: mean r² 1.13, 185 significant candidates
+[chest_ultra_low_s0]   AKR round 3: mean r² 1.11, 46 significant candidates
+[chest_ultra_low_s0]   AKR round 4: mean r² 1.11, 23 significant candidates
+[chest_ultra_low_s0]   AKR round 5: mean r² 1.11, 14 significant candidates
+[chest_ultra_low_s0]   AKR round 6: mean r² 1.11, 4 significant candidates
+[chest_ultra_low_s0]   AKR round 7: mean r² 1.11, 0 significant candidates
+[chest_ultra_low_s0] AKR                      rays  10361 |   509.3 s | full 0.1792 | edge 0.2440 | smooth 0.1389 | PSNR 21.27 PSNR-HVS 16.73 UQI 0.373 UQI-HVS 0.347  7 rounds, +2169 rays (base 399 s + refinement 110 s)
+ALL DONE -> C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\akr_benchmark\results.csv

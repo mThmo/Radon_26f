@@ -1,0 +1,80 @@
+% FBP background info for slideshow
+% Material cut from Section 1 of writeup/full_paper/MAIN_DRAFT.tex (9 Dec 2026, task blkMgc-pcv), kept here for the talk.
+% The paper keeps: the definitions, the Fourier slice theorem with proof, the ramp filter, Ludwig's and Nievergelt's
+% formulas, the Wiener filter, and one sentence each on windows and sampling. Everything below is extra detail.
+% Notation as in the paper: theta_phi = (cos phi, sin phi), R_theta f(s) = Rf(theta, s), frequency omega,
+% F_1 g(omega) = int g(s) e^{-2 pi i s omega} ds.
+% Figures that go with it: slideshow/talk/figures/bp_{1,4,16,180}.png (smearing), fbp_{1,4,16,180}.png,
+% filters.png (windows), fourier_slice.png, sino_build_*.png (how a sinogram is built).
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs,bm}
+\newtheorem{proposition}{Proposition}
+\newcommand{\bz}{{\bf z}}
+\begin{document}
+
+\section*{FBP background info for slideshow}
+
+\subsection*{1. Radon versus X-ray transform in higher dimensions}
+For $f$ on $\mathbb R^n$, the Radon transform integrates over hyperplanes,
+$\mathscr Rf(\theta,s)=\int_{\theta^\perp}f(s\theta+\bm\eta)\,d\bm\eta$, $\theta\in S^{n-1}$, $s\in\mathbb R$, and the X-ray
+transform over lines, $\mathscr Xf(\theta,\mathbf x)=\int_{\mathbb R}f(\mathbf x+t\theta)\,dt$, $\mathbf x\in\theta^\perp$. In the plane
+a hyperplane is a line: with $\theta^\perp$ also denoting the unit vector obtained by rotating $\theta$ by $90^\circ$,
+$\{\bz:\bz\cdot\theta=s\}=\{s\theta+t\theta^\perp:t\in\mathbb R\}$, so $\mathscr Rf(\theta,s)=\mathscr Xf(\theta^\perp,s\theta)$.
+In higher dimensions the two differ: the Radon transform integrates over $(n-1)$-dimensional hyperplanes, the X-ray transform
+over lines. (Scanners measure the X-ray transform.)
+
+\emph{Slide idea:} in 3D, one Radon datum is a whole plane integral; one X-ray datum is one beam.
+
+\subsection*{2. Why it is called a sinogram}
+For $n=2$ the function $(\theta,s)\mapsto\mathscr Rf(\theta,s)$ is the \emph{sinogram}: a single point $\bz$ of $f$ contributes
+only to the lines through it, $s=\bz\cdot\theta_\phi=|\bz|\cos(\phi-\arg\bz)$, which is a sine curve in the $(\phi,s)$ plane.
+
+\emph{Slide idea:} \texttt{sino\_build\_1..3, sino\_build\_full}.
+
+\subsection*{3. The full-turn adjoint}
+The $L_2$-adjoint over the whole sphere is $\mathscr R^*g(\bz)=\int_{S^{n-1}}g(\theta,\bz\cdot\theta)\,d\theta$. In the plane the lines for
+$\theta$ and $-\theta$ are the same ($\mathscr Rf(-\theta,-s)=\mathscr Rf(\theta,s)$), and it is customary to integrate over half a
+turn only, $\int_0^\pi g(\theta_\phi,\bz\cdot\theta_\phi)\,d\phi$, which is half of the full-turn definition. (The paper uses
+the half turn.)
+
+\subsection*{4. Backprojection blurs: the computation}
+Applying the backprojection to a sinogram does not return the image. In the plane,
+\[
+  \mathscr R^*\mathscr Rf(\bz)=\int_0^\pi\int_{\mathbb R}f(\bz+t\theta_\phi^\perp)\,dt\,d\phi=\int_{\mathbb R^2}\frac{f(\bz+\mathbf w)}{|\mathbf w|}\,d\mathbf w,
+\]
+because $(t,\phi)\mapsto\mathbf w=t\theta^\perp_\phi$, $t\in\mathbb R$, $\phi\in[0,\pi)$, is polar coordinates with $d\mathbf w=|t|\,dt\,d\phi$.
+So $\mathscr R^*\mathscr Rf=f*|\cdot|^{-1}$ is a blurred copy of $f$: every point is smeared into a $1/|\mathbf w|$ halo, and low
+frequencies are overweighted. In the Fourier domain, $|\cdot|^{-1}$ in the plane has transform $1/|\bm\xi|$, so backprojection
+multiplies $\mathcal F_2f$ by $1/|\bm\xi|$; the ramp $|\omega|$ undoes exactly this.
+
+\emph{Slide idea:} \texttt{bp\_1, bp\_4, bp\_16, bp\_180} side by side, then \texttt{fbp\_180}.
+
+\subsection*{5. Windows (the formulas)}
+In practice the ramp is multiplied by a window $A(\omega/\omega_c)$ that decays to zero at a cutoff frequency $\omega_c$. Common
+windows, for $|u|\le1$ and zero beyond:
+\begin{itemize}
+  \item Shepp--Logan: $A(u)=\operatorname{sinc}(u/2)$ (Shepp and Logan 1974);
+  \item cosine: $A(u)=\cos(\pi u/2)$;
+  \item Hamming: $A(u)=0.54+0.46\cos(\pi u)$;
+  \item Hann: $A(u)=\tfrac12(1+\cos\pi u)$.
+\end{itemize}
+Plain ramp with no window = Ram--Lak. A window trades noise for blur, and its choice is a matter of judgement; it is the same
+for every ray, whatever the noise on that ray.
+
+\emph{Slide idea:} \texttt{filters.png}.
+
+\subsection*{6. Discretization}
+A scanner records each projection at $M$ detector positions with spacing $\Delta$, so the projections are known only up to the
+Nyquist frequency $1/(2\Delta)$ and the ramp is cut there. The outer integral in the FBP formula becomes a sum over the
+measured angles, which is accurate only when the angles are many and evenly spaced. For few or irregular angles FBP produces
+streaks, and it has no principled remedy.
+
+\emph{Slide idea:} \texttt{fbp\_1, fbp\_4, fbp\_16, fbp\_180}: streaks with few angles.
+
+\subsection*{7. Sampling theorem (from the old notebook, for reference)}
+A function is band limited with bandwidth $b$ if its Fourier transform vanishes outside the ball of radius $b$ (Natterer).
+Shannon: if $f$ is $b$-band limited and $h\le\pi/b$, then $f$ is determined by the samples $f(hk)$, $k\in\mathbb Z^n$, and
+$f(x)=\sum_kf(hk)\operatorname{sinc}\frac\pi h(x-hk)$ in $L_2$. The condition $h\le\pi/b$ is the Nyquist condition.
+
+\end{document}

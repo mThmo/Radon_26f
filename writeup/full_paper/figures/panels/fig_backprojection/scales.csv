@@ -1,0 +1,5 @@
+panel,colormap,range
+bp_1,gray,per-panel min to max (display only; from slideshow/talk/figures/bp_1.png)
+bp_4,gray,per-panel min to max (display only; from slideshow/talk/figures/bp_4.png)
+bp_16,gray,per-panel min to max (display only; from slideshow/talk/figures/bp_16.png)
+bp_180,gray,per-panel min to max (display only; from slideshow/talk/figures/bp_180.png)

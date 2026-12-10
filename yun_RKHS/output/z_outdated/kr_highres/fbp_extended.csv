@@ -1,0 +1,5 @@
+image,I0,window,cutoff,sigma,fbp_best_extended
+chest_normal,30.0,hann,0.2,1.0,0.2980620522920407
+chest_normal,300.0,gaussian,1.0,3.0,0.20018388452590255
+chest_squamous,30.0,hamming,0.2,1.0,0.3272344829182805
+chest_squamous,300.0,gaussian,1.0,3.0,0.23162532363656363

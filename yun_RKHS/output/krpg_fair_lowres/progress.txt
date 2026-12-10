@@ -1,0 +1,218 @@
+16:52:10  start (sinogram) from krpg_study_lowres: 9 images × 4 levels × 3 seeds, threads 8
+16:52:25  [chest_bench_lodopab_s0_seed1] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+16:52:57  [chest_bench_lodopab_s0_seed1] sinogram  σ² 0.00648 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.2103    27 s
+16:53:06  [chest_bench_lodopab_s30_seed1] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+16:53:33  [chest_bench_lodopab_s30_seed1] sinogram  σ² 0.01251 (true 0.00401)  log2γ  8.0 log2ω  -1.0  NRMSE 0.2154    27 s
+16:53:42  [chest_bench_ultra_low_s0_seed1] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+16:54:29  [chest_bench_ultra_low_s0_seed1] sinogram  σ² 0.00574 (true 0.00000)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2347    47 s
+16:54:37  [chest_bench_ultra_low_s30_seed1] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+16:55:30  [chest_bench_ultra_low_s30_seed1] sinogram  σ² 0.02704 (true 0.01644)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2412    53 s
+16:55:39  [head_ct_lodopab_s0_seed1] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+16:56:05  [head_ct_lodopab_s0_seed1] sinogram  σ² 0.00357 (true 0.00000)  log2γ  9.0 log2ω  -4.0  NRMSE 0.3330    25 s
+16:56:13  [head_ct_lodopab_s30_seed1] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+16:56:39  [head_ct_lodopab_s30_seed1] sinogram  σ² 0.00814 (true 0.00179)  log2γ  9.0 log2ω  -3.0  NRMSE 0.3329    25 s
+16:56:47  [head_ct_ultra_low_s0_seed1] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+16:57:21  [head_ct_ultra_low_s0_seed1] sinogram  σ² 0.00395 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3453    34 s
+16:57:29  [head_ct_ultra_low_s30_seed1] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+16:58:05  [head_ct_ultra_low_s30_seed1] sinogram  σ² 0.01785 (true 0.00732)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3579    36 s
+16:58:13  [abdomen_lodopab_100_lodopab_s0_seed1] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+16:58:53  [abdomen_lodopab_100_lodopab_s0_seed1] sinogram  σ² 0.00747 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1789    39 s
+16:59:01  [abdomen_lodopab_100_lodopab_s30_seed1] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+16:59:42  [abdomen_lodopab_100_lodopab_s30_seed1] sinogram  σ² 0.01878 (true 0.01025)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1848    41 s
+16:59:53  [abdomen_lodopab_100_ultra_low_s0_seed1] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:00:52  [abdomen_lodopab_100_ultra_low_s0_seed1] sinogram  σ² 0.00861 (true 0.00000)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2014    59 s
+17:01:05  [abdomen_lodopab_100_ultra_low_s30_seed1] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:02:09  [abdomen_lodopab_100_ultra_low_s30_seed1] sinogram  σ² 0.05189 (true 0.04199)  log2γ  6.0 log2ω  -2.0  NRMSE 0.2225    63 s
+17:02:19  [amoeba_lodopab_s0_seed1] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:02:40  [amoeba_lodopab_s0_seed1] sinogram  σ² 0.00383 (true 0.00000)  log2γ  8.0 log2ω  -3.0  NRMSE 0.4531    20 s
+17:02:49  [amoeba_lodopab_s30_seed1] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:03:10  [amoeba_lodopab_s30_seed1] sinogram  σ² 0.00462 (true 0.00026)  log2γ  8.0 log2ω  -3.0  NRMSE 0.4528    19 s
+17:03:19  [amoeba_ultra_low_s0_seed1] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:03:47  [amoeba_ultra_low_s0_seed1] sinogram  σ² 0.00445 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.4591    27 s
+17:03:57  [amoeba_ultra_low_s30_seed1] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:04:26  [amoeba_ultra_low_s30_seed1] sinogram  σ² 0.00753 (true 0.00107)  log2γ  7.0 log2ω  -2.0  NRMSE 0.4664    28 s
+17:04:35  [shepp_logan_lodopab_s0_seed1] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:05:29  [shepp_logan_lodopab_s0_seed1] sinogram  σ² 0.00165 (true 0.00000)  log2γ  9.0 log2ω  -3.0  NRMSE 0.4971    53 s
+17:05:38  [shepp_logan_lodopab_s30_seed1] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:06:28  [shepp_logan_lodopab_s30_seed1] sinogram  σ² 0.00533 (true 0.00179)  log2γ  9.0 log2ω  -3.0  NRMSE 0.4940    50 s
+17:06:36  [shepp_logan_ultra_low_s0_seed1] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:07:51  [shepp_logan_ultra_low_s0_seed1] sinogram  σ² 0.00370 (true 0.00000)  log2γ  9.0 log2ω  -3.0  NRMSE 0.5022    74 s
+17:08:00  [shepp_logan_ultra_low_s30_seed1] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:09:08  [shepp_logan_ultra_low_s30_seed1] sinogram  σ² 0.01410 (true 0.00735)  log2γ  9.0 log2ω  -3.0  NRMSE 0.5085    68 s
+17:09:17  [chest_lodopab_10_lodopab_s0_seed1] KR rerun: scale 0.91601, mismatch with the study 2.7e-08
+17:09:47  [chest_lodopab_10_lodopab_s0_seed1] sinogram  σ² 0.00686 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2282    29 s
+17:09:56  [chest_lodopab_10_lodopab_s30_seed1] KR rerun: scale 0.91601, mismatch with the study 2.7e-08
+17:10:27  [chest_lodopab_10_lodopab_s30_seed1] sinogram  σ² 0.01078 (true 0.00290)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2305    31 s
+17:10:37  [chest_lodopab_10_ultra_low_s0_seed1] KR rerun: scale 0.91601, mismatch with the study 2.7e-08
+17:11:19  [chest_lodopab_10_ultra_low_s0_seed1] sinogram  σ² 0.00985 (true 0.00000)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2525    41 s
+17:11:29  [chest_lodopab_10_ultra_low_s30_seed1] KR rerun: scale 0.91601, mismatch with the study 2.7e-08
+17:12:15  [chest_lodopab_10_ultra_low_s30_seed1] sinogram  σ² 0.02149 (true 0.01186)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2604    45 s
+17:12:28  [apple_31101_214_lodopab_s0_seed1] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+17:12:47  [apple_31101_214_lodopab_s0_seed1] sinogram  σ² 0.00049 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.1587    19 s
+17:12:57  [apple_31101_214_lodopab_s30_seed1] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+17:13:29  [apple_31101_214_lodopab_s30_seed1] sinogram  σ² 0.00982 (true 0.00617)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1679    30 s
+17:13:42  [apple_31101_214_ultra_low_s0_seed1] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+17:14:25  [apple_31101_214_ultra_low_s0_seed1] sinogram  σ² 0.00090 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1692    41 s
+17:14:41  [apple_31101_214_ultra_low_s30_seed1] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+17:15:18  [apple_31101_214_ultra_low_s30_seed1] sinogram  σ² 0.03807 (true 0.02527)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2095    36 s
+17:15:26  [chest_lodopab_45_lodopab_s0_seed1] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:15:55  [chest_lodopab_45_lodopab_s0_seed1] sinogram  σ² 0.00610 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2363    28 s
+17:16:06  [chest_lodopab_45_lodopab_s30_seed1] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:16:35  [chest_lodopab_45_lodopab_s30_seed1] sinogram  σ² 0.00781 (true 0.00097)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2379    29 s
+17:16:44  [chest_lodopab_45_ultra_low_s0_seed1] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:17:21  [chest_lodopab_45_ultra_low_s0_seed1] sinogram  σ² 0.00548 (true 0.00000)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2603    35 s
+17:17:30  [chest_lodopab_45_ultra_low_s30_seed1] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:18:11  [chest_lodopab_45_ultra_low_s30_seed1] sinogram  σ² 0.01293 (true 0.00399)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2633    41 s
+17:18:20  [cell_lodopab_s0_seed1] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:18:43  [cell_lodopab_s0_seed1] sinogram  σ² 0.00193 (true 0.00000)  log2γ  7.0 log2ω   1.0  NRMSE 0.1231    22 s
+17:18:54  [cell_lodopab_s30_seed1] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:19:12  [cell_lodopab_s30_seed1] sinogram  σ² 0.00539 (true 0.00244)  log2γ  7.0 log2ω   0.0  NRMSE 0.1302    16 s
+17:19:22  [cell_ultra_low_s0_seed1] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:19:48  [cell_ultra_low_s0_seed1] sinogram  σ² 0.00339 (true 0.00000)  log2γ  6.0 log2ω  -1.0  NRMSE 0.1447    25 s
+17:19:58  [cell_ultra_low_s30_seed1] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:20:25  [cell_ultra_low_s30_seed1] sinogram  σ² 0.01431 (true 0.00998)  log2γ  6.0 log2ω  -1.0  NRMSE 0.1502    27 s
+17:20:34  [chest_bench_lodopab_s0_seed2] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+17:20:59  [chest_bench_lodopab_s0_seed2] sinogram  σ² 0.00696 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.2072    25 s
+17:21:08  [chest_bench_lodopab_s30_seed2] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+17:21:35  [chest_bench_lodopab_s30_seed2] sinogram  σ² 0.01534 (true 0.00401)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2191    27 s
+17:21:43  [chest_bench_ultra_low_s0_seed2] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+17:22:25  [chest_bench_ultra_low_s0_seed2] sinogram  σ² 0.00681 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.2381    42 s
+17:22:34  [chest_bench_ultra_low_s30_seed2] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+17:23:20  [chest_bench_ultra_low_s30_seed2] sinogram  σ² 0.03118 (true 0.01644)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2407    46 s
+17:23:29  [head_ct_lodopab_s0_seed2] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:23:52  [head_ct_lodopab_s0_seed2] sinogram  σ² 0.00323 (true 0.00000)  log2γ  9.0 log2ω  -3.0  NRMSE 0.3270    23 s
+17:24:00  [head_ct_lodopab_s30_seed2] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:24:24  [head_ct_lodopab_s30_seed2] sinogram  σ² 0.00808 (true 0.00179)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3315    23 s
+17:24:32  [head_ct_ultra_low_s0_seed2] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:25:03  [head_ct_ultra_low_s0_seed2] sinogram  σ² 0.00472 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3451    30 s
+17:25:12  [head_ct_ultra_low_s30_seed2] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:25:46  [head_ct_ultra_low_s30_seed2] sinogram  σ² 0.01773 (true 0.00732)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3544    34 s
+17:25:56  [abdomen_lodopab_100_lodopab_s0_seed2] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:26:31  [abdomen_lodopab_100_lodopab_s0_seed2] sinogram  σ² 0.00717 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1800    34 s
+17:26:41  [abdomen_lodopab_100_lodopab_s30_seed2] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:27:16  [abdomen_lodopab_100_lodopab_s30_seed2] sinogram  σ² 0.01621 (true 0.01025)  log2γ  7.0 log2ω   0.0  NRMSE 0.1861    35 s
+17:27:27  [abdomen_lodopab_100_ultra_low_s0_seed2] KR rerun: scale 0.75704, mismatch with the study 2.9e-08
+17:28:14  [abdomen_lodopab_100_ultra_low_s0_seed2] sinogram  σ² 0.00433 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2089    47 s
+17:28:24  [abdomen_lodopab_100_ultra_low_s30_seed2] KR rerun: scale 0.75704, mismatch with the study 2.9e-08
+17:29:31  [abdomen_lodopab_100_ultra_low_s30_seed2] sinogram  σ² 0.03966 (true 0.04199)  log2γ  5.0 log2ω  -2.0  NRMSE 0.2067    66 s
+17:29:39  [amoeba_lodopab_s0_seed2] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:30:00  [amoeba_lodopab_s0_seed2] sinogram  σ² 0.00428 (true 0.00000)  log2γ  8.0 log2ω  -3.0  NRMSE 0.4528    20 s
+17:30:08  [amoeba_lodopab_s30_seed2] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:30:28  [amoeba_lodopab_s30_seed2] sinogram  σ² 0.00509 (true 0.00026)  log2γ  8.0 log2ω  -3.0  NRMSE 0.4534    19 s
+17:30:36  [amoeba_ultra_low_s0_seed2] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:31:04  [amoeba_ultra_low_s0_seed2] sinogram  σ² 0.00447 (true 0.00000)  log2γ  7.0 log2ω  -2.0  NRMSE 0.4640    26 s
+17:31:12  [amoeba_ultra_low_s30_seed2] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+17:31:38  [amoeba_ultra_low_s30_seed2] sinogram  σ² 0.00734 (true 0.00107)  log2γ  7.0 log2ω  -2.0  NRMSE 0.4633    26 s
+17:31:47  [shepp_logan_lodopab_s0_seed2] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:32:37  [shepp_logan_lodopab_s0_seed2] sinogram  σ² 0.00167 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.4914    50 s
+17:32:45  [shepp_logan_lodopab_s30_seed2] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:33:31  [shepp_logan_lodopab_s30_seed2] sinogram  σ² 0.00491 (true 0.00179)  log2γ  9.0 log2ω  -3.0  NRMSE 0.4972    46 s
+17:33:39  [shepp_logan_ultra_low_s0_seed2] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:34:35  [shepp_logan_ultra_low_s0_seed2] sinogram  σ² 0.00310 (true 0.00000)  log2γ  9.0 log2ω  -3.0  NRMSE 0.5061    55 s
+17:34:43  [shepp_logan_ultra_low_s30_seed2] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+17:35:38  [shepp_logan_ultra_low_s30_seed2] sinogram  σ² 0.01729 (true 0.00735)  log2γ  9.0 log2ω  -3.0  NRMSE 0.5107    55 s
+17:35:47  [chest_lodopab_10_lodopab_s0_seed2] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+17:36:13  [chest_lodopab_10_lodopab_s0_seed2] sinogram  σ² 0.00654 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2282    26 s
+17:36:21  [chest_lodopab_10_lodopab_s30_seed2] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+17:36:47  [chest_lodopab_10_lodopab_s30_seed2] sinogram  σ² 0.00976 (true 0.00290)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2300    26 s
+17:36:56  [chest_lodopab_10_ultra_low_s0_seed2] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+17:37:35  [chest_lodopab_10_ultra_low_s0_seed2] sinogram  σ² 0.01085 (true 0.00000)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2516    38 s
+17:37:43  [chest_lodopab_10_ultra_low_s30_seed2] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+17:38:25  [chest_lodopab_10_ultra_low_s30_seed2] sinogram  σ² 0.01950 (true 0.01186)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2598    41 s
+17:38:33  [apple_31101_214_lodopab_s0_seed2] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+17:38:52  [apple_31101_214_lodopab_s0_seed2] sinogram  σ² 0.00037 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1417    18 s
+17:39:02  [apple_31101_214_lodopab_s30_seed2] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+17:39:25  [apple_31101_214_lodopab_s30_seed2] sinogram  σ² 0.00933 (true 0.00617)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1623    23 s
+17:39:37  [apple_31101_214_ultra_low_s0_seed2] KR rerun: scale 0.51802, mismatch with the study 2.4e-08
+17:40:15  [apple_31101_214_ultra_low_s0_seed2] sinogram  σ² 0.00155 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.1874    37 s
+17:40:29  [apple_31101_214_ultra_low_s30_seed2] KR rerun: scale 0.51802, mismatch with the study 2.4e-08
+17:41:23  [apple_31101_214_ultra_low_s30_seed2] sinogram  σ² 0.03545 (true 0.02527)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2127    54 s
+17:41:32  [chest_lodopab_45_lodopab_s0_seed2] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:41:58  [chest_lodopab_45_lodopab_s0_seed2] sinogram  σ² 0.00658 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2388    26 s
+17:42:07  [chest_lodopab_45_lodopab_s30_seed2] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:42:35  [chest_lodopab_45_lodopab_s30_seed2] sinogram  σ² 0.00824 (true 0.00097)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2409    27 s
+17:42:44  [chest_lodopab_45_ultra_low_s0_seed2] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:43:40  [chest_lodopab_45_ultra_low_s0_seed2] sinogram  σ² 0.00652 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2609    55 s
+17:43:51  [chest_lodopab_45_ultra_low_s30_seed2] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+17:44:44  [chest_lodopab_45_ultra_low_s30_seed2] sinogram  σ² 0.01202 (true 0.00399)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2655    52 s
+17:44:54  [cell_lodopab_s0_seed2] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:45:13  [cell_lodopab_s0_seed2] sinogram  σ² 0.00234 (true 0.00000)  log2γ  7.0 log2ω   0.0  NRMSE 0.1206    18 s
+17:45:23  [cell_lodopab_s30_seed2] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:45:44  [cell_lodopab_s30_seed2] sinogram  σ² 0.00482 (true 0.00244)  log2γ  7.0 log2ω   0.0  NRMSE 0.1284    20 s
+17:45:56  [cell_ultra_low_s0_seed2] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:46:27  [cell_ultra_low_s0_seed2] sinogram  σ² 0.00462 (true 0.00000)  log2γ  6.0 log2ω  -1.0  NRMSE 0.1399    30 s
+17:46:40  [cell_ultra_low_s30_seed2] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+17:47:13  [cell_ultra_low_s30_seed2] sinogram  σ² 0.01265 (true 0.00998)  log2γ  6.0 log2ω  -1.0  NRMSE 0.1527    32 s
+17:47:23  [chest_bench_lodopab_s0_seed3] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+17:47:58  [chest_bench_lodopab_s0_seed3] sinogram  σ² 0.00596 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.2042    34 s
+17:48:09  [chest_bench_lodopab_s30_seed3] KR rerun: scale 0.55425, mismatch with the study 2.5e-08
+17:48:45  [chest_bench_lodopab_s30_seed3] sinogram  σ² 0.01396 (true 0.00401)  log2γ  8.0 log2ω  -1.0  NRMSE 0.2112    35 s
+17:48:56  [chest_bench_ultra_low_s0_seed3] KR rerun: scale 0.55425, mismatch with the study 2.6e-08
+17:49:54  [chest_bench_ultra_low_s0_seed3] sinogram  σ² 0.00583 (true 0.00000)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2317    57 s
+17:50:04  [chest_bench_ultra_low_s30_seed3] KR rerun: scale 0.55425, mismatch with the study 2.6e-08
+17:51:05  [chest_bench_ultra_low_s30_seed3] sinogram  σ² 0.02125 (true 0.01644)  log2γ  7.0 log2ω  -1.0  NRMSE 0.2367    60 s
+17:51:16  [head_ct_lodopab_s0_seed3] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:51:48  [head_ct_lodopab_s0_seed3] sinogram  σ² 0.00223 (true 0.00000)  log2γ  9.0 log2ω  -3.0  NRMSE 0.3297    32 s
+17:51:59  [head_ct_lodopab_s30_seed3] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:52:32  [head_ct_lodopab_s30_seed3] sinogram  σ² 0.00649 (true 0.00179)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3359    33 s
+17:52:43  [head_ct_ultra_low_s0_seed3] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:53:27  [head_ct_ultra_low_s0_seed3] sinogram  σ² 0.00442 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3461    44 s
+17:53:40  [head_ct_ultra_low_s30_seed3] KR rerun: scale 1.03738, mismatch with the study 2.5e-08
+17:54:29  [head_ct_ultra_low_s30_seed3] sinogram  σ² 0.01596 (true 0.00732)  log2γ  9.0 log2ω  -2.0  NRMSE 0.3640    48 s
+17:54:39  [abdomen_lodopab_100_lodopab_s0_seed3] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:55:25  [abdomen_lodopab_100_lodopab_s0_seed3] sinogram  σ² 0.00780 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1816    45 s
+17:55:36  [abdomen_lodopab_100_lodopab_s30_seed3] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:56:22  [abdomen_lodopab_100_lodopab_s30_seed3] sinogram  σ² 0.01602 (true 0.01025)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1898    45 s
+17:56:34  [abdomen_lodopab_100_ultra_low_s0_seed3] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:57:34  [abdomen_lodopab_100_ultra_low_s0_seed3] sinogram  σ² 0.00247 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2072    59 s
+17:57:58  [abdomen_lodopab_100_ultra_low_s30_seed3] KR rerun: scale 0.75704, mismatch with the study 2.8e-08
+17:59:33  [abdomen_lodopab_100_ultra_low_s30_seed3] sinogram  σ² 0.05159 (true 0.04199)  log2γ  5.0 log2ω  -1.0  NRMSE 0.2056    94 s
+17:59:44  [amoeba_lodopab_s0_seed3] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+18:00:11  [amoeba_lodopab_s0_seed3] sinogram  σ² 0.00366 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.4516    27 s
+18:00:22  [amoeba_lodopab_s30_seed3] KR rerun: scale 1.44053, mismatch with the study 2.7e-08
+18:00:49  [amoeba_lodopab_s30_seed3] sinogram  σ² 0.00457 (true 0.00026)  log2γ  8.0 log2ω  -2.0  NRMSE 0.4540    27 s
+18:01:00  [amoeba_ultra_low_s0_seed3] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+18:01:31  [amoeba_ultra_low_s0_seed3] sinogram  σ² 0.00402 (true 0.00000)  log2γ  7.0 log2ω  -3.0  NRMSE 0.4785    30 s
+18:01:42  [amoeba_ultra_low_s30_seed3] KR rerun: scale 1.44053, mismatch with the study 2.6e-08
+18:02:14  [amoeba_ultra_low_s30_seed3] sinogram  σ² 0.00629 (true 0.00107)  log2γ  7.0 log2ω  -3.0  NRMSE 0.4837    31 s
+18:02:24  [shepp_logan_lodopab_s0_seed3] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+18:03:36  [shepp_logan_lodopab_s0_seed3] sinogram  σ² 0.00147 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.4902    71 s
+18:03:47  [shepp_logan_lodopab_s30_seed3] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+18:04:53  [shepp_logan_lodopab_s30_seed3] sinogram  σ² 0.00486 (true 0.00179)  log2γ  9.0 log2ω  -3.0  NRMSE 0.4963    66 s
+18:05:03  [shepp_logan_ultra_low_s0_seed3] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+18:06:18  [shepp_logan_ultra_low_s0_seed3] sinogram  σ² 0.00118 (true 0.00000)  log2γ  9.0 log2ω  -3.0  NRMSE 0.5027    74 s
+18:06:28  [shepp_logan_ultra_low_s30_seed3] KR rerun: scale 0.94043, mismatch with the study 2.6e-08
+18:07:47  [shepp_logan_ultra_low_s30_seed3] sinogram  σ² 0.01245 (true 0.00735)  log2γ  9.0 log2ω  -3.0  NRMSE 0.5061    78 s
+18:07:57  [chest_lodopab_10_lodopab_s0_seed3] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+18:08:27  [chest_lodopab_10_lodopab_s0_seed3] sinogram  σ² 0.00612 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2289    30 s
+18:08:38  [chest_lodopab_10_lodopab_s30_seed3] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+18:09:13  [chest_lodopab_10_lodopab_s30_seed3] sinogram  σ² 0.00933 (true 0.00290)  log2γ  8.0 log2ω  -1.0  NRMSE 0.2310    35 s
+18:09:24  [chest_lodopab_10_ultra_low_s0_seed3] KR rerun: scale 0.91601, mismatch with the study 2.7e-08
+18:10:23  [chest_lodopab_10_ultra_low_s0_seed3] sinogram  σ² 0.01372 (true 0.00000)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2443    58 s
+18:10:36  [chest_lodopab_10_ultra_low_s30_seed3] KR rerun: scale 0.91601, mismatch with the study 2.6e-08
+18:11:35  [chest_lodopab_10_ultra_low_s30_seed3] sinogram  σ² 0.02530 (true 0.01186)  log2γ  7.0 log2ω  -2.0  NRMSE 0.2503    59 s
+18:11:46  [apple_31101_214_lodopab_s0_seed3] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+18:12:11  [apple_31101_214_lodopab_s0_seed3] sinogram  σ² 0.00048 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.1558    25 s
+18:12:22  [apple_31101_214_lodopab_s30_seed3] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+18:12:52  [apple_31101_214_lodopab_s30_seed3] sinogram  σ² 0.00892 (true 0.00617)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1649    29 s
+18:13:03  [apple_31101_214_ultra_low_s0_seed3] KR rerun: scale 0.51802, mismatch with the study 2.4e-08
+18:13:45  [apple_31101_214_ultra_low_s0_seed3] sinogram  σ² 0.00063 (true 0.00000)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1674    41 s
+18:13:57  [apple_31101_214_ultra_low_s30_seed3] KR rerun: scale 0.51802, mismatch with the study 2.3e-08
+18:14:57  [apple_31101_214_ultra_low_s30_seed3] sinogram  σ² 0.02916 (true 0.02527)  log2γ  8.0 log2ω  -1.0  NRMSE 0.1970    59 s
+18:15:10  [chest_lodopab_45_lodopab_s0_seed3] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+18:16:00  [chest_lodopab_45_lodopab_s0_seed3] sinogram  σ² 0.00617 (true 0.00000)  log2γ  9.0 log2ω  -2.0  NRMSE 0.2318    49 s
+18:16:11  [chest_lodopab_45_lodopab_s30_seed3] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+18:16:50  [chest_lodopab_45_lodopab_s30_seed3] sinogram  σ² 0.00788 (true 0.00097)  log2γ  9.0 log2ω  -2.0  NRMSE 0.2351    39 s
+18:17:00  [chest_lodopab_45_ultra_low_s0_seed3] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+18:17:46  [chest_lodopab_45_ultra_low_s0_seed3] sinogram  σ² 0.00696 (true 0.00000)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2591    45 s
+18:17:59  [chest_lodopab_45_ultra_low_s30_seed3] KR rerun: scale 1.11614, mismatch with the study 2.3e-08
+18:18:45  [chest_lodopab_45_ultra_low_s30_seed3] sinogram  σ² 0.01132 (true 0.00399)  log2γ  8.0 log2ω  -2.0  NRMSE 0.2635    46 s
+18:18:56  [cell_lodopab_s0_seed3] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+18:19:13  [cell_lodopab_s0_seed3] sinogram  σ² 0.00233 (true 0.00000)  log2γ  7.0 log2ω   0.0  NRMSE 0.1227    16 s
+18:19:23  [cell_lodopab_s30_seed3] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+18:19:44  [cell_lodopab_s30_seed3] sinogram  σ² 0.00560 (true 0.00244)  log2γ  7.0 log2ω   0.0  NRMSE 0.1303    21 s
+18:19:57  [cell_ultra_low_s0_seed3] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+18:20:29  [cell_ultra_low_s0_seed3] sinogram  σ² 0.00426 (true 0.00000)  log2γ  6.0 log2ω  -1.0  NRMSE 0.1438    32 s
+18:20:40  [cell_ultra_low_s30_seed3] KR rerun: scale 0.71430, mismatch with the study 2.6e-08
+18:21:18  [cell_ultra_low_s30_seed3] sinogram  σ² 0.01321 (true 0.00998)  log2γ  6.0 log2ω   0.0  NRMSE 0.1484    37 s
+18:21:18  ALL DONE

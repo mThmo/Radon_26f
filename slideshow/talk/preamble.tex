@@ -1,0 +1,54 @@
+% Preamble of the talk (bd blkMgc-hvx.8). Theme and fonts as in the old deck (../RKHS_miniPresentation.tex).
+\usetheme{Madrid}
+\usefonttheme[onlymath]{serif}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{caption}{\raggedright\insertcaption\par}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathrsfs}
+\usepackage{bm}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing}
+\usepackage{multimedia}
+\newtheorem{proposition}[theorem]{Proposition}   % beamer has no proposition environment
+
+% ---- macros copied from the paper (writeup/full_paper/MAIN_DRAFT.tex), so formulas paste unchanged ----
+\DeclareMathOperator{\E}{E}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\vect}{vec}
+\DeclareMathOperator{\Poisson}{Poisson}
+\DeclareMathOperator{\GammaD}{Gamma}
+\DeclareMathOperator{\NB}{NB}
+\DeclareMathOperator{\erf}{erf}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\HK}{\mathbb H(K)}
+\newcommand{\HF}{\mathbb H^{\mathbf R}_{\mathbf F}}
+\newcommand{\Pj}{\mathscr P}
+\newcommand{\bx}{{\bf x}}
+\newcommand{\bz}{{\bf z}}
+\newcommand{\br}{{\bf r}}
+\newcommand{\bW}{{\bf W}}
+\newcommand{\bY}{{\bf Y}}
+\newcommand{\bN}{{\bf N}}
+\newcommand{\bv}{{\bf v}}
+\newcommand{\bD}{{\bf D}}
+\newcommand{\bu}{{\bf u}}
+\newcommand{\balpha}{\bm\alpha}
+\newcommand{\blambda}{\bm\lambda}
+\newcommand{\bdelta}{\bm\delta}
+\newcommand{\bzeta}{\bm\zeta}
+
+% ---- talk helpers ----
+\graphicspath{{figures/}{figures/online/}{../Some_figures/}{../../writeup/figures/panels/fbp_demo/}{../../writeup/full_paper/figures/panels/fig_full_chest/}}
+% image credit, tiny, bottom right above the footline
+\newcommand{\credit}[1]{\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=south east,font=\tiny,text=black!55,align=right,inner sep=1pt] at ([xshift=-2mm,yshift=4.5mm]current page.south east) {#1};
+\end{tikzpicture}}
+% a labelled picture: \pic{width}{file}{label}
+\newcommand{\labelled}[3]{\begin{tabular}{@{}c@{}}\includegraphics[width=#1]{#2}\\[-1pt]#3\end{tabular}}
+% short reason on the right of a proof line
+\newcommand{\why}[1]{&&\text{\color{black!60}#1}}

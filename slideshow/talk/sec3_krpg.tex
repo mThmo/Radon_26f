@@ -1,0 +1,135 @@
+% Section "Adding Poisson Noise" (paper Section 3): KR-PG. Formulas follow writeup/full_paper/MAIN_DRAFT.tex, Section 3.
+
+%THROUGHOUT THIS ENTIRE SECTION, PLEASE REMOVE ALL INSTANCES OF \ALARM{} RED TEXT
+%------------------------------------------------------------------
+\begin{frame}{Low dose}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+Each ray sends $I_0$ photons on average; Beer's law thins them:
+\[
+  N_{ij}\sim\Poisson(\lambda_{ij}),\qquad \lambda_{ij}=I_0e^{-v_{ij}} .
+\]
+The scanner reports $\hat v_{ij}=-\log(N_{ij}/I_0)$, and
+\[
+  \Var\hat v_{ij}\approx\frac1{\lambda_{ij}}=\frac{e^{v_{ij}}}{I_0} .
+\]
+\end{column}
+\begin{column}{0.4\textwidth}
+\centering
+\begin{tabular}{lc}
+ & variance ratio $e^{v_{\max}}$\\\hline
+head ($v_{\max}\approx5$) & $\approx150$\\
+chest ($v_{\max}\approx7$) & $\approx1100$
+\end{tabular}
+
+\bigskip
+Rays through dense regions are much noiseier.\\ At $I_0=1000$ the densest chest rays get about \emph{one} photon.
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: Lower dose means fewer photons, and photon counts are Poisson. Taking the log, the variance of a measured line
+% integral is one over the expected count: it grows exponentially with the attenuation. Across one chest sinogram the
+% variance changes by a factor of a thousand. KR treats all these rays alike.
+
+%------------------------------------------------------------------
+\begin{frame}{Poisson plus Gaussian noise model}
+\[
+  y_{ij}=-\log\bigl(\max(N_{ij},1)/I_0\bigr)+\varepsilon_{ij},\qquad \varepsilon_{ij}\sim N(0,\sigma^2)
+\]
+\[
+  \Var y_{ij}\approx\underbrace{\frac1{\lambda_{ij}}}_{\text{photon noise}}+\underbrace{\sigma^2}_{\text{noise floor}}=:\tau^2_{ij}
+\]
+
+\medskip
+\begin{itemize}
+  \item $\sigma^2=0$ would be pure Poisson noise.
+  \item as $I_0\to\infty$, the photon noise $1/\lambda_{ij}\to0$, leaving the constant variance $\sigma^2$, and the model
+  becomes identical to KR.
+  \item Unfortunately, the likelihood for this model is an infinite sum, with no closed form.
+\end{itemize}
+\end{frame}
+% SAY: We add a constant Gaussian noise floor to the photon noise. The model contains both extremes: pure Poisson, and
+% the constant-variance Gaussian that KR assumes. But its likelihood is an infinite Gaussian mixture, one term for each
+% possible count, so we cannot use it directly.
+
+%------------------------------------------------------------------
+\begin{frame}{Using negative binomial as an approximation}
+Let $\tilde N=I_0e^{-y}$ denote the \textit{apparent} photon count: the count we would infer from $y$ if we ignored the
+Gaussian noise $\varepsilon$.
+
+\medskip
+Fisher scoring needs only the \emph{mean} and \emph{variance} of the counts:
+\[
+  \E\tilde N\approx\lambda,\qquad \Var\tilde N\approx\lambda+\sigma^2\lambda^2.
+\]
+The negative binomial (a Poisson count with a Gamma gain) has exactly these, with $r=1/\sigma^2$. Its loss for one ray,
+evaluated at the apparent count $\tilde N$:
+\[
+  \ell^\sigma(v)=\tilde Nv+\Bigl(\tilde N+\frac1{\sigma^2}\Bigr)\log\bigl(1+\sigma^2\lambda\bigr),\qquad\lambda=I_0e^{-v}.
+\]
+\begin{itemize}
+  \item $\sigma\to0$ would be the Poisson loss $I_0e^{-v}+\tilde Nv$.
+\end{itemize}
+\end{frame}
+% SAY: The trick is quasi-likelihood. The algorithm we use sees the noise only through its mean and variance, so we may
+% swap in any model with the same two moments. The negative binomial has them and has a closed form. Its loss is convex,
+% it has no logarithm of the count, so zero photons are no problem, and for sigma to zero it becomes the Poisson loss.
+
+%------------------------------------------------------------------
+\begin{frame}{Representer theorem}
+
+Minimizing the negative log likelihood is equivalent to maximizing the lilelihood.
+
+\medskip
+Penalized likelihood over the RKHS:
+\[
+  \hat L^\omega(f)=\sum_{i,j}\ell^\sigma_{ij}\bigl(\Pj_{R_i}f(\bx_j)\bigr)+\omega\Vert f\Vert^2_{\HK}
+\]
+\begin{theorem}
+Every minimizer has the form $\hat f=\sum_{i,j}\alpha_{ij}\,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}$, and it is unique.
+\end{theorem}
+Normal equation (compare KR: $\nu\balpha=\bY-\bW\balpha$):
+\[
+  2\omega\,\balpha=\frac{\blambda-\tilde\bN}{1+\sigma^2\blambda},\qquad \blambda=I_0e^{-\bW\balpha}\qquad\text{nonlinear}
+\]
+\end{frame}
+% SAY: Same functional as KR with the squared error replaced by our loss. The proof of the representer theorem never
+% used the form of the loss, so the minimizer is again a combination of one known function per ray, and by convexity it
+% is unique. But the normal equation is now nonlinear: alpha sits inside the exponential. We need an iteration.
+
+%------------------------------------------------------------------
+\begin{frame}{Fisher scoring}
+\[
+  \bigl(\bW+2\omega\bD^{(k)}\bigr)\balpha^{(k+1)}=\bzeta^{(k)},
+\]
+\[
+\bD^{(k)}=\diag\bigl(1/\lambda^{(k)}_{ij}+\sigma^2\bigr)
+\]
+Each step linearizes the normal equation at the current fit $\balpha^{(k)}$, which gives one linear solve: $\bD^{(k)}$ holds
+the current variance $\tau^2_{ij}$ of every ray, and $\bzeta^{(k)}$ is the linearized data. Compare one KR solve:
+\[
+  \text{KR:}\qquad(\bW+\nu I)\,\balpha=\bY
+\]
+\begin{itemize}
+  \item scalar ridge $\nu$ \ $\to$ \ per-ray ridge $2\omega\tau^2_{ij}$: noisy rays are trusted less;
+  \item data $\bY$ \ $\to$ \ working response $\bzeta=\bv+\mathbf 1-\tilde\bN/\blambda\approx\bY$;
+  \item every step decreases the loss; 4--8 iterations.
+\end{itemize}
+\end{frame}
+% SAY: Fisher scoring is Newton's method with the expected curvature. Each step turns out to be the KR system with two
+% changes: the single ridge nu becomes one ridge per ray, proportional to that ray's noise variance, and the data become
+% a linearized version of the data. So KR-PG is a short sequence of KR-like solves, typically four to eight.
+
+%------------------------------------------------------------------
+\begin{frame}{Tuning, without knowing the noise}
+
+\begin{itemize}
+  \item $(\gamma,\omega)$: cross-validation over held-out angles, scored by the held-out likelihood.
+  \item $I_0$: known to the scanner.
+  \item $\sigma^2$: estimated from the sinogram (second differences along the detector). KR-PG is never given the truth.
+\end{itemize}
+
+\end{frame}
+% SAY: Kernel width and penalty are chosen as for KR, by holding out whole angles, but scored with the likelihood. The
+% dose is known. The Gaussian variance is not, and giving it to our method would be cheating, so we estimate it from the
+% data. KR-PG contains KR at high dose and the pure Poisson model at sigma zero.

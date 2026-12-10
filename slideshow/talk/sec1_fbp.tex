@@ -1,0 +1,242 @@
+% Section "The CT problem and FBP" (paper Section 1). Slides 1-8, about 4 minutes, mostly pictures.
+% Formulas follow writeup/full_paper/MAIN_DRAFT.tex, Section 1.
+
+%------------------------------------------------------------------ 1
+\begin{frame}{Computed Tomography}
+\centering
+\labelled{0.5\textwidth}{ct_scanner_photo.jpg}\hfill
+\labelled{0.44\textwidth}{ct_chest_slice_crop.png}
+
+\vspace{4mm}
+
+\credit{Images: daveynin, CC BY 2.0 (left); M.~H\"aggstr\"om, CC0 (right); Wikimedia Commons}
+\end{frame}
+% SAY: A CT scanner sends X-rays through the body from many directions and records how much of each beam gets through.
+% From these shadows it computes a cross-section like the one on the right. This talk is about that computation:
+% the classical method, filtered backprojection, and the kernel method of Yun and Panaretos that our work builds on.
+
+%------------------------------------------------------------------ 2
+\begin{frame}{X-ray attenuation is a line integral}
+\begin{columns}[c]
+\begin{column}{0.48\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.9]
+  \draw[black!35, dashed, thick] (0,0) circle (2.65);                                   % gantry
+  \draw[-{Stealth[length=3mm]}, black!50, thick] (285:2.9) arc (285:325:2.9);           % rotation
+  \fill[black!18] (0,0) ellipse (1.35 and 1.05);                                        % body
+  \fill[black!45] (-0.45,0.1) ellipse (0.32 and 0.45);
+  \fill[black!45] (0.5,0.1) ellipse (0.32 and 0.45);
+  \node at (0,-0.75) {$f$};
+  \begin{scope}[rotate=20]                                                              % parallel-beam geometry
+    \foreach \y in {-1.2,-0.8,-0.4,0,0.8,1.2}                                           % faint parallel rays
+      \draw[orange!45, -{Stealth[length=2mm]}] (-2.05,\y) -- (2.05,\y);
+    \draw[orange!90!black, very thick, -{Stealth[length=3mm]}] (-2.05,0.4) -- (2.05,0.4);  % one ray, bold
+    \node[above] at (-0.95,0.4) {$L$};
+    \foreach \y in {-1.2,-0.8,...,1.3} \fill[black] (-2.2,\y) circle (0.09);            % source array
+    \draw[black, thick] (-2.2,-1.45) -- (-2.2,1.45);
+    \draw[line width=5pt, black!70] (2.2,-1.45) -- (2.2,1.45);                          % detector array
+    \foreach \y in {-1.0,-0.6,...,1.1} \draw[white, thick] (2.08,\y) -- (2.32,\y);
+    \node[below, align=center] at (-2.2,-1.5) {sources\\ $I_0$};
+    \node[above, align=center] at (2.2,1.5) {detectors\\ $I$};
+  \end{scope}
+\end{tikzpicture}
+\end{column}
+\begin{column}{0.5\textwidth}
+Beer's law: a beam along the line $L$ loses intensity (attenuates) by $v$, 
+which is a function of $f$.
+\[
+  I=I_0\,e^{-v},\qquad v=\int_L f ,
+\]
+so every detector reading gives
+\[
+  \int_L f=-\log\frac{I}{I_0}.
+\]
+$f$ = density function of the body.
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: The source sends I_0 photons along a line L; the detector receives I of them. Beer's law says the loss is
+% exponential in the total attenuation along the line, so taking a logarithm turns every reading into a line integral of
+% the unknown image f. The gantry rotates, so we get line integrals from many directions.
+
+%------------------------------------------------------------------ 3
+\begin{frame}{The X-ray transform collects all line integrals}
+\begin{columns}[c]
+\begin{column}{0.45\textwidth}
+\centering
+\includegraphics[page=3,width=\textwidth]{some_figures.pdf}
+\end{column}
+\begin{column}{0.53\textwidth}
+\begin{definition}[Yun and Panaretos, Def.~2.2]
+For $R\in SO(n)$ and $\bx\in\mathbb R^{n-1}$,
+\[
+  \mathscr{P}_Rf({\bf x}) := \int_{-\infty}^{\infty} f(R^\top [{\bf x} : z])\, dz .
+\]
+\end{definition}
+$R$ is the rotation/orientation, $\bx$ is the detector offset.
+
+\medskip
+Equivalently, can be written in terms of an angle $\phi$ and an offset $x$. 
+
+Radon transform $\mathscr Rf(\theta,s) = \mathscr{P}_Rf({\bf x})$.
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: Rotate the picture by R; then the ray through detector point x is the vertical line above x, and we integrate f
+% along it. Collecting this for all rotations and all detector points is the X-ray transform. In two dimensions it is
+% the same as the Radon transform, which is the notation of the FBP literature.
+
+%------------------------------------------------------------------ 4
+\begin{frame}{Sinogram}
+\centering
+\only<1>{\includegraphics[width=0.8\textwidth]{sino_build_1.png}}%
+\only<2>{\includegraphics[width=0.8\textwidth]{sino_build_2.png}}%
+\only<3>{\includegraphics[width=0.8\textwidth]{sino_build_3.png}}%
+\only<4>{\includegraphics[width=0.8\textwidth]{sino_build_full.png}}
+
+\vspace{2mm}
+Each column of the sinogram is the Projection data of the entire detector array for a given orientation.
+
+A single point of $f$ traces a sine curve in the sinogram.
+\end{frame}
+% SAY: For one angle, all parallel rays give a profile: the shadow of the phantom on the detector. Each profile becomes one
+% column of the sinogram. Turning the scanner through half a circle fills the sinogram. The name comes from the sine
+% curves. Reconstruction means going back from the right picture to the left one.
+
+%------------------------------------------------------------------
+\begin{frame}{Adjoint transform}
+\begin{columns}[c]
+\begin{column}{0.45\textwidth}
+\centering
+\includegraphics[page=2,width=\textwidth]{some_figures.pdf}
+\end{column}
+\begin{column}{0.53\textwidth}
+\begin{proposition}[Yun and Panaretos, Prop.~2.5]
+For $R\in SO(n)$ and $\bz\in\mathbb R^{n}$,
+\[
+  \mathscr{P}_R^*g(\bz) = g(\mathbf P_R\bz).
+\]
+\end{proposition}
+In the plane, over all angles:
+\[
+  \mathscr R^*g(\bz)=\int_0^\pi g(\theta_\phi,\bz\cdot\theta_\phi)\,d\phi .
+\]
+
+\medskip
+The adjoint projects the line integral through $\bf x$ at orientation $R$ back
+to the points $\bf z$ which were projected to it by the forward Radon transform.
+
+Thus, the adjoint transform is called backprojection.
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: The adjoint takes a detector value g(x) and copies it to every point z of the ray that projects to x. Summing over
+% all angles, each point z collects the data of all lines through it. This is called backprojection.
+
+%------------------------------------------------------------------ 5
+\begin{frame}{The adjoint radon transform is not an inverse}
+\centering
+\labelled{0.22\textwidth}{bp_1.png}{1 angle}\hfill
+\labelled{0.22\textwidth}{bp_4.png}{4 angles}\hfill
+\labelled{0.22\textwidth}{bp_16.png}{16 angles}\hfill
+\labelled{0.22\textwidth}{bp_180.png}{180 angles}
+
+\vspace{4mm}
+Backprojecting each projection back along its rays overvalues low frequencies:
+\[
+  \mathscr R^*\mathscr R f = f * \frac{1}{|\omega|},
+  \qquad\text{equivalently}\qquad
+  \widehat{\mathscr R^*\mathscr R f}(\xi) = \frac{\hat f(\xi)}{|\xi|}.
+\]
+The adjoint is not the inverse.
+\end{frame}
+
+
+%------------------------------------------------------------------ 6
+\begin{frame}{Fourier slice theorem}
+\begin{theorem}[Fourier slice theorem; Yun and Panaretos Thm~2.7]
+For every direction $\theta\in S^1$,
+\[
+  \mathcal F_1\bigl[\mathscr R_\theta f\bigr](\omega)=\mathcal F_2f(\omega\theta),\qquad\omega\in\mathbb R .
+\]
+\end{theorem}
+\centering
+\includegraphics[height=3.9cm]{fourier_slice.png}
+
+One projection gives one line through the origin of the 2-D Fourier transform.
+\end{frame}
+% SAY: The 1-D Fourier transform of a projection is a slice through the origin of the 2-D Fourier transform of the image,
+% in the same direction. The proof is a change to rotated coordinates. So all angles together give the whole Fourier
+% plane, in polar coordinates, and we can invert.
+
+%------------------------------------
+\begin{frame}{Fourier slice theorem}
+\centering
+\includegraphics[height=6.2cm]{fourier_slice_maier.png}
+\credit{Image: A.~Maier, \emph{Medical Imaging Systems}}
+\end{frame}
+
+%------------------------------------------------------------------ 7
+\begin{frame}{Filtered backprojection inverts the radon transform}
+\only<1>{%
+\begin{gather*}
+  f=\mathscr R^*q,\qquad q_\phi=\mathcal F_1^{-1}\bigl[{|\omega|}\,\mathcal F_1[\mathscr R_{\theta_\phi}f]\bigr],\\
+  f(\bz)=\int_0^\pi\underbrace{\int_{\mathbb R}{|\omega|}\,\mathcal F_1\bigl[\mathscr R_{\theta_\phi}f\bigr](\omega)\,
+  e^{2\pi i\omega(\bz\cdot\theta_\phi)}\,d\omega}_{=\,q_\phi(\bz\cdot\theta_\phi)}\,d\phi
+\end{gather*}
+
+\begin{columns}[c]
+\begin{column}{0.34\textwidth}
+\centering
+\includegraphics[width=0.85\textwidth]{profile_filtered.png}
+\end{column}
+\begin{column}{0.64\textwidth}
+\centering
+\labelled{0.28\textwidth}{fbp_4.png}{4 angles}\hfill
+\labelled{0.28\textwidth}{fbp_16.png}{16 angles}\hfill
+\labelled{0.28\textwidth}{fbp_180.png}{180 angles}
+\end{column}
+\end{columns}}%
+
+
+\only<2>{%
+\centering
+\movie[width=11.2cm,height=6.3cm,poster,showcontrols]{\includegraphics[width=11.2cm,height=6.3cm]{media/frame_23.5.png}}{media/tomo_recon.mp4}
+
+(will the video work?)
+
+\credit{Animation: Kolibril13}}
+
+\end{frame}
+% SAY: Fourier inversion in polar coordinates produces the factor |omega|, the Jacobian. So: filter every projection with
+% the ramp |omega|, then backproject. The filter creates negative side lobes (left) that cancel the halo; with enough
+% angles the image appears (right). Overlay 2: the animation shows the three steps, projection, plain backprojection and
+% filtered backprojection, in 24 seconds.
+
+
+
+
+%------------------------------------------------------------------ 8
+\begin{frame}{Windowing}
+\begin{columns}[c]
+\begin{column}{0.55\textwidth}
+\centering
+\labelled{0.48\textwidth}{FBP_ramp_noisy_data.png}{ramp}\hfill
+\labelled{0.48\textwidth}{FBP_Hann_noisy_data.png}{Hann window}
+\end{column}
+\begin{column}{0.43\textwidth}
+\centering
+\includegraphics[width=\textwidth]{filters.png}
+\end{column}
+\end{columns}
+
+\vspace{3mm}
+The ramp filter amplifies high-frequency noise.\\
+A window filters the noise but causes blurring.\\
+The filter is applied uniformly to (the Fourier domain of) each orientation/slice.
+
+% SAY: Same phantom, now with photon noise. The ramp grows without bound, and noise lives at high frequencies, so the
+% plain FBP is dominated by noise. Windows such as Hann damp the high frequencies, at the price of blur. The window does
+% not know which rays are noisy. The kernel method we turn to now needs no filter at all.
+
+\end{frame}

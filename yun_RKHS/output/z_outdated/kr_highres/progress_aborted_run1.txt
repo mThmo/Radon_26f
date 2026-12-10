@@ -1,0 +1,4 @@
+03:57:37  renderer check: max rel diff vs thrd_gbckproj = 1.12e-15
+03:57:39  start M=256 N=64 (NM=16384), threads=8
+03:57:47  Gram γ=2^5 built (8 s)
+04:06:33  CV γ=2^5 chest_normal I0=30: scores [-0.1533, -0.1578, -0.1598] (524 s)

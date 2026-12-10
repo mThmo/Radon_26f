@@ -1,0 +1,7 @@
+00:40:24  start: 20 directions × 30² detector -> 13600 rays (Gram 1.48 GB), level lodopab_s0 (I0 4096, σ 0.000), γ grid 2^[4.5, 5.5, 6.5], voxels 64³, threads 8
+00:44:57  γ=2^4.5  Gram 35 s | KR: ν=2^-6.0  CV 0.209014 | KR-PG: ω=2^1.5   CV 145.57644 | 273 s
+00:49:32  γ=2^5.5  Gram 40 s | KR: ν=2^-5.0  CV 0.187248 | KR-PG: ω=2^3.0   CV 124.79420 | 274 s
+00:53:30  γ=2^6.5  Gram 32 s | KR: ν=2^-4.0  CV 0.165370 | KR-PG: ω=2^3.0   CV 103.15759 | 237 s
+00:54:18  KR     γ=2^6.5 ν=2^-4.0  NRMSE 0.6263  (fit 39 s, render 7 s)
+00:55:13  KR-PG  γ=2^6.5 ω=2^3.0  NRMSE 0.6498  (fit 49 s, render 7 s)
+00:55:22  ALL DONE

@@ -1,0 +1,14 @@
+14:05:34  start: 3 images × 1 levels × 1 seeds, threads 8
+14:05:43  [amoeba_ultra_low_s30_seed1] I0 1000, σ 0.0335, p_max 5, 512 rays, γmax 2^7.0
+14:05:44  [amoeba_ultra_low_s30_seed1] FBP         1 s (+Gram   0 s)  NRMSE 0.6479 (edge 0.4952, smooth 1.8938)  PSNR-HVS 15.22  filter=local3+hann1.0
+14:05:46  [amoeba_ultra_low_s30_seed1] KR          2 s (+Gram   0 s)  NRMSE 0.5389 (edge 0.4677, smooth 1.2607)  PSNR-HVS 16.80  log2γ=6.0 log2ν=-10.0
+14:05:51  [amoeba_ultra_low_s30_seed1] KR-PG       5 s (+Gram   0 s)  NRMSE 0.5098 (edge 0.4375, smooth 1.2258)  PSNR-HVS 17.42  log2γ=7.0 log2ω=-3.0
+14:06:08  [head_ct_ultra_low_s30_seed1] I0 1000, σ 0.0933, p_max 5, 512 rays, γmax 2^7.0
+14:06:09  [head_ct_ultra_low_s30_seed1] FBP         0 s (+Gram   0 s)  NRMSE 0.5829 (edge 0.5471, smooth 0.6883)  PSNR-HVS 13.20  filter=local5+hann1.0
+14:06:10  [head_ct_ultra_low_s30_seed1] KR          1 s (+Gram   0 s)  NRMSE 0.4871 (edge 0.5011, smooth 0.4376)  PSNR-HVS 15.01  log2γ=7.0 log2ν=-6.0
+14:06:12  [head_ct_ultra_low_s30_seed1] KR-PG       2 s (+Gram   0 s)  NRMSE 0.4958 (edge 0.5066, smooth 0.4585)  PSNR-HVS 14.83  log2γ=7.0 log2ω=-2.0
+14:06:13  [cell_ultra_low_s30_seed1] I0 1000, σ 0.0974, p_max 5, 512 rays, γmax 2^7.0
+14:06:13  [cell_ultra_low_s30_seed1] FBP         0 s (+Gram   0 s)  NRMSE 0.3254 (edge 0.4466, smooth 0.2686)  PSNR-HVS 15.58  filter=local9+hann0.7
+14:06:14  [cell_ultra_low_s30_seed1] KR          1 s (+Gram   1 s)  NRMSE 0.2462 (edge 0.3878, smooth 0.1683)  PSNR-HVS 18.18  log2γ=5.0 log2ν=-3.0
+14:06:16  [cell_ultra_low_s30_seed1] KR-PG       2 s (+Gram   0 s)  NRMSE 0.2409 (edge 0.3813, smooth 0.1630)  PSNR-HVS 18.36  log2γ=5.0 log2ω=0.0
+14:06:17  ALL DONE

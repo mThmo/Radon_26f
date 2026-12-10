@@ -1,0 +1,208 @@
+% Backup frames (after \appendix). Part 1: frames of the old deck (../RKHS_miniPresentation.tex) that are not in the
+% main talk, pasted unchanged. Part 2: extra material from the paper (writeup/full_paper/MAIN_DRAFT.tex).
+
+\begin{frame}
+\centering\Large Backup
+\end{frame}
+
+%================================================================== Part 2: paper extras
+%------------------------------------
+\begin{frame}{A bit of history: Hounsfield's first CT prototype (1968)}
+\centering
+\includegraphics[height=6cm]{hounsfield_prototype.png}
+\credit{Image: AlexGustschin, CC BY-SA 4.0, Wikimedia Commons}
+\end{frame}
+
+
+%------------------------------------
+\begin{frame}{Wiener ramp window}
+Projection observed as $y=g+n$; signal and noise uncorrelated, with power spectra $S(\sigma)$, $N(\sigma)$.
+\begin{proposition}[paper Prop.~1.5]
+Among filters $H(\sigma)\mathcal F_1y$, the mean squared error $\E|H\mathcal F_1y-\mathcal F_1g|^2$ is minimized at every
+frequency by
+\[
+  H(\sigma)=\frac{S(\sigma)}{S(\sigma)+N(\sigma)} .
+\]
+\end{proposition}
+Proof: at one frequency the error is $|H-1|^2S+|H|^2N$; minimize over $H=a+ib$.
+
+\medskip
+Wiener ramp window: $|\sigma|\,S/(S+N)$. FBP$^*$ = best oracle version (uses the true image).
+\end{frame}
+
+%------------------------------------
+\begin{frame}{Kernel decomposition: the full statement}
+\begin{theorem}[Yun and Panaretos, Thm~3.4; paper Thm~2.9]
+$\Pj_R:\HK\to\mathbb H(\tilde K^R)$ is contractive, surjective, linear. Its adjoint $\Pj_R^*$ is an isometry,
+$\Pj^*_R(\tilde k^R_\bx)(\bz)=\int_{I_{\Vert\bx\Vert}}K(\bz,R^\top[\bx:z])\,dz$. With $\mathbb H_R(K):=\operatorname{Range}(\Pj_R^*)$:
+\begin{enumerate}
+  \item $\Pj_R\circ\Pj_R^*$ is the identity on $\mathbb H(\tilde K^R)$;
+  \item $\mathbb H_R(K)=\mathcal N(\Pj_R)^\perp$;
+  \item $f=(\Pj_R^*\Pj_R)f\oplus\bigl(f-(\Pj_R^*\Pj_R)f\bigr)\in\mathbb H_R(K)\oplus\mathcal N(\Pj_R)$, uniquely;
+  \item $\{f:\Pj_Rf=g\}=\Pj_R^*g\oplus\mathcal N(\Pj_R)$ and
+  $\Vert g\Vert_{\mathbb H(\tilde K^R)}=\Vert\Pj_R^*g\Vert_{\HK}=\min\{\Vert f\Vert_{\HK}:\Pj_Rf=g\}$.
+\end{enumerate}
+\end{theorem}
+\end{frame}
+
+%------------------------------------
+\begin{frame}{Closed form of the Gram entries (Gaussian kernel, $n=2$)}
+\begin{columns}[c]
+\begin{column}{0.36\textwidth}
+\centering
+\includegraphics[height=4.6cm]{two_rays.pdf}
+\end{column}
+\begin{column}{0.62\textwidth}
+Ray $=\{{\bf a}+t\bu:|t|\le h\}$, ${\bf d}={\bf a}_1-{\bf a}_2$, $c=\bu_1\cdot\bu_2\ge0$, $F(u)=\sqrt\pi\,u\erf(u)+e^{-u^2}$.
+\begin{proposition}[paper Prop.~2.16]
+Parallel rays:
+$w=\dfrac{e^{-\gamma\Vert{\bf d}\Vert^2}}{\gamma}\Bigl(F\bigl(\sqrt\gamma(h_1+h_2)\bigr)-F\bigl(\sqrt\gamma|h_1-h_2|\bigr)\Bigr)$.
+
+Crossing rays:
+$w=\dfrac{\pi}{\gamma\sqrt{1-c^2}}\,P\bigl(\mathbf Z\in[-h_1,h_1]\times[-h_2,h_2]\bigr)$, $\mathbf Z$ bivariate normal.
+\end{proposition}
+\end{column}
+\end{columns}
+\end{frame}
+
+%------------------------------------
+\begin{frame}{KR is a MAP estimator}
+\begin{block}{Yun and Panaretos, Remark~3.10 (paper Remark~2.15)}
+With Gaussian noise $\varepsilon_{ij}\sim N(0,\sigma^2)$ and the prior density
+$\propto\exp\bigl(-\tfrac{\nu}{2\sigma^2}\balpha^\top\bW\balpha\bigr)$, the posterior is
+\[
+  \propto\exp\Bigl(-\tfrac1{2\sigma^2}\bigl(\Vert\bY-\bW\balpha\Vert^2+\nu\balpha^\top\bW\balpha\bigr)\Bigr),
+\]
+maximized by KR.
+\end{block}
+Smooth images (small RKHS norm) are a priori more probable.
+\end{frame}
+
+%================================================================== Part 1: old deck, unchanged
+%------------------------------------
+\begin{frame}
+\frametitle{Bounded support, compact support}
+Any function $f$ with compact support can, with a change of coordinates, be considered to have support contained in the closed unit disk $\mathbb{B}^n$.
+
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Mapping of Schwartz space}
+
+$\mathscr{P}(\mathcal{S}(\mathbb{R}^n)) \subseteq \mathcal{S}(SO(n) \times \mathbb{R}^{n-1})$.
+
+For a rapidly decreasing function $f \in \mathcal{S}(\mathbb{R}^n) = \{ \}$,
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{X-ray projection adjoint operator}
+
+In the $\mathcal{L}_2$ framework for the X-ray transform,
+$\mathscr{P}: \mathcal{L}_2(\mathbb{R}^n) \to \mathcal{L}_2(SO(n) \times \mathbb{R}^{n-1})$,
+
+If $f$ has compact support or if $f \in \mathcal{S}(\mathbb{R}^n)$, then the dual transform is well-defined:
+
+\begin{align*}
+\mathscr{P}^*(\mathscr{P}f)(R, {\bf x}) = (\mathscr{P}^*g)({\bf z})
+&= \int_{(R, {\bf x}) \# {\bf z}} g(R, {\bf x}) d(R, {\bf x}) \\
+&= \int_{(R, {\bf x}) \# {\bf z}} \mathscr{P}_Rf({\bf x}) d(R, {\bf x}),
+\end{align*}
+where $(R, {\bf x}) \# {\bf z}$ denotes $(R, {\bf x}) \cap {\bf z} \neq \emptyset \in \mathbb{R}^n$.
+
+(With an abuse of notation "$d(R, x)$".)
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Ludwig's inversion formula}
+
+%(for the two dimensional case,)
+\begin{align*}
+f({\bf x}) = \mathscr{P}^{-1}\mathscr{P}f({\bf x})
+= \frac{1}{\pi} \int_{0}^{\pi} \frac{1}{2 \pi} \int_{-\infty}^{\infty} \frac{(\partial / \partial p)(\mathscr{P}f)(p, \alpha)}{x \cos \alpha + y \sin \alpha - p}dp d\alpha
+\end{align*}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Inversion in terms of a chosen basis function}
+%MUCH MORE CAN BE SAID
+
+Due to (Nievergelt, ) there is an elementary inversion technique which only uses calculus.
+Finding the transfer function (convolutional kernel) $G$ which corresponds to the desired basis function $g$
+involves a Hilbert transform and follows from Ludwig's inversion formula:
+
+For any radial function $g$,
+\begin{align*}
+G = \bigl( \mathscr{H} \circ \frac{\partial}{\partial p} \circ \mathscr{P} \bigr) g
+\end{align*}
+
+such that
+
+%(for the two dimensional case,)
+\begin{align*}
+f(x,y) = \lim_{c \to 0} \frac{1}{\pi} \int_{0}^{\pi} \int_{-\infty}^{\infty} \mathscr{P}f(p - x \cos \alpha - y\sin \alpha, \alpha) G_c(p) dp d\alpha
+\end{align*}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Approximations of the identity, examples of basis functions}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Discretization artifacts}
+
+In practice, conventional approaches to FBP require a discretization of the sinogram input,
+and also a discrete implementation of the fourier transform (usually FFT.)
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Sampling, Nyquist condition}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Compatibility}
+
+
+When ${\bf r}_1$ and ${\bf r}_2$ (The axes of rotation for $R_1, R_2$) are parallel, we have
+\begin{block}{Compatibility}
+$\mathcal{R}({\bf P}^* _{R_1}) = \mathcal{R}({\bf P}^* _{R_2}) = {\bf r}_1 ^{\perp}$, and \\
+$\mathscr{P}_{R_1}f({\bf x}_1) = \mathscr{P}_{R_2}f({\bf x}_2) $ whenever  ${\bf P}^* _{R_1}({\bf x}_1) = {\bf P}^* _{R_2}({\bf x}_2) \in {\bf r}_1 ^{\perp}$.
+\end{block}
+
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{}
+
+\begin{block}{Helgason-Ludwig consistency (Yun \& Panaretos, Theorem 2.9)}
+For $g \in (SO(n) \times \mathbb{B}^{n-1})$, there exists an $f \in \mathcal{S}(\mathbb{B}^n)$
+such that $g = \mathscr{P}f$ if and only if the following hold:
+\begin{itemize}
+    \item \textbf{Compatability condition:} If $R_1 \sim R_2 \in SO(n)$ and  $\bf{P}^*_{R_1}f({\bf x}_1) = \bf{P}^*_{R_2}f({\bf x}_2)$,
+    then $g(R_1, {\bf x}_1) = g(R_2, {\bf x}_2)$.
+    \item \textbf{Moment condition:} for any $l \in \mathbb{Z}^+$, there exists some homogoeneous polynomial $q_l \in \mathcal{P}_l(\mathbb{R}^n)$
+    of degree $l$, independent on $R \in SO(n)$, such that \begin{align*}
+    \int_{}^{} ({\bf x}^\top {\bf y})^l g(R, {\bf x}) d{\bf x} = q_l({\bf P}_R ^* ({\bf y})),
+    \end{align*}
+    for all ${\bf y} \in \mathbb{R}^n$
+\end{itemize}
+\end{block}
+
+
+
+\end{frame}
+

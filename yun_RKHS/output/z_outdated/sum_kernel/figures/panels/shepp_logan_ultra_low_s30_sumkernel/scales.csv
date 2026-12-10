@@ -1,0 +1,6 @@
+panel,colormap,lo,hi
+truth,grays,-5.551115123125783e-16,10.0
+KR-PG,grays,-5.551115123125783e-16,10.0
+KR-PG_error,inferno,0,5.208963826842221
+sum_kernel,grays,-5.551115123125783e-16,10.0
+sum_kernel_error,inferno,0,5.208963826842221

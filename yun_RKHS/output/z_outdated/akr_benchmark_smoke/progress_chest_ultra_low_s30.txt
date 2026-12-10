@@ -1,0 +1,17 @@
+23:23:59  start: M=32 N=16 P=128 threads=8 smoke=true filter="chest_ultra_low_s30"
+23:24:18  [chest_ultra_low_s30] I0=1000 σ=0.136614 (share 0.30) p_max=7: mean photons on the dimmest ray 0.91; 1536 candidates for refinement
+23:24:20  [chest_ultra_low_s30] FBP-oracle/base          rays    512 |     0.1 s | full 0.4091 | edge 0.4675 | smooth 0.3580 | PSNR 13.95 PSNR-HVS 9.39 UQI 0.426 UQI-HVS 0.415  best: local9+hann0.7
+23:24:20  [chest_ultra_low_s30] FBP-oracle/uniform256    rays   1024 |     0.0 s | full 0.4033 | edge 0.4650 | smooth 0.3488 | PSNR 14.07 PSNR-HVS 9.57 UQI 0.432 UQI-HVS 0.422  best: local9+hann0.35
+23:24:20  [chest_ultra_low_s30] FBP-oracle/all512        rays   2048 |     0.0 s | full 0.4370 | edge 0.4839 | smooth 0.3973 | PSNR 13.37 PSNR-HVS 9.18 UQI 0.454 UQI-HVS 0.437  best: local9+hann0.35
+23:24:21  [chest_ultra_low_s30] YunKR/base               rays    512 |     1.5 s | full 0.3357 | edge 0.4257 | smooth 0.2453 | PSNR 15.66 PSNR-HVS 11.20 UQI 0.529 UQI-HVS 0.471  γ=2^5.0 ν=2^-4.0
+23:24:24  [chest_ultra_low_s30] PG-KR/base               rays    512 |     2.7 s | full 0.3133 | edge 0.3955 | smooth 0.2313 | PSNR 16.26 PSNR-HVS 11.83 UQI 0.548 UQI-HVS 0.487  γ=2^6.0 ω=2^-2.0
+23:24:25  [chest_ultra_low_s30] PoissonKR/base           rays    512 |     0.8 s | full 0.3349 | edge 0.4042 | smooth 0.2700 | PSNR 15.68 PSNR-HVS 11.10 UQI 0.507 UQI-HVS 0.462  γ=2^7.0 ω=2^0.0
+23:24:26  [chest_ultra_low_s30] YunKR/uniform256         rays   1024 |     0.7 s | full 0.3166 | edge 0.3998 | smooth 0.2336 | PSNR 16.17 PSNR-HVS 11.66 UQI 0.561 UQI-HVS 0.479  γ=2^6.0 ν=2^-3.5
+23:24:27  [chest_ultra_low_s30] PG-KR/uniform256         rays   1024 |     1.1 s | full 0.2911 | edge 0.3752 | smooth 0.2044 | PSNR 16.90 PSNR-HVS 12.45 UQI 0.580 UQI-HVS 0.496  γ=2^6.0 ω=2^-1.5
+23:24:28  [chest_ultra_low_s30]   AKR round 1: mean r² 1.63, 306 significant candidates
+23:24:29  [chest_ultra_low_s30]   AKR round 2: mean r² 1.42, 144 significant candidates
+23:24:29  [chest_ultra_low_s30]   AKR round 3: mean r² 1.25, 14 significant candidates
+23:24:29  [chest_ultra_low_s30]   AKR round 4: mean r² 1.23, 4 significant candidates
+23:24:29  [chest_ultra_low_s30]   AKR round 5: mean r² 1.22, 0 significant candidates
+23:24:30  [chest_ultra_low_s30] AKR                      rays    786 |     5.2 s | full 0.2921 | edge 0.3733 | smooth 0.2094 | PSNR 16.87 PSNR-HVS 12.40 UQI 0.569 UQI-HVS 0.498  5 rounds, +274 rays (base 3 s + refinement 3 s)
+23:24:30  ALL DONE -> C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\akr_benchmark_smoke\results_chest_ultra_low_s30.csv

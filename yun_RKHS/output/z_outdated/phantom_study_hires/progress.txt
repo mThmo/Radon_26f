@@ -1,0 +1,25 @@
+02:53:37  start M=128 N=64
+02:53:42  Gram γ=2^6 built
+02:56:18  CV done γ=2^6 shepp_logan I0=30.0
+03:02:45  CV done γ=2^6 shepp_logan I0=300.0
+03:06:04  CV done γ=2^6 chest_normal I0=30.0
+03:09:40  CV done γ=2^6 chest_normal I0=300.0
+03:09:44  Gram γ=2^8 built
+03:11:10  CV done γ=2^8 shepp_logan I0=30.0
+03:12:58  CV done γ=2^8 shepp_logan I0=300.0
+03:14:17  CV done γ=2^8 chest_normal I0=30.0
+03:15:45  CV done γ=2^8 chest_normal I0=300.0
+03:15:49  Gram γ=2^10 built
+03:17:13  CV done γ=2^10 shepp_logan I0=30.0
+03:18:31  CV done γ=2^10 shepp_logan I0=300.0
+03:19:55  CV done γ=2^10 chest_normal I0=30.0
+03:21:12  CV done γ=2^10 chest_normal I0=300.0
+03:22:14  test done shepp_logan I0=30.0 draw=2
+03:23:13  test done shepp_logan I0=30.0 draw=3
+03:24:14  test done shepp_logan I0=300.0 draw=2
+03:25:14  test done shepp_logan I0=300.0 draw=3
+03:26:22  test done chest_normal I0=30.0 draw=2
+03:27:43  test done chest_normal I0=30.0 draw=3
+03:29:29  test done chest_normal I0=300.0 draw=2
+03:31:13  test done chest_normal I0=300.0 draw=3
+03:31:37  ALL DONE

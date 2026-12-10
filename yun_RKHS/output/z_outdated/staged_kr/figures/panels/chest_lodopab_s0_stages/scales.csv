@@ -1,0 +1,10 @@
+panel,colormap,lo,hi
+truth,grays,0.0,10.0
+pilot,grays,0.0,10.0
+pilot_error,inferno,0,2.797881953318176
+base,grays,0.0,10.0
+base_error,inferno,0,2.797881953318176
+final,grays,0.0,10.0
+final_error,inferno,0,2.797881953318176
+YunKR_base,grays,0.0,10.0
+YunKR_base_error,inferno,0,2.797881953318176

@@ -1,0 +1,158 @@
+% Paste-ready derivation: Poisson (shot) noise in the RKHS / kernel reconstruction framework.
+% Notation follows Yun & Panaretos (SIAM Review 67(2), 2025). Needs amsmath, amssymb, mathrsfs.
+
+\documentclass{article}
+\usepackage{amsmath, amssymb, mathrsfs}
+
+\title{Poisson normal equations}
+\author{Matt}
+
+\begin{document}
+\maketitle
+
+\subsection*{Overview and notation}
+The kernel (RKHS) reconstruction of Yun \& Panaretos fits an image $f$ to noisy sinogram data by minimizing
+``data misfit $+$ penalty''. With Gaussian noise the misfit is a sum of squares and the minimizer solves a \emph{linear} system.
+Here the noise is instead photon-counting (Poisson) noise plus a small constant amount of Gaussian detector noise, and the
+misfit changes accordingly. The symbols used are:
+\begin{itemize}
+  \item $I_0$: photons emitted per ray (the ``dose''); $N_{ij}$: photons actually counted for ray $(i,j)$.
+  \item $\sigma^2$: a \emph{constant} extra variance in the line-integral (log) domain, the same for every ray (see the remark on its physical meaning below).
+  \item $\omega>0$: the regularization (tuning) parameter; it multiplies the penalty $\|f\|^2_{\mathbb H(K)}$ and controls how
+        strongly we prefer smooth, small-norm images over exact agreement with the data.
+\end{itemize}
+
+\subsection*{Photon-count model}
+Let $p_{ij}=\mathscr{P}_{R_i}f^0(\mathbf{x}_j)$ be the (attenuation) line integrals, and $I_0$ the number of photons
+emitted per ray. The detector records counts
+\begin{equation}
+  N_{ij}\;\sim\;\mathrm{Poisson}(\lambda_{ij}),\qquad \lambda_{ij}=I_0\,e^{-p_{ij}},
+\end{equation}
+independently over $(i,j)$. (This is Beer's law: the fraction of photons that survive decays exponentially in the line integral.)
+The expected count is \emph{linear} in the dose $I_0$ and decays exponentially in the
+line integral (it is not $\propto I_0/p$). The usual line-integral estimate $\hat p_{ij}=-\log(N_{ij}/I_0)$
+undoes this exponential. Because a Poisson variable has variance equal to its mean, the delta method (a first-order Taylor expansion of
+the logarithm) gives
+\begin{equation}
+  \operatorname{Var}(\hat p_{ij})\approx \frac{1}{\lambda_{ij}}=\frac{e^{p_{ij}}}{I_0}.
+\end{equation}
+We add a second, independent noise source: zero-mean Gaussian noise of constant variance $\sigma^2$ on the line integral itself.
+Independent variances add, so the total variance of the line-integral estimate is
+\begin{equation}
+  v_{ij}\;=\;\operatorname{Var}(\hat p_{ij})\;\approx\;\frac{1}{\lambda_{ij}}+\sigma^2\;=\;\frac{e^{p_{ij}}}{I_0}+\sigma^2 .
+\end{equation}
+The noise in the sinogram is therefore heteroscedastic (unequal variance): the Poisson part grows by a factor $e^{p_{\max}-p_{\min}}$ across the sinogram
+($\approx e^{4}\approx 55$ for the Shepp--Logan phantom in the units of Yun \& Panaretos), and raising $I_0$ lowers it
+everywhere without making it uniform, while $\sigma^2$ sets a floor that more photons cannot remove.
+
+\subsection*{Penalized likelihood}
+\paragraph{Why the negative log-likelihood?} The likelihood is the probability of the observed counts given an image; the best image is the
+one that makes the data most probable. Maximizing a product of probabilities is the same as minimizing the sum of
+$-\log(\text{probability})$, which is easier to differentiate and numerically stable. (For Gaussian noise this recovers least squares, which is why it
+is the natural generalization.) For independent Poisson counts, $-\log P(N_{ij}\mid p_{ij})=I_0e^{-p_{ij}}+N_{ij}p_{ij}+\text{const}$, so up to constants the
+negative log-likelihood is $\sum_{ij}\ell_{ij}(p_{ij})$ with
+\begin{equation}
+  \ell_{ij}(p)=I_0e^{-p}+N_{ij}\,p,\qquad \ell_{ij}'(p)=N_{ij}-I_0e^{-p},\qquad \ell_{ij}''(p)=I_0e^{-p}>0 .
+\end{equation}
+The second derivative is positive, so each $\ell_{ij}$ is convex and has a single minimum.
+
+\paragraph{Adding the penalty.} Minimizing the likelihood alone would overfit the noise (the problem is ill-conditioned), so, as in the Tikhonov
+functional, we add a penalty and replace the squared-error term by this loss:
+\begin{equation}
+  \hat L^{\omega}(f)=\sum_{i=1}^{N}\sum_{j=1}^{M}\ell_{ij}\!\bigl(\mathscr{P}_{R_i}f(\mathbf{x}_j)\bigr)+\omega\,\|f\|_{\mathbb{H}(K)}^2 .
+\end{equation}
+
+\paragraph{Where $\sigma^2$ enters.} The exact law of ``Poisson $+$ Gaussian'' has no closed form, so we first derive everything for the
+pure Poisson loss $\ell_{ij}$ and then (after the Newton step below) replace it by a loss $\ell^\sigma_{ij}$ that has the right variance $v_{ij}=1/\lambda_{ij}+\sigma^2$;
+in the iteration this only changes the \emph{weights}. With $\sigma=0$ everything is the exact Poisson problem.
+
+\paragraph{Physical meaning of $\sigma^2$.} Noise of constant variance in the \emph{log} domain is \emph{multiplicative} in the counts
+(a random gain $e^{-\varepsilon}$, e.g.\ source or detector-gain fluctuations), giving $\operatorname{Var}(N)\approx\lambda+\sigma^2\lambda^2$. Electronic read noise is instead
+\emph{additive} in the counts, $\operatorname{Var}(N)=\lambda+\sigma_e^2$, i.e.\ $\operatorname{Var}(\hat p)\approx(\lambda+\sigma_e^2)/\lambda^2$, which hurts the rays with few photons
+most. Everything here uses the first model; the second is a natural next step.
+
+\paragraph{Representer step.} The loss depends on $f$ only through the evaluations $\mathscr{P}_{R_i}f(\mathbf{x}_j)$, and by
+(3.8) these equal those of $\mathscr{P}^{\mathbf{R}}_{\mathbf{F}}f$, while $\|f\|\ge\|\mathscr{P}^{\mathbf{R}}_{\mathbf{F}}f\|$.
+Hence $\hat L^\omega(f)\ge\hat L^\omega(\mathscr{P}^{\mathbf{R}}_{\mathbf{F}}f)$ with strict inequality unless
+$f\in\mathbb{H}^{\mathbf{R}}_{\mathbf{F}}$, exactly as in the proof of Theorem 3.9; the argument never used the form of the loss.
+So the minimizer is $\hat f=\sum_{ij}\alpha_{ij}\mathscr{P}^*_{R_i}\tilde k^{R_i}_{\mathbf{x}_j}$ and, with $\mathbf{p}=\mathbf{W}\boldsymbol\alpha$ (Prop.~3.6),
+\begin{equation}
+  J(\boldsymbol\alpha)=\sum_{ij}\Bigl[I_0e^{-(\mathbf{W}\boldsymbol\alpha)_{ij}}+N_{ij}(\mathbf{W}\boldsymbol\alpha)_{ij}\Bigr]+\omega\,\boldsymbol\alpha^{\top}\mathbf{W}\boldsymbol\alpha .
+\end{equation}
+This is the MAP estimate under the Gaussian prior of Remark~3.10 (prior density $\propto e^{-\omega\boldsymbol\alpha^\top\mathbf W\boldsymbol\alpha}$)
+with a Poisson likelihood in place of the Gaussian one. (MAP = ``maximum a posteriori'': likelihood times prior; the penalty is $-\log$ of the prior.)
+
+\subsection*{Normal equations}
+Write $\boldsymbol\lambda(\boldsymbol\alpha)=I_0e^{-\mathbf{W}\boldsymbol\alpha}$ (componentwise) and $D=\operatorname{diag}(\boldsymbol\lambda)$. Differentiating $J$
+(chain rule, using $\mathbf W=\mathbf W^\top$) gives
+\begin{align}
+  \nabla J(\boldsymbol\alpha)&=\mathbf{W}\bigl(\mathbf{N}-\boldsymbol\lambda+2\omega\boldsymbol\alpha\bigr),\\
+  \nabla^2 J(\boldsymbol\alpha)&=\mathbf{W}D\mathbf{W}+2\omega\mathbf{W}=\mathbf{W}\,(D\mathbf{W}+2\omega I).
+\end{align}
+$J$ is convex (strictly, as a function of $\mathbf p=\mathbf W\boldsymbol\alpha$), so $\mathbf p^\ast$ is unique; if $\mathbf W$ is invertible
+(strictly p.d.\ kernel, interior mesh points, Prop.~3.6) so is $\boldsymbol\alpha^\ast$. The minimum is where the gradient vanishes; setting $\nabla J=0$ and cancelling $\mathbf W$:
+\begin{equation}\boxed{\;2\omega\,\boldsymbol\alpha=I_0e^{-\mathbf{W}\boldsymbol\alpha}-\mathbf{N}\;}
+\end{equation}
+a nonlinear normal equation: the dual coefficients are the (expected minus observed) photon counts divided by $2\omega$.
+(When $\mathbf W$ is singular, e.g.\ the boundary mesh point of Remark~3.7, this is still a sufficient condition for stationarity.)
+Unlike the Gaussian case it cannot be solved by one linear solve, because $\boldsymbol\alpha$ appears inside the exponential; we iterate.
+
+\paragraph{Newton / IRLS iteration.} Newton's method repeatedly solves the local quadratic approximation: $\nabla^2J\,\delta=-\nabla J$, i.e.\ $(D\mathbf W+2\omega I)\delta=-(\mathbf N-\boldsymbol\lambda+2\omega\boldsymbol\alpha)$.
+Adding $(D\mathbf W+2\omega I)\boldsymbol\alpha$ to both sides and multiplying by $D^{-1}$ gives the update
+\begin{equation}\boxed{\;\bigl(\mathbf{W}+2\omega D^{-1}\bigr)\,\boldsymbol\alpha^{(k+1)}=\mathbf z^{(k)},\qquad
+  \mathbf z^{(k)}=\mathbf p^{(k)}+\mathbf 1-D^{-1}\mathbf N,\quad \mathbf p^{(k)}=\mathbf W\boldsymbol\alpha^{(k)},\quad D=\operatorname{diag}\bigl(I_0e^{-\mathbf p^{(k)}}\bigr)\;}
+\end{equation}
+which is Yun \& Panaretos' equation $(\mathbf W+\nu I)\hat{\boldsymbol\alpha}=\mathbf Y$ with the scalar ridge $\nu$ replaced by the
+\emph{per-ray} ridge $2\omega/\lambda_{ij}$, and the data $\mathbf Y$ replaced by the working response $\mathbf z$ (note
+$\mathbf z\approx\hat{\mathbf p}$ when $\mathbf p^{(k)}$ is near the solution, and $\operatorname{Var}(z_{ij})\approx1/\lambda_{ij}$).
+The matrix $\mathbf W+2\omega D^{-1}$ is symmetric positive definite, so each step is one Cholesky solve of the same size as the Gaussian KR.
+In practice add a backtracking line search on $J$ (shrink the step until $J$ decreases); start from the one-step solution below.
+
+\paragraph{With constant Gaussian variance $\sigma^2$.} The ridge $2\omega D^{-1}=2\omega\operatorname{diag}(1/\lambda_{ij})$ is exactly $2\omega$ times the
+Poisson variance of $z_{ij}$. Using the total variance $v_{ij}=1/\lambda_{ij}+\sigma^2$ instead (see ``Where $\sigma^2$ enters''), i.e.\ $V=D^{-1}+\sigma^2I$, gives
+\begin{equation}\boxed{\;\bigl(\mathbf{W}+2\omega V^{(k)}\bigr)\,\boldsymbol\alpha^{(k+1)}=\mathbf z^{(k)},\qquad V^{(k)}=D^{-1}+\sigma^2 I .\;}
+\end{equation}
+This is the minimizer of the weighted least-squares problem $\sum_{ij}(z_{ij}-p_{ij})^2/(2v_{ij})+\omega\|f\|^2$ with the weights held fixed, and the same
+derivation as above (gradient $\mathbf W[V^{-1}(\mathbf p-\mathbf z)+2\omega\boldsymbol\alpha]=0$) gives the equation. It is Fisher scoring (Newton with the expected
+curvature $1/v$ in place of the exact one), reduces to the exact Newton step when $\sigma=0$, and is still one SPD solve per step. Intuitively, rays with larger total variance
+are trusted less, and $\sigma^2$ stops the weights from becoming unbounded on rays with many photons.
+
+\paragraph{The objective behind this iteration.} The Fisher-scoring step above is not just a heuristic: it is exactly the iteration for minimizing the penalized loss
+\begin{equation}
+  J_{\sigma}(\boldsymbol\alpha)=\sum_{ij}\ell^{\sigma}_{ij}\bigl((\mathbf W\boldsymbol\alpha)_{ij}\bigr)+\omega\,\boldsymbol\alpha^\top\mathbf W\boldsymbol\alpha,\qquad
+  \ell^{\sigma}_{ij}(p)=N_{ij}\,p+\Bigl(N_{ij}+\tfrac1{\sigma^2}\Bigr)\log\bigl(1+\sigma^2\lambda(p)\bigr),\quad \lambda(p)=I_0e^{-p}.
+\end{equation}
+Its derivative is $\ell^{\sigma\prime}(p)=\dfrac{N-\lambda}{1+\sigma^2\lambda}$ (the Poisson score $N-\lambda$, shrunk on rays where the Gaussian variance
+dominates) and its second derivative $\lambda(1+\sigma^2N)/(1+\sigma^2\lambda)^2>0$, so $J_\sigma$ is convex, and as $\sigma\to0$ it tends to the Poisson loss
+$I_0e^{-p}+Np$ (up to a constant). Replacing the second derivative by its expectation ($E[N]=\lambda$) gives $\lambda/(1+\sigma^2\lambda)=1/v$, which is the weight used
+above; the step $(\mathbf W+2\omega V)\boldsymbol\alpha^{+}=\mathbf p-V\ell^{\sigma\prime}(\mathbf p)=\mathbf z$ follows because $V\ell^{\sigma\prime}=(N-\lambda)/\lambda$. Hence the fixed point is
+\begin{equation}
+  2\omega\,\boldsymbol\alpha=\frac{\boldsymbol\lambda-\mathbf N}{1+\sigma^2\boldsymbol\lambda}\quad\text{(componentwise)},
+\end{equation}
+the Poisson normal equation with each ray's residual divided by $1+\sigma^2\lambda_{ij}$. Because $J_\sigma$ is convex, it is a valid objective for the Armijo line search, and the
+code (\texttt{PoissonKR.jl}) uses it.
+
+\emph{What $\ell^\sigma$ is.} Up to a constant, $\ell^\sigma$ is exactly the negative log-likelihood of a \emph{negative binomial} count with mean $\lambda$ and
+dispersion $\sigma^2$ (size $r=1/\sigma^2$): $-\log P(N)=-N\log\frac{\lambda}{r+\lambda}-r\log\frac{r}{r+\lambda}+c(N)=Np+(N+r)\log(1+\lambda/r)+\text{const}$. The negative binomial is the
+Poisson law with a Gamma-distributed random gain, and its variance $\lambda+\sigma^2\lambda^2$ is exactly the multiplicative model above. So $J_\sigma$ is a genuine penalized
+likelihood (Poisson with random gain), not only an approximation, and it matches our simulated data (Gaussian noise on $\hat p$, i.e.\ log-normal gain) to first order in $\sigma^2$.
+
+\paragraph{Special cases.}
+\begin{itemize}
+  \item \emph{Gaussian loss.} If $\ell_{ij}(p)=(y_{ij}-p)^2/(2\sigma^2)$ then $D=\sigma^{-2}I$, $\mathbf z=\mathbf Y$, and the iteration is exact in one step:
+        $(\mathbf W+2\omega\sigma^2I)\hat{\boldsymbol\alpha}=\mathbf Y$, i.e.\ (3.12) with $\nu=2\omega\sigma^2$.
+  \item \emph{One-step weighted solve (PWLS).} Plugging $\lambda_{ij}\approx N_{ij}$ (clamped at $1$) gives $\mathbf z=\hat{\mathbf p}$ and
+        \begin{equation}\bigl(\mathbf W+2\omega\,\operatorname{diag}(v_{ij})\bigr)\hat{\boldsymbol\alpha}=\hat{\mathbf p},\qquad v_{ij}=\frac1{\max(N_{ij},1)}+\sigma^2,\end{equation}
+        which accounts for the extra log-domain noise of standard deviation $\sigma$ as a Gaussian approximation. Clamping $N_{ij}$ at $1$
+        avoids dividing by zero (and taking $\log 0$) when a ray records no photons.
+\end{itemize}
+
+\subsection*{What carries over from the Gaussian theory}
+The finite-dimensional reduction, the interpolated sinogram $\mathscr P\hat f=\mathbf W\hat{\boldsymbol\alpha}$ and its Helgason--Ludwig consistency
+(Prop.~3.11) use only $\hat f\in\mathbb{H}^{\mathbf R}_{\mathbf F}$ and carry over verbatim. The distributional results (Thm.~3.9(3)),
+the exact MSE (Prop.~3.12) and the worst-case bound (Thm.~3.13) rely on a quadratic loss with homoscedastic noise and do \emph{not}
+carry over; a linearized analogue at the solution would replace $\mathbf W^2+\nu\mathbf W$ by $\mathbf WD\mathbf W+2\omega\mathbf W$,
+but I have not derived error bounds for it.
+
+
+\end{document}

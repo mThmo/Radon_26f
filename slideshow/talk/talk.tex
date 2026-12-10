@@ -1,0 +1,39 @@
+% Thesis talk, 10 Dec 2026 (bd blkMgc-hvx.8). Compile from slideshow/talk:  latexmk -pdf talk.tex
+% Sections 1-2 of the paper are in sec1_fbp.tex and sec2_rkhs.tex; sections 3-5 are stubs for another task.
+% Speaker notes: the "% SAY:" comment under each frame.
+% The video (slide 7) is linked, not embedded: keep media/tomo_recon.mp4 next to talk.pdf. It plays when clicked in
+% Acrobat Reader / Okular / pympress-type viewers; other viewers show the still frame.
+\documentclass[aspectratio=169,11pt]{beamer}
+\input{preamble}
+
+\title{Tomographic X-ray reconstruction using RKHS}
+\author{Matthew Thompson}
+\institute{Eastern Washington University}
+\date{10 December 2026}
+
+\AtBeginSection[]
+{
+  \begin{frame}
+    \frametitle{Table of Contents}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\section{Computed Tomography and FBP}
+\input{sec1_fbp}
+
+\section{The RKHS framework}
+\input{sec2_rkhs}   % also contains \section{Kernel reconstruction (KR)}
+
+
+\section{Adding Poisson Noise}
+\input{sec3_krpg}
+\input{sec4_results}
+\input{sec5_end}
+
+
+\end{document}

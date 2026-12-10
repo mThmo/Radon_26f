@@ -1,0 +1,16 @@
+panel,colormap,lo,hi
+truth_axial_z_0,grays,0.0,0.45
+KR_axial_z_0,grays,0.0,0.45
+KR-PG_axial_z_0,grays,0.0,0.45
+_error_KR_axial_z_0,inferno,0.0,0.25
+_error_KR-PG_axial_z_0,inferno,0.0,0.25
+truth_coronal_y_0,grays,0.0,0.45
+KR_coronal_y_0,grays,0.0,0.45
+KR-PG_coronal_y_0,grays,0.0,0.45
+_error_KR_coronal_y_0,inferno,0.0,0.25
+_error_KR-PG_coronal_y_0,inferno,0.0,0.25
+truth_sagittal_x_0,grays,0.0,0.45
+KR_sagittal_x_0,grays,0.0,0.45
+KR-PG_sagittal_x_0,grays,0.0,0.45
+_error_KR_sagittal_x_0,inferno,0.0,0.25
+_error_KR-PG_sagittal_x_0,inferno,0.0,0.25

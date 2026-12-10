@@ -1,0 +1,66 @@
+01:03:23  start: WIDER=2.0 octaves, threads=8, filter=""
+01:04:29  [shepp_logan_lodopab_s30] sharp            NRMSE 0.3565  edge 0.3886  smooth 0.2913  PSNR-HVS 16.32  γ=2^11.0 ω=2^-2.0 (benchmark CV)
+01:04:30  [shepp_logan_lodopab_s30] smooth           NRMSE 0.3949  edge 0.4385  smooth 0.3028  PSNR-HVS 15.19  γ=2^9.0 ω=2^-3.0 (ω by CV)
+01:04:30  [shepp_logan_lodopab_s30] blend hard q0.8  NRMSE 0.3550  edge 0.3891  smooth 0.2850  PSNR-HVS 16.35  mask from the smooth fit only
+01:04:30  [shepp_logan_lodopab_s30] blend hard q0.9  NRMSE 0.3554  edge 0.3888  smooth 0.2868  PSNR-HVS 16.32  mask from the smooth fit only
+01:04:30  [shepp_logan_lodopab_s30] blend hard q0.95 NRMSE 0.3639  edge 0.3974  smooth 0.2956  PSNR-HVS 16.05  mask from the smooth fit only
+01:04:31  [shepp_logan_lodopab_s30] blend soft       NRMSE 0.3643  edge 0.3993  smooth 0.2922  PSNR-HVS 16.00  mask from the smooth fit only
+01:04:31  [shepp_logan_lodopab_s30] blend oracle     NRMSE 0.3600  edge 0.3886  smooth 0.3028  PSNR-HVS 16.16  uses the TRUE image (upper bound)
+01:04:54  [shepp_logan_lodopab_s30] done in 90 s
+01:05:56  [chest_lodopab_s30] sharp            NRMSE 0.1636  edge 0.2473  smooth 0.1032  PSNR-HVS 17.69  γ=2^9.0 ω=2^0.0 (benchmark CV)
+01:05:56  [chest_lodopab_s30] smooth           NRMSE 0.1801  edge 0.2740  smooth 0.1116  PSNR-HVS 16.66  γ=2^7.0 ω=2^-2.0 (ω by CV)
+01:05:57  [chest_lodopab_s30] blend hard q0.8  NRMSE 0.1673  edge 0.2521  smooth 0.1064  PSNR-HVS 17.47  mask from the smooth fit only
+01:05:57  [chest_lodopab_s30] blend hard q0.9  NRMSE 0.1708  edge 0.2570  smooth 0.1091  PSNR-HVS 17.23  mask from the smooth fit only
+01:05:57  [chest_lodopab_s30] blend hard q0.95 NRMSE 0.1746  edge 0.2640  smooth 0.1102  PSNR-HVS 16.99  mask from the smooth fit only
+01:05:57  [chest_lodopab_s30] blend soft       NRMSE 0.1719  edge 0.2591  smooth 0.1092  PSNR-HVS 17.14  mask from the smooth fit only
+01:05:58  [chest_lodopab_s30] blend oracle     NRMSE 0.1673  edge 0.2473  smooth 0.1116  PSNR-HVS 17.44  uses the TRUE image (upper bound)
+01:06:00  [chest_lodopab_s30] done in 66 s
+01:07:08  [shepp_logan_ultra_low_s30] sharp            NRMSE 0.3942  edge 0.4082  smooth 0.3681  PSNR-HVS 15.14  γ=2^11.0 ω=2^-3.0 (benchmark CV)
+01:07:08  [shepp_logan_ultra_low_s30] smooth           NRMSE 0.4190  edge 0.4590  smooth 0.3365  PSNR-HVS 14.49  γ=2^9.0 ω=2^-3.5 (ω by CV)
+01:07:09  [shepp_logan_ultra_low_s30] blend hard q0.8  NRMSE 0.3841  edge 0.4081  smooth 0.3377  PSNR-HVS 15.44  mask from the smooth fit only
+01:07:09  [shepp_logan_ultra_low_s30] blend hard q0.9  NRMSE 0.3808  edge 0.4075  smooth 0.3284  PSNR-HVS 15.52  mask from the smooth fit only
+01:07:09  [shepp_logan_ultra_low_s30] blend hard q0.95 NRMSE 0.3896  edge 0.4182  smooth 0.3331  PSNR-HVS 15.26  mask from the smooth fit only
+01:07:09  [shepp_logan_ultra_low_s30] blend soft       NRMSE 0.3900  edge 0.4201  smooth 0.3299  PSNR-HVS 15.21  mask from the smooth fit only
+01:07:10  [shepp_logan_ultra_low_s30] blend oracle     NRMSE 0.3838  edge 0.4082  smooth 0.3365  PSNR-HVS 15.40  uses the TRUE image (upper bound)
+01:07:13  [shepp_logan_ultra_low_s30] done in 73 s
+01:08:36  [chest_ultra_low_s30] sharp            NRMSE 0.1916  edge 0.2802  smooth 0.1308  PSNR-HVS 16.13  γ=2^8.0 ω=2^-1.0 (benchmark CV)
+01:08:37  [chest_ultra_low_s30] smooth           NRMSE 0.2072  edge 0.3062  smooth 0.1383  PSNR-HVS 15.37  γ=2^6.0 ω=2^-3.5 (ω by CV)
+01:08:37  [chest_ultra_low_s30] blend hard q0.8  NRMSE 0.1949  edge 0.2869  smooth 0.1312  PSNR-HVS 16.01  mask from the smooth fit only
+01:08:37  [chest_ultra_low_s30] blend hard q0.9  NRMSE 0.2000  edge 0.2944  smooth 0.1347  PSNR-HVS 15.74  mask from the smooth fit only
+01:08:37  [chest_ultra_low_s30] blend hard q0.95 NRMSE 0.2044  edge 0.3019  smooth 0.1366  PSNR-HVS 15.51  mask from the smooth fit only
+01:08:37  [chest_ultra_low_s30] blend soft       NRMSE 0.2003  edge 0.2954  smooth 0.1344  PSNR-HVS 15.71  mask from the smooth fit only
+01:08:38  [chest_ultra_low_s30] blend oracle     NRMSE 0.1952  edge 0.2802  smooth 0.1383  PSNR-HVS 15.99  uses the TRUE image (upper bound)
+01:08:40  [chest_ultra_low_s30] done in 87 s
+01:09:35  [shepp_logan_lodopab_s0] sharp            NRMSE 0.3486  edge 0.3877  smooth 0.2657  PSNR-HVS 16.58  γ=2^11.0 ω=2^-1.0 (benchmark CV)
+01:09:35  [shepp_logan_lodopab_s0] smooth           NRMSE 0.4041  edge 0.4480  smooth 0.3117  PSNR-HVS 14.88  γ=2^9.0 ω=2^-2.0 (ω by CV)
+01:09:35  [shepp_logan_lodopab_s0] blend hard q0.8  NRMSE 0.3510  edge 0.3884  smooth 0.2727  PSNR-HVS 16.47  mask from the smooth fit only
+01:09:35  [shepp_logan_lodopab_s0] blend hard q0.9  NRMSE 0.3525  edge 0.3867  smooth 0.2822  PSNR-HVS 16.41  mask from the smooth fit only
+01:09:36  [shepp_logan_lodopab_s0] blend hard q0.95 NRMSE 0.3620  edge 0.3954  smooth 0.2937  PSNR-HVS 16.12  mask from the smooth fit only
+01:09:36  [shepp_logan_lodopab_s0] blend soft       NRMSE 0.3625  edge 0.3971  smooth 0.2913  PSNR-HVS 16.06  mask from the smooth fit only
+01:09:36  [shepp_logan_lodopab_s0] blend oracle     NRMSE 0.3621  edge 0.3877  smooth 0.3117  PSNR-HVS 16.10  uses the TRUE image (upper bound)
+01:09:39  [shepp_logan_lodopab_s0] done in 59 s
+01:10:29  [chest_lodopab_s0] sharp            NRMSE 0.1640  edge 0.2173  smooth 0.1318  PSNR-HVS 17.63  γ=2^11.0 ω=2^-1.0 (benchmark CV)
+01:10:30  [chest_lodopab_s0] smooth           NRMSE 0.1607  edge 0.2343  smooth 0.1105  PSNR-HVS 17.87  γ=2^9.0 ω=2^-1.0 (ω by CV)
+01:10:30  [chest_lodopab_s0] blend hard q0.8  NRMSE 0.1556  edge 0.2187  smooth 0.1146  PSNR-HVS 18.17  mask from the smooth fit only
+01:10:30  [chest_lodopab_s0] blend hard q0.9  NRMSE 0.1543  edge 0.2201  smooth 0.1108  PSNR-HVS 18.23  mask from the smooth fit only
+01:10:30  [chest_lodopab_s0] blend hard q0.95 NRMSE 0.1556  edge 0.2235  smooth 0.1101  PSNR-HVS 18.14  mask from the smooth fit only
+01:10:31  [chest_lodopab_s0] blend soft       NRMSE 0.1547  edge 0.2217  smooth 0.1100  PSNR-HVS 18.18  mask from the smooth fit only
+01:10:31  [chest_lodopab_s0] blend oracle     NRMSE 0.1529  edge 0.2173  smooth 0.1105  PSNR-HVS 18.31  uses the TRUE image (upper bound)
+01:10:36  [chest_lodopab_s0] done in 57 s
+01:11:43  [shepp_logan_ultra_low_s0] sharp            NRMSE 0.3753  edge 0.4055  smooth 0.3149  PSNR-HVS 15.69  γ=2^11.0 ω=2^-2.0 (benchmark CV)
+01:11:44  [shepp_logan_ultra_low_s0] smooth           NRMSE 0.4219  edge 0.4625  smooth 0.3386  PSNR-HVS 14.37  γ=2^9.0 ω=2^-3.0 (ω by CV)
+01:11:44  [shepp_logan_ultra_low_s0] blend hard q0.8  NRMSE 0.3744  edge 0.4054  smooth 0.3121  PSNR-HVS 15.71  mask from the smooth fit only
+01:11:44  [shepp_logan_ultra_low_s0] blend hard q0.9  NRMSE 0.3745  edge 0.4036  smooth 0.3163  PSNR-HVS 15.69  mask from the smooth fit only
+01:11:44  [shepp_logan_ultra_low_s0] blend hard q0.95 NRMSE 0.3836  edge 0.4137  smooth 0.3234  PSNR-HVS 15.43  mask from the smooth fit only
+01:11:45  [shepp_logan_ultra_low_s0] blend soft       NRMSE 0.3838  edge 0.4146  smooth 0.3220  PSNR-HVS 15.38  mask from the smooth fit only
+01:11:45  [shepp_logan_ultra_low_s0] blend oracle     NRMSE 0.3827  edge 0.4055  smooth 0.3386  PSNR-HVS 15.43  uses the TRUE image (upper bound)
+01:11:47  [shepp_logan_ultra_low_s0] done in 72 s
+01:12:56  [chest_ultra_low_s0] sharp            NRMSE 0.1847  edge 0.2491  smooth 0.1450  PSNR-HVS 16.44  γ=2^10.0 ω=2^-1.0 (benchmark CV)
+01:12:56  [chest_ultra_low_s0] smooth           NRMSE 0.1844  edge 0.2685  smooth 0.1271  PSNR-HVS 16.49  γ=2^8.0 ω=2^-1.5 (ω by CV)
+01:12:57  [chest_ultra_low_s0] blend hard q0.8  NRMSE 0.1774  edge 0.2516  smooth 0.1286  PSNR-HVS 16.88  mask from the smooth fit only
+01:12:57  [chest_ultra_low_s0] blend hard q0.9  NRMSE 0.1783  edge 0.2544  smooth 0.1279  PSNR-HVS 16.82  mask from the smooth fit only
+01:12:57  [chest_ultra_low_s0] blend hard q0.95 NRMSE 0.1801  edge 0.2587  smooth 0.1276  PSNR-HVS 16.71  mask from the smooth fit only
+01:12:57  [chest_ultra_low_s0] blend soft       NRMSE 0.1785  edge 0.2559  smooth 0.1269  PSNR-HVS 16.79  mask from the smooth fit only
+01:12:58  [chest_ultra_low_s0] blend oracle     NRMSE 0.1755  edge 0.2491  smooth 0.1271  PSNR-HVS 16.98  uses the TRUE image (upper bound)
+01:13:00  [chest_ultra_low_s0] done in 73 s
+01:13:00  ALL DONE

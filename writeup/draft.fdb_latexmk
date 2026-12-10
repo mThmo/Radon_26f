@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex draft"] 1796853657.6326 "draft.aux" "draft.bbl" "draft" 1796853660.06736 0
-  "./references.bib" 1796325102 2552 09f6eb34cb8df404c8ca641c25e23a25 ""
+["bibtex draft"] 1796856242.56014 "draft.aux" "draft.bbl" "draft" 1796856245.62204 0
+  "./references.bib" 1796856167 2820 2c079795d5d23f93e0ad512c7ac5f99a ""
   "C:/Program Files/MiKTeX/bibtex/bst/bibtex/plain.bst" 1291864736 20613 bd3fbfa9f64872b81ac57a0dd2ed855f ""
-  "draft.aux" 1796853659 3208 f3dfefb3650cdbc6867ab85b858c8188 "pdflatex"
+  "draft.aux" 1796856244 3252 e7d1df08544f66287290c1b86c4d2a3c "pdflatex"
   (generated)
   "draft.bbl"
   "draft.blg"
   (rewritten before read)
-["pdflatex"] 1796853658.21121 "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" "draft.pdf" "draft" 1796853660.06818 0
+["pdflatex"] 1796856243.20571 "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" "draft.pdf" "draft" 1796856245.62347 0
   "C:/Program Files/MiKTeX/fonts/tfm/jknappen/ec/tcrm1095.tfm" 993062508 1460 8005ce585ff351dff78998923504da5e ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -76,10 +76,10 @@
   "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1765459920 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs5.tfm" 1765459921 684 3a51bd4fd9600428d5264cf25f04bb9a ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1770849994 13323860 9a918e9d000cbbaf03420821dee02d5e ""
-  "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" 1796853654 23225 2dff9f96a144507e9ee461d3cba89557 ""
-  "draft.aux" 1796853659 3208 f3dfefb3650cdbc6867ab85b858c8188 "pdflatex"
-  "draft.bbl" 1796853658 370 a2338f71ad6b78edbd6499d8a09ed7dc "bibtex draft"
-  "draft.tex" 1796853654 23225 2dff9f96a144507e9ee461d3cba89557 ""
+  "c:/Users/Administrator/Desktop/computer/Github/Radon_26f/writeup/draft.tex" 1796856233 23515 8f37e6a48e0c682d626e2b0a1bacd6ee ""
+  "draft.aux" 1796856244 3252 e7d1df08544f66287290c1b86c4d2a3c "pdflatex"
+  "draft.bbl" 1796856243 583 0aad8cf21387fdf26ae51a5e01929a1a "bibtex draft"
+  "draft.tex" 1796856233 23515 8f37e6a48e0c682d626e2b0a1bacd6ee ""
   (generated)
   "draft.aux"
   "draft.log"

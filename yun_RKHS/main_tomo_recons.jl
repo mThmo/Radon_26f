@@ -131,10 +131,10 @@ function doit3()
 
     fig
 
-    filename_title = "_makie_Recons_l,,$λ,M,,$M,N,,$N,sig,,$sigma).png"
-    file_folder = "yun_RKHS/output/main_tomo_recons/"
-    file_date = Dates.format(now(), "yymmddHHMM")
-    CairoMakie.save(file_folder * file_date * filename_title, fig)
+    # filename_title = "_makie_Recons_l,,$λ,M,,$M,N,,$N,sig,,$sigma).png"
+    # file_folder = "simul/"
+    # file_date = Dates.format(now(), "yymmddHHMM")
+    # CairoMakie.save(file_folder * file_date * filename_title, fig)
 end
 
 doit3()

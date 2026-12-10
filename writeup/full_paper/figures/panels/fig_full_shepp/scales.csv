@@ -1,0 +1,8 @@
+panel,colormap,min,max
+truth.png,gray,0.0,10.0
+FBP.png,gray,0.0,10.0
+error_FBP.png,inferno,0.0,2.5
+KR.png,gray,0.0,10.0
+error_KR.png,inferno,0.0,2.5
+KR-PG.png,gray,0.0,10.0
+error_KR-PG.png,inferno,0.0,2.5

@@ -1,0 +1,7 @@
+panel,colormap,lo,hi
+truth_view1,rgb render | blue f<0.1 | orange f>0.25,,
+KR_view1,rgb render | blue f<0.1 | orange f>0.25,,
+KR-PG_view1,rgb render | blue f<0.1 | orange f>0.25,,
+truth_view2,rgb render | blue f<0.1 | orange f>0.25,,
+KR_view2,rgb render | blue f<0.1 | orange f>0.25,,
+KR-PG_view2,rgb render | blue f<0.1 | orange f>0.25,,

@@ -1,0 +1,10 @@
+config,phantom,noise,I0,sigma,method,rays,seconds,full,edge,smooth,note
+chest_high,chest,high,1000.0,0.05,FBP-oracle/base,512,0.0372088,0.40287693580810663,0.39387986739007835,Inf,best: hann0.5
+chest_high,chest,high,1000.0,0.05,FBP-oracle/uniform256,1024,0.0027022,0.4032142475707036,0.3895341778270614,Inf,best: local9+hann0.35
+chest_high,chest,high,1000.0,0.05,FBP-oracle/all512,2048,0.0022922,0.445561858799296,0.42450973935201486,Inf,best: local9+hann0.35
+chest_high,chest,high,1000.0,0.05,YunKR/base,512,2.0082349,0.3296377732274187,0.3271202745950511,Inf,γ=2^5.0 ν=2^-5.0
+chest_high,chest,high,1000.0,0.05,PG-KR/base,512,3.3192257,0.31478410760121955,0.3116422641964832,Inf,γ=2^6.0 ω=2^0.0
+chest_high,chest,high,1000.0,0.05,YunKR/uniform256,1024,1.0308662,0.2970478402540338,0.2947179079214909,Inf,γ=2^6.0 ν=2^-5.0
+chest_high,chest,high,1000.0,0.05,PG-KR/uniform256,1024,2.3918044,0.28789355945737843,0.28491198460247724,Inf,γ=2^7.0 ω=2^0.0
+chest_high,chest,high,1000.0,0.05,AKR,824,4.4088439,0.2885486022650866,0.2857174829835096,Inf,8 rounds; +312 rays (base 3 s + refinement 1 s)
+chest_high,chest,high,1000.0,0.05,AKR+retune,824,5.7004952,0.2934320982877878,0.28984110356371157,Inf,γ=2^7.0 ω=2^0.0 (retune 1 s)

@@ -1,0 +1,26 @@
+[ Info: γ = 2^8
+[ Info: γ = 2^9
+[ Info: γ = 2^10
+[ Info: γ = 2^11
+[ Info: γ = 2^12
+[ Info: done
+  shepp_logan  γ=2^8   CV -0.1339   rel.RMSE(CV-chosen ω,σ²) 0.567   oracle 0.567
+  circles1     γ=2^8   CV -0.8222   rel.RMSE(CV-chosen ω,σ²) 0.363   oracle 0.342
+  chest_adeno  γ=2^8   CV -0.3827   rel.RMSE(CV-chosen ω,σ²) 0.261   oracle 0.250
+  shepp_logan  γ=2^9   CV -0.1426   rel.RMSE(CV-chosen ω,σ²) 0.551   oracle 0.548
+  circles1     γ=2^9   CV -0.8074   rel.RMSE(CV-chosen ω,σ²) 0.385   oracle 0.357
+  chest_adeno  γ=2^9   CV -0.3543   rel.RMSE(CV-chosen ω,σ²) 0.273   oracle 0.262
+  shepp_logan  γ=2^10  CV -0.1352   rel.RMSE(CV-chosen ω,σ²) 0.547   oracle 0.544
+  circles1     γ=2^10  CV -0.7875   rel.RMSE(CV-chosen ω,σ²) 0.396   oracle 0.373
+  chest_adeno  γ=2^10  CV -0.3321   rel.RMSE(CV-chosen ω,σ²) 0.334   oracle 0.284
+  shepp_logan  γ=2^11  CV -0.1242   rel.RMSE(CV-chosen ω,σ²) 0.563   oracle 0.546
+  circles1     γ=2^11  CV -0.7522   rel.RMSE(CV-chosen ω,σ²) 0.448   oracle 0.397
+  chest_adeno  γ=2^11  CV -0.3298   rel.RMSE(CV-chosen ω,σ²) 0.341   oracle 0.300
+  shepp_logan  γ=2^12  CV -0.1062   rel.RMSE(CV-chosen ω,σ²) 0.572   oracle 0.566
+  circles1     γ=2^12  CV -0.7327   rel.RMSE(CV-chosen ω,σ²) 0.435   oracle 0.407
+  chest_adeno  γ=2^12  CV -0.3185   rel.RMSE(CV-chosen ω,σ²) 0.384   oracle 0.322
+
+per phantom: γ chosen by CV vs γ best by RMSE vs fixed 2^10
+shepp_logan  CV picks γ=2^9 (RMSE 0.551) | best RMSE γ=2^10 (0.547) | fixed 2^10 (0.547)
+circles1     CV picks γ=2^8 (RMSE 0.363) | best RMSE γ=2^8 (0.363) | fixed 2^10 (0.396)
+chest_adeno  CV picks γ=2^8 (RMSE 0.261) | best RMSE γ=2^8 (0.261) | fixed 2^10 (0.334)

@@ -1,0 +1,17 @@
+18:33:55  [shepp_logan_lodopab_s30] PWLS-CV         γ=2^11.0 ω=2^-3.0   131.1 s | full 0.3612 (bench 0.3565, γ=2^11.0 ω=2^-2.0,  1911 s; Yun  154 s) | edge 0.3816 PSNR-HVS 16.17 
+18:34:22  [shepp_logan_lodopab_s30] PWLS-CV+polish  γ=2^11.0 ω=2^-2.5   149.6 s | full 0.3580 (bench 0.3565, γ=2^11.0 ω=2^-2.0,  1911 s; Yun  154 s) | edge 0.3845 PSNR-HVS 16.27 polish 18.4 s
+18:36:48  [chest_lodopab_s30] PWLS-CV         γ=2^9.0 ω=2^0.0   134.8 s | full 0.1636 (bench 0.1636, γ=2^9.0 ω=2^0.0,   198 s; Yun  150 s) | edge 0.2473 PSNR-HVS 17.69 
+18:37:29  [chest_lodopab_s30] PWLS-CV+polish  γ=2^9.0 ω=2^0.0   161.4 s | full 0.1636 (bench 0.1636, γ=2^9.0 ω=2^0.0,   198 s; Yun  150 s) | edge 0.2473 PSNR-HVS 17.69 polish 27.6 s
+18:40:23  [shepp_logan_ultra_low_s30] PWLS-CV         γ=2^11.0 ω=2^-3.0   165.0 s | full 0.3942 (bench 0.3942, γ=2^11.0 ω=2^-3.0,   279 s; Yun  133 s) | edge 0.4082 PSNR-HVS 15.14 
+18:40:50  [shepp_logan_ultra_low_s30] PWLS-CV+polish  γ=2^11.0 ω=2^-3.0   182.8 s | full 0.3942 (bench 0.3942, γ=2^11.0 ω=2^-3.0,   279 s; Yun  133 s) | edge 0.4082 PSNR-HVS 15.14 polish 17.9 s
+18:43:11  [chest_ultra_low_s30] PWLS-CV         γ=2^8.0 ω=2^-2.0   132.2 s | full 0.1960 (bench 0.1916, γ=2^8.0 ω=2^-1.0,   261 s; Yun  128 s) | edge 0.2753 PSNR-HVS 15.94 
+18:43:43  [chest_ultra_low_s30] PWLS-CV+polish  γ=2^8.0 ω=2^-1.5   153.3 s | full 0.1933 (bench 0.1916, γ=2^8.0 ω=2^-1.0,   261 s; Yun  128 s) | edge 0.2774 PSNR-HVS 16.06 polish 20.6 s
+18:45:40  [shepp_logan_lodopab_s0] PWLS-CV         γ=2^11.0 ω=2^-2.0   108.7 s | full 0.3487 (bench 0.3486, γ=2^11.0 ω=2^-1.0,  1018 s; Yun  122 s) | edge 0.3788 PSNR-HVS 16.58 
+18:46:02  [shepp_logan_lodopab_s0] PWLS-CV+polish  γ=2^11.0 ω=2^-1.5   122.9 s | full 0.3479 (bench 0.3486, γ=2^11.0 ω=2^-1.0,  1018 s; Yun  122 s) | edge 0.3827 PSNR-HVS 16.61 polish 14.3 s
+18:47:57  [chest_lodopab_s0] PWLS-CV         γ=2^11.0 ω=2^-1.0   106.7 s | full 0.1640 (bench 0.1640, γ=2^11.0 ω=2^-1.0,  1729 s; Yun  149 s) | edge 0.2173 PSNR-HVS 17.63 
+18:48:22  [chest_lodopab_s0] PWLS-CV+polish  γ=2^11.0 ω=2^-0.5   122.5 s | full 0.1603 (bench 0.1640, γ=2^11.0 ω=2^-1.0,  1729 s; Yun  149 s) | edge 0.2198 PSNR-HVS 17.87 polish 15.7 s
+18:50:21  [shepp_logan_ultra_low_s0] PWLS-CV         γ=2^11.0 ω=2^-3.0   110.1 s | full 0.3814 (bench 0.3753, γ=2^11.0 ω=2^-2.0,   386 s; Yun  110 s) | edge 0.3947 PSNR-HVS 15.51 
+18:50:49  [shepp_logan_ultra_low_s0] PWLS-CV+polish  γ=2^11.0 ω=2^-2.5   127.8 s | full 0.3771 (bench 0.3753, γ=2^11.0 ω=2^-2.0,   386 s; Yun  110 s) | edge 0.3994 PSNR-HVS 15.63 polish 17.6 s
+18:53:09  [chest_ultra_low_s0] PWLS-CV         γ=2^10.0 ω=2^-2.0   131.5 s | full 0.1973 (bench 0.1847, γ=2^10.0 ω=2^-1.0,   399 s; Yun  129 s) | edge 0.2461 PSNR-HVS 15.73 
+18:53:41  [chest_ultra_low_s0] PWLS-CV+polish  γ=2^10.0 ω=2^-1.5   153.6 s | full 0.1898 (bench 0.1847, γ=2^10.0 ω=2^-1.0,   399 s; Yun  129 s) | edge 0.2466 PSNR-HVS 16.14 polish 22.4 s
+18:53:41  ALL DONE

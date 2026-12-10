@@ -1,0 +1,70 @@
+% to be written (other task)
+% Old frames from ../RKHS_miniPresentation.tex, pasted unchanged for the other task (bd blkMgc-hvx.8, Part D).
+\iffalse
+\section{Including shot noise (photon count noise)}
+%------------------------------------
+\begin{frame}
+\frametitle{Photon count noise}
+There are two main sources of noise in CT settings: 
+\begin{enumerate}
+    \item the aformentioned \textbf{Gaussian white noise} $(\epsilon)$, which comes from noise in 
+    the electronic components and is stationary (applied evenly globally)
+    \begin{align*} \epsilon_{ij} \sim N(0, \sigma^2) \end{align*}
+    \item Poisson-disributed \textbf{Shot noise} comes from quantum effects causing 
+    the photon counts $(N)$ at each detector to vary from expectation. The paramater $(\lambda)$ of the distribution from which the photon
+    counts are selected varies with expected photon count $(\lambda)$, so the shot noise is nonstationary (varies between projections).
+    \begin{align*}  N_{ij} \sim \operatorname{Poisson}(\lambda_{ij}). \end{align*}
+    By Beer's law, $\lambda_{ij} = I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)})$.
+\end{enumerate}
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{}
+Denote the recorded attenuation $\hat{v}_{ij} := \mathscr{P}_{R_i}f^0({\bf x}_j)$.
+
+\begin{align*}  
+\lambda_{ij} &= I_0 \exp({-\mathscr{P}_{R_i}f^0({\bf x}_j)}) \\
+1/ \lambda_{ij} &= \frac{e^{v_{ij}}}{I_0} \\
+\hat{v}_{ij} &= -\log(\frac{\lambda_{ij}}{I_0}) \\ 
+\end{align*}
+
+This is the log-likelihood.
+
+This is an estimator for the actual attenuation $v_{ij}$, since $N_{ij}$ is affected by quantum noise. 
+What we seek is $E[N_{ij}]$. 
+
+Also, we know $\operatorname{Var}[N_{ij}] = \lambda_{ij}$.
+
+
+(... something to do with delta method?)
+    
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{}
+
+\begin{align*}
+y_{ij} = \mathscr{P}_{R_i}f^0({\bf x}_j) + \epsilon_{ij} + \lambda_{ij}(N), 
+\end{align*}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Empirical risk functional}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Penalized Maximum Likelihood Estimator}
+
+\end{frame}
+%------------------------------------
+\begin{frame}
+\frametitle{Normal Equations}
+
+($A^\dagger Ax = A^\dagger b$)
+
+
+
+\end{frame}
+\fi

@@ -1,0 +1,18 @@
+14:35:23  start: 2 images × 1 levels × 2 seeds, threads 2
+14:35:39  [amoeba_lodopab_s0_seed1] I0 4096, σ 0.0000, p_max 5, 512 rays, γmax 2^7.0
+14:35:43  [amoeba_lodopab_s0_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.6967 (edge 0.5515, smooth 1.9867)  PSNR-HVS 17.31  filter=local5+hann1.0
+14:35:47  [amoeba_lodopab_s0_seed1] KR          3 s (+Gram   1 s)  NRMSE 0.5827 (edge 0.5142, smooth 1.3321)  PSNR-HVS 18.64  log2γ=7.0 log2ν=-9.0
+14:35:58  [amoeba_lodopab_s0_seed1] KR-PG      10 s (+Gram   0 s)  NRMSE 0.5755 (edge 0.5208, smooth 1.2143)  PSNR-HVS 18.77  log2γ=7.0 log2ω=1.0
+14:36:25  [cell_lodopab_s0_seed1] I0 4096, σ 0.0000, p_max 5, 512 rays, γmax 2^7.0
+14:36:27  [cell_lodopab_s0_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.3146 (edge 0.3438, smooth 0.2985)  PSNR-HVS 18.30  filter=local3+hann0.7
+14:36:30  [cell_lodopab_s0_seed1] KR          2 s (+Gram   1 s)  NRMSE 0.2116 (edge 0.2821, smooth 0.1643)  PSNR-HVS 20.89  log2γ=6.0 log2ν=-5.0
+14:36:33  [cell_lodopab_s0_seed1] KR-PG       2 s (+Gram   0 s)  NRMSE 0.2001 (edge 0.2691, smooth 0.1532)  PSNR-HVS 21.24  log2γ=6.0 log2ω=1.0
+14:36:35  [amoeba_lodopab_s0_seed2] I0 4096, σ 0.0000, p_max 5, 512 rays, γmax 2^7.0
+14:36:36  [amoeba_lodopab_s0_seed2] FBP         1 s (+Gram   0 s)  NRMSE 0.7026 (edge 0.5509, smooth 2.0314)  PSNR-HVS 17.27  filter=local5+hann1.0
+14:36:39  [amoeba_lodopab_s0_seed2] KR          2 s (+Gram   1 s)  NRMSE 0.5790 (edge 0.5098, smooth 1.3325)  PSNR-HVS 18.70  log2γ=7.0 log2ν=-9.0
+14:36:42  [amoeba_lodopab_s0_seed2] KR-PG       3 s (+Gram   0 s)  NRMSE 0.5755 (edge 0.5148, smooth 1.2631)  PSNR-HVS 18.76  log2γ=7.0 log2ω=0.0
+14:36:45  [cell_lodopab_s0_seed2] I0 4096, σ 0.0000, p_max 5, 512 rays, γmax 2^7.0
+14:36:45  [cell_lodopab_s0_seed2] FBP         1 s (+Gram   0 s)  NRMSE 0.3172 (edge 0.3427, smooth 0.3034)  PSNR-HVS 18.25  filter=local3+hann0.7
+14:36:49  [cell_lodopab_s0_seed2] KR          2 s (+Gram   1 s)  NRMSE 0.2172 (edge 0.2835, smooth 0.1736)  PSNR-HVS 20.98  log2γ=6.0 log2ν=-6.0
+14:36:51  [cell_lodopab_s0_seed2] KR-PG       2 s (+Gram   0 s)  NRMSE 0.2001 (edge 0.2599, smooth 0.1611)  PSNR-HVS 21.43  log2γ=6.0 log2ω=0.0
+14:36:53  ALL DONE

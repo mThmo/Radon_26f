@@ -1,0 +1,131 @@
+19:15:39  start: P=512 M=128 A0=32 BATCH=16 AMAX=64 NMAX=16384 polish=true compare=false threads=8 smoke=false filter=""
+19:16:22  [shepp_logan_lodopab_s30] I0=4096 σ²=0.00184 (share 0.30) p_max=5; angles 32+16·k ≤ 64; NMAX 16384
+19:16:25  [shepp_logan_lodopab_s30] stage 0: σ̂² = 0.00183 (true 0.00184), share 0.298 (true 0.30), slope 1.05, weight spread 6
+19:17:04  [shepp_logan_lodopab_s30] pilot          rays   4096 angles  32 |    39.9 s | full 0.3592 edge 0.3757 smooth 0.3279 | PSNR-HVS 16.40 UQI-HVS 0.302  γ=2^11.0 ω=2^-4.0
+19:17:10  [shepp_logan_lodopab_s30]   batch →  48 angles: 47.8% of the new rays significant (mean r² 15.15) → continue; error 0.3106 (6 s)
+19:17:19  [shepp_logan_lodopab_s30]   batch →  64 angles: 43.9% of the new rays significant (mean r² 7.46) → continue; error 0.2901 (8 s)
+19:19:42  [shepp_logan_lodopab_s30] base           rays   8192 angles  64 |   196.1 s | full 0.2852 edge 0.3087 smooth 0.2379 | PSNR-HVS 20.10 UQI-HVS 0.313  γ=2^11.5 ω=2^-2.5 (polished)
+19:19:53  [shepp_logan_lodopab_s30]   KR-Res round 1: mean r² 3.14, 6934 significant
+19:20:12  [shepp_logan_lodopab_s30]   KR-Res round 2: mean r² 1.62, 4253 significant
+19:20:34  [shepp_logan_lodopab_s30]   KR-Res round 3: mean r² 1.43, 1517 significant
+19:20:57  [shepp_logan_lodopab_s30]   KR-Res round 4: mean r² 1.32, 370 significant
+19:21:15  [shepp_logan_lodopab_s30]   KR-Res round 5: mean r² 1.29, 110 significant
+19:21:34  [shepp_logan_lodopab_s30]   KR-Res round 6: mean r² 1.28, 22 significant
+19:21:52  [shepp_logan_lodopab_s30]   KR-Res round 7: mean r² 1.27, 19 significant
+19:22:09  [shepp_logan_lodopab_s30]   KR-Res round 8: mean r² 1.27, 14 significant
+19:22:13  [shepp_logan_lodopab_s30] final          rays  14340 angles  64 |   346.1 s | full 0.2631 edge 0.2850 smooth 0.2188 | PSNR-HVS 21.52 UQI-HVS 0.311  KR-Res +6148 rays in 8 rounds
+19:25:48  [shepp_logan_lodopab_s30] YunKR/base     rays   8192 angles  64 |   213.9 s | full 0.2829 edge 0.3064 smooth 0.2355 | PSNR-HVS 20.23 UQI-HVS 0.311  γ=2^12.0 ν=2^-9.0 (full CV)
+19:25:48  [shepp_logan_lodopab_s30] stage times: 0 noise 3 s, 1 pilot 37 s, 2 batches 14 s, 3 base 142 s, 4 KR-Res 150 s
+19:26:10  [chest_lodopab_s30] I0=4096 σ²=0.00332 (share 0.30) p_max=7; angles 32+16·k ≤ 64; NMAX 16384
+19:26:10  [chest_lodopab_s30] stage 0: σ̂² = 0.00289 (true 0.00332), share 0.272 (true 0.30), slope 0.92, weight spread 15
+19:26:47  [chest_lodopab_s30] pilot          rays   4096 angles  32 |    37.2 s | full 0.1941 edge 0.2404 smooth 0.1681 | PSNR-HVS 16.27 UQI-HVS 0.325  γ=2^13.0 ω=2^-6.0
+19:26:53  [chest_lodopab_s30]   batch →  48 angles: 31.0% of the new rays significant (mean r² 1.89) → continue; error 0.2003 (5 s)
+19:27:00  [chest_lodopab_s30]   batch →  64 angles: 28.8% of the new rays significant (mean r² 1.86) → continue; error 0.2121 (7 s)
+19:30:33  [chest_lodopab_s30] base           rays   8192 angles  64 |   261.3 s | full 0.1935 edge 0.2183 smooth 0.1807 | PSNR-HVS 16.86 UQI-HVS 0.340  γ=2^13.5 ω=2^-4.5 (polished)
+19:30:45  [chest_lodopab_s30]   KR-Res round 1: mean r² 1.69, 5103 significant
+19:31:04  [chest_lodopab_s30]   KR-Res round 2: mean r² 1.62, 3326 significant
+19:31:31  [chest_lodopab_s30]   KR-Res round 3: mean r² 1.54, 2169 significant
+19:32:04  [chest_lodopab_s30]   KR-Res round 4: mean r² 1.49, 1509 significant
+19:32:29  [chest_lodopab_s30]   KR-Res round 5: mean r² 1.40, 771 significant
+19:32:39  [chest_lodopab_s30] final          rays  16384 angles  64 |   386.3 s | full 0.1971 edge 0.2026 smooth 0.1944 | PSNR-HVS 17.50 UQI-HVS 0.348  KR-Res +8192 rays in 5 rounds
+19:36:10  [chest_lodopab_s30] YunKR/base     rays   8192 angles  64 |   209.1 s | full 0.1548 edge 0.2363 smooth 0.0950 | PSNR-HVS 18.26 UQI-HVS 0.377  γ=2^9.0 ν=2^-5.0 (full CV)
+19:36:10  [chest_lodopab_s30] stage times: 0 noise 0 s, 1 pilot 37 s, 2 batches 12 s, 3 base 212 s, 4 KR-Res 125 s
+19:36:28  [shepp_logan_ultra_low_s30] I0=1000 σ²=0.00754 (share 0.30) p_max=5; angles 32+16·k ≤ 64; NMAX 16384
+19:36:28  [shepp_logan_ultra_low_s30] stage 0: σ̂² = 0.00842 (true 0.00754), share 0.324 (true 0.30), slope 1.12, weight spread 5
+19:37:11  [shepp_logan_ultra_low_s30] pilot          rays   4096 angles  32 |    42.8 s | full 0.3908 edge 0.3911 smooth 0.3903 | PSNR-HVS 15.40 UQI-HVS 0.282  γ=2^11.0 ω=2^-5.0
+19:37:17  [shepp_logan_ultra_low_s30]   batch →  48 angles: 30.0% of the new rays significant (mean r² 4.65) → continue; error 0.3595 (5 s)
+19:37:26  [shepp_logan_ultra_low_s30]   batch →  64 angles: 28.6% of the new rays significant (mean r² 2.85) → continue; error 0.3528 (8 s)
+19:39:59  [shepp_logan_ultra_low_s30] base           rays   8192 angles  64 |   208.7 s | full 0.3368 edge 0.3418 smooth 0.3278 | PSNR-HVS 17.48 UQI-HVS 0.287  γ=2^11.5 ω=2^-3.0 (polished)
+19:40:12  [shepp_logan_ultra_low_s30]   KR-Res round 1: mean r² 1.83, 4907 significant
+19:40:38  [shepp_logan_ultra_low_s30]   KR-Res round 2: mean r² 1.39, 2118 significant
+19:41:02  [shepp_logan_ultra_low_s30]   KR-Res round 3: mean r² 1.23, 298 significant
+19:41:21  [shepp_logan_ultra_low_s30]   KR-Res round 4: mean r² 1.20, 86 significant
+19:41:40  [shepp_logan_ultra_low_s30]   KR-Res round 5: mean r² 1.19, 23 significant
+19:42:01  [shepp_logan_ultra_low_s30]   KR-Res round 6: mean r² 1.19, 19 significant
+19:42:19  [shepp_logan_ultra_low_s30]   KR-Res round 7: mean r² 1.19, 0 significant
+19:42:20  [shepp_logan_ultra_low_s30] final          rays  12714 angles  64 |   349.4 s | full 0.3049 edge 0.3093 smooth 0.2969 | PSNR-HVS 18.91 UQI-HVS 0.290  KR-Res +4522 rays in 7 rounds
+19:46:03  [shepp_logan_ultra_low_s30] YunKR/base     rays   8192 angles  64 |   221.3 s | full 0.3453 edge 0.3337 smooth 0.3651 | PSNR-HVS 17.34 UQI-HVS 0.266  γ=2^13.0 ν=2^-9.0 (full CV)
+19:46:03  [shepp_logan_ultra_low_s30] stage times: 0 noise 0 s, 1 pilot 43 s, 2 batches 13 s, 3 base 152 s, 4 KR-Res 141 s
+19:46:20  [chest_ultra_low_s30] I0=1000 σ²=0.0136 (share 0.30) p_max=7; angles 32+16·k ≤ 64; NMAX 16384
+19:46:20  [chest_ultra_low_s30] stage 0: σ̂² = 0.0119 (true 0.0136), share 0.272 (true 0.30), slope 0.78, weight spread 17
+19:47:00  [chest_ultra_low_s30] pilot          rays   4096 angles  32 |    38.6 s | full 0.2934 edge 0.3059 smooth 0.2873 | PSNR-HVS 12.75 UQI-HVS 0.270  γ=2^13.0 ω=2^-6.0
+19:47:05  [chest_ultra_low_s30]   batch →  48 angles: 17.2% of the new rays significant (mean r² 1.54) → continue; error 0.3297 (5 s)
+19:47:14  [chest_ultra_low_s30]   batch →  64 angles: 21.7% of the new rays significant (mean r² 1.60) → continue; error 0.3540 (8 s)
+19:52:11  [chest_ultra_low_s30] base           rays   8192 angles  64 |   348.7 s | full 0.3479 edge 0.3378 smooth 0.3525 | PSNR-HVS 12.56 UQI-HVS 0.267  γ=2^14.0 ω=2^-7.0 (polished)
+19:52:22  [chest_ultra_low_s30]   KR-Res round 1: mean r² 1.64, 4724 significant
+19:52:43  [chest_ultra_low_s30]   KR-Res round 2: mean r² 1.61, 3333 significant
+19:53:10  [chest_ultra_low_s30]   KR-Res round 3: mean r² 1.56, 2473 significant
+19:53:42  [chest_ultra_low_s30]   KR-Res round 4: mean r² 1.53, 1831 significant
+19:54:11  [chest_ultra_low_s30]   KR-Res round 5: mean r² 1.50, 1437 significant
+19:54:20  [chest_ultra_low_s30] final          rays  16384 angles  64 |   476.6 s | full 0.3844 edge 0.3505 smooth 0.3993 | PSNR-HVS 12.91 UQI-HVS 0.268  KR-Res +8192 rays in 5 rounds
+19:57:37  [chest_ultra_low_s30] YunKR/base     rays   8192 angles  64 |   195.1 s | full 0.1906 edge 0.2853 smooth 0.1233 | PSNR-HVS 16.17 UQI-HVS 0.360  γ=2^8.0 ν=2^-3.0 (full CV)
+19:57:37  [chest_ultra_low_s30] stage times: 0 noise 0 s, 1 pilot 39 s, 2 batches 14 s, 3 base 297 s, 4 KR-Res 128 s
+19:57:57  [shepp_logan_lodopab_s0] I0=4096 σ²=0 (share 0.00) p_max=5; angles 32+16·k ≤ 64; NMAX 16384
+19:57:57  [shepp_logan_lodopab_s0] stage 0: σ̂² = 3.64e-05 (true 0), share 0.008 (true 0.00), slope 1.02, weight spread 35
+19:58:33  [shepp_logan_lodopab_s0] pilot          rays   4096 angles  32 |    34.9 s | full 0.3762 edge 0.4251 smooth 0.2688 | PSNR-HVS 15.82 UQI-HVS 0.310  γ=2^10.0 ω=2^0.0
+19:58:39  [shepp_logan_lodopab_s0]   batch →  48 angles: 59.9% of the new rays significant (mean r² 37.33) → continue; error 0.3379 (5 s)
+19:58:49  [shepp_logan_lodopab_s0]   batch →  64 angles: 51.8% of the new rays significant (mean r² 19.45) → continue; error 0.3200 (9 s)
+20:01:41  [shepp_logan_lodopab_s0] base           rays   8192 angles  64 |   220.8 s | full 0.2945 edge 0.3366 smooth 0.1992 | PSNR-HVS 19.52 UQI-HVS 0.321  γ=2^11.0 ω=2^0.0 (polished)
+20:01:53  [shepp_logan_lodopab_s0]   KR-Res round 1: mean r² 8.53, 6364 significant
+20:02:16  [shepp_logan_lodopab_s0]   KR-Res round 2: mean r² 1.60, 3866 significant
+20:02:41  [shepp_logan_lodopab_s0]   KR-Res round 3: mean r² 1.35, 1025 significant
+20:03:06  [shepp_logan_lodopab_s0]   KR-Res round 4: mean r² 1.27, 217 significant
+20:03:27  [shepp_logan_lodopab_s0]   KR-Res round 5: mean r² 1.25, 48 significant
+20:03:47  [shepp_logan_lodopab_s0]   KR-Res round 6: mean r² 1.24, 13 significant
+20:04:05  [shepp_logan_lodopab_s0]   KR-Res round 7: mean r² 1.24, 2 significant
+20:04:22  [shepp_logan_lodopab_s0]   KR-Res round 8: mean r² 1.24, 0 significant
+20:04:23  [shepp_logan_lodopab_s0] final          rays  13593 angles  64 |   382.1 s | full 0.2636 edge 0.2995 smooth 0.1836 | PSNR-HVS 21.60 UQI-HVS 0.324  KR-Res +5401 rays in 8 rounds
+20:07:41  [shepp_logan_lodopab_s0] YunKR/base     rays   8192 angles  64 |   196.8 s | full 0.2769 edge 0.3002 smooth 0.2298 | PSNR-HVS 20.62 UQI-HVS 0.313  γ=2^12.0 ν=2^-10.0 (full CV)
+20:07:41  [shepp_logan_lodopab_s0] stage times: 0 noise 0 s, 1 pilot 35 s, 2 batches 15 s, 3 base 171 s, 4 KR-Res 161 s
+20:07:59  [chest_lodopab_s0] I0=4096 σ²=0 (share 0.00) p_max=7; angles 32+16·k ≤ 64; NMAX 16384
+20:07:59  [chest_lodopab_s0] stage 0: σ̂² = 1.11e-05 (true 0), share 0.001 (true 0.00), slope 0.97, weight spread 169
+20:08:39  [chest_lodopab_s0] pilot          rays   4096 angles  32 |    39.5 s | full 0.1699 edge 0.2289 smooth 0.1336 | PSNR-HVS 17.29 UQI-HVS 0.349  γ=2^11.0 ω=2^-2.0
+20:08:44  [chest_lodopab_s0]   batch →  48 angles: 41.0% of the new rays significant (mean r² 3.27) → continue; error 0.1625 (5 s)
+20:08:51  [chest_lodopab_s0]   batch →  64 angles: 34.3% of the new rays significant (mean r² 2.62) → continue; error 0.1609 (7 s)
+20:11:14  [chest_lodopab_s0] base           rays   8192 angles  64 |   193.2 s | full 0.1469 edge 0.2004 smooth 0.1134 | PSNR-HVS 18.79 UQI-HVS 0.380  γ=2^11.0 ω=2^-0.5 (polished)
+20:11:31  [chest_lodopab_s0]   KR-Res round 1: mean r² 1.77, 4370 significant
+20:11:54  [chest_lodopab_s0]   KR-Res round 2: mean r² 1.37, 1638 significant
+20:12:22  [chest_lodopab_s0]   KR-Res round 3: mean r² 1.26, 262 significant
+20:12:41  [chest_lodopab_s0]   KR-Res round 4: mean r² 1.23, 69 significant
+20:12:59  [chest_lodopab_s0]   KR-Res round 5: mean r² 1.22, 30 significant
+20:13:19  [chest_lodopab_s0]   KR-Res round 6: mean r² 1.22, 11 significant
+20:13:37  [chest_lodopab_s0]   KR-Res round 7: mean r² 1.22, 4 significant
+20:13:55  [chest_lodopab_s0]   KR-Res round 8: mean r² 1.22, 2 significant
+20:13:59  [chest_lodopab_s0] final          rays  12256 angles  64 |   356.6 s | full 0.1369 edge 0.1852 smooth 0.1069 | PSNR-HVS 19.52 UQI-HVS 0.389  KR-Res +4064 rays in 8 rounds
+20:17:28  [chest_lodopab_s0] YunKR/base     rays   8192 angles  64 |   206.6 s | full 0.1520 edge 0.2350 smooth 0.0897 | PSNR-HVS 18.46 UQI-HVS 0.390  γ=2^9.0 ν=2^-5.0 (full CV)
+20:17:28  [chest_lodopab_s0] stage times: 0 noise 0 s, 1 pilot 40 s, 2 batches 11 s, 3 base 142 s, 4 KR-Res 163 s
+20:17:48  [shepp_logan_ultra_low_s0] I0=1000 σ²=0 (share 0.00) p_max=5; angles 32+16·k ≤ 64; NMAX 16384
+20:17:48  [shepp_logan_ultra_low_s0] stage 0: σ̂² = 0.000147 (true 0), share 0.008 (true 0.00), slope 1.01, weight spread 37
+20:18:24  [shepp_logan_ultra_low_s0] pilot          rays   4096 angles  32 |    35.8 s | full 0.3867 edge 0.4298 smooth 0.2954 | PSNR-HVS 15.48 UQI-HVS 0.295  γ=2^10.0 ω=2^-2.0
+20:18:31  [shepp_logan_ultra_low_s0]   batch →  48 angles: 36.9% of the new rays significant (mean r² 10.22) → continue; error 0.3536 (7 s)
+20:18:41  [shepp_logan_ultra_low_s0]   batch →  64 angles: 31.3% of the new rays significant (mean r² 5.91) → continue; error 0.3385 (9 s)
+20:21:34  [shepp_logan_ultra_low_s0] base           rays   8192 angles  64 |   223.3 s | full 0.3205 edge 0.3447 smooth 0.2723 | PSNR-HVS 18.12 UQI-HVS 0.302  γ=2^11.0 ω=2^-2.0 (polished)
+20:21:45  [shepp_logan_ultra_low_s0]   KR-Res round 1: mean r² 3.16, 5242 significant
+20:22:11  [shepp_logan_ultra_low_s0]   KR-Res round 2: mean r² 1.45, 2704 significant
+20:22:46  [shepp_logan_ultra_low_s0]   KR-Res round 3: mean r² 1.26, 403 significant
+20:23:06  [shepp_logan_ultra_low_s0]   KR-Res round 4: mean r² 1.23, 78 significant
+20:23:27  [shepp_logan_ultra_low_s0]   KR-Res round 5: mean r² 1.22, 52 significant
+20:23:47  [shepp_logan_ultra_low_s0]   KR-Res round 6: mean r² 1.22, 24 significant
+20:24:06  [shepp_logan_ultra_low_s0]   KR-Res round 7: mean r² 1.21, 18 significant
+20:24:29  [shepp_logan_ultra_low_s0]   KR-Res round 8: mean r² 1.21, 2 significant
+20:24:33  [shepp_logan_ultra_low_s0] final          rays  12865 angles  64 |   402.1 s | full 0.2899 edge 0.3102 smooth 0.2500 | PSNR-HVS 19.75 UQI-HVS 0.304  KR-Res +4673 rays in 8 rounds
+20:27:54  [shepp_logan_ultra_low_s0] YunKR/base     rays   8192 angles  64 |   199.5 s | full 0.3271 edge 0.3224 smooth 0.3354 | PSNR-HVS 18.07 UQI-HVS 0.272  γ=2^13.0 ν=2^-10.0 (full CV)
+20:27:54  [shepp_logan_ultra_low_s0] stage times: 0 noise 0 s, 1 pilot 36 s, 2 batches 16 s, 3 base 172 s, 4 KR-Res 179 s
+20:28:10  [chest_ultra_low_s0] I0=1000 σ²=0 (share 0.00) p_max=7; angles 32+16·k ≤ 64; NMAX 16384
+20:28:10  [chest_ultra_low_s0] stage 0: σ̂² = 0 (true 0), share 0.000 (true 0.00), slope 0.86, weight spread 198
+20:28:45  [chest_ultra_low_s0] pilot          rays   4096 angles  32 |    35.1 s | full 0.2466 edge 0.2812 smooth 0.2286 | PSNR-HVS 13.99 UQI-HVS 0.292  γ=2^13.0 ω=2^-5.0
+20:28:50  [chest_ultra_low_s0]   batch →  48 angles: 23.8% of the new rays significant (mean r² 1.83) → continue; error 0.2681 (5 s)
+20:28:58  [chest_ultra_low_s0]   batch →  64 angles: 20.1% of the new rays significant (mean r² 1.75) → continue; error 0.2862 (7 s)
+20:31:41  [chest_ultra_low_s0] base           rays   8192 angles  64 |   209.2 s | full 0.2558 edge 0.2699 smooth 0.2489 | PSNR-HVS 13.87 UQI-HVS 0.298  γ=2^13.0 ω=2^-4.0 (polished)
+20:31:54  [chest_ultra_low_s0]   KR-Res round 1: mean r² 1.58, 4304 significant
+20:32:13  [chest_ultra_low_s0]   KR-Res round 2: mean r² 1.49, 2526 significant
+20:32:36  [chest_ultra_low_s0]   KR-Res round 3: mean r² 1.39, 1272 significant
+20:33:02  [chest_ultra_low_s0]   KR-Res round 4: mean r² 1.32, 700 significant
+20:33:23  [chest_ultra_low_s0]   KR-Res round 5: mean r² 1.26, 275 significant
+20:33:46  [chest_ultra_low_s0]   KR-Res round 6: mean r² 1.23, 127 significant
+20:34:08  [chest_ultra_low_s0]   KR-Res round 7: mean r² 1.22, 62 significant
+20:34:29  [chest_ultra_low_s0]   KR-Res round 8: mean r² 1.22, 52 significant
+20:34:35  [chest_ultra_low_s0] final          rays  14776 angles  64 |   383.0 s | full 0.2437 edge 0.2532 smooth 0.2392 | PSNR-HVS 14.61 UQI-HVS 0.309  KR-Res +6584 rays in 8 rounds
+20:37:47  [chest_ultra_low_s0] YunKR/base     rays   8192 angles  64 |   189.8 s | full 0.1874 edge 0.2838 smooth 0.1177 | PSNR-HVS 16.33 UQI-HVS 0.363  γ=2^8.0 ν=2^-3.0 (full CV)
+20:37:47  [chest_ultra_low_s0] stage times: 0 noise 0 s, 1 pilot 35 s, 2 batches 12 s, 3 base 162 s, 4 KR-Res 174 s
+20:37:47  ALL DONE -> C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\staged_kr\results.csv

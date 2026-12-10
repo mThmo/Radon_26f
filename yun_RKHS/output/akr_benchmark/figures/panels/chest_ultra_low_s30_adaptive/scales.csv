@@ -1,0 +1,10 @@
+panel,colormap,lo,hi
+truth,grays,0.0,10.0
+PG-KR_base,grays,0.0,10.0
+PG-KR_base_error,inferno,0,3.3184528446543444
+PG-KR_uniform256,grays,0.0,10.0
+PG-KR_uniform256_error,inferno,0,3.3184528446543444
+AKR,grays,0.0,10.0
+AKR_error,inferno,0,3.3184528446543444
+KR-Res_ray_density,blues,0,2.8105472714497624
+true_detail_region,custom,0.0,1.0

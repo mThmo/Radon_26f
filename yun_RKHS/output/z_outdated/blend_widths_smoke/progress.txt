@@ -1,0 +1,10 @@
+01:01:26  start: WIDER=2.0 octaves, threads=8, filter="^chest_lodopab_s0$"
+01:02:35  [chest_lodopab_s0] sharp            NRMSE 0.1640  edge 0.2173  smooth 0.1318  PSNR-HVS 17.63  γ=2^11.0 ω=2^-1.0 (benchmark CV)
+01:02:35  [chest_lodopab_s0] smooth           NRMSE 0.1607  edge 0.2343  smooth 0.1105  PSNR-HVS 17.87  γ=2^9.0 ω=2^-1.0 (ω by CV)
+01:02:35  [chest_lodopab_s0] blend hard q0.8  NRMSE 0.1556  edge 0.2187  smooth 0.1146  PSNR-HVS 18.17  mask from the smooth fit only
+01:02:36  [chest_lodopab_s0] blend hard q0.9  NRMSE 0.1543  edge 0.2201  smooth 0.1108  PSNR-HVS 18.23  mask from the smooth fit only
+01:02:36  [chest_lodopab_s0] blend hard q0.95 NRMSE 0.1556  edge 0.2235  smooth 0.1101  PSNR-HVS 18.14  mask from the smooth fit only
+01:02:36  [chest_lodopab_s0] blend soft       NRMSE 0.1547  edge 0.2217  smooth 0.1100  PSNR-HVS 18.18  mask from the smooth fit only
+01:02:36  [chest_lodopab_s0] blend oracle     NRMSE 0.1529  edge 0.2173  smooth 0.1105  PSNR-HVS 18.31  uses the TRUE image (upper bound)
+01:03:01  [chest_lodopab_s0] done in 93 s
+01:03:01  ALL DONE

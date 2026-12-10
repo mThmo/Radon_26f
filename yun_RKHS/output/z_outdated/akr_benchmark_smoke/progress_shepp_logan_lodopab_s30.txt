@@ -1,0 +1,16 @@
+22:47:22  start: M=32 N=16 P=128 threads=8 smoke=true filter="shepp_logan_lodopab_s30"
+22:47:36  [shepp_logan_lodopab_s30] I0=4096 σ=0.0443333 (share 0.30) p_max=5: mean photons on the dimmest ray 27.60; 1536 candidates for refinement
+22:47:38  [shepp_logan_lodopab_s30] FBP-oracle/base          rays    512 |     0.1 s | full 0.7163 | edge 0.7290 | smooth 0.6738 | PSNR 14.08 PSNR-HVS 11.55 UQI 0.238 UQI-HVS 0.310  best: local9+hann1.0
+22:47:38  [shepp_logan_lodopab_s30] FBP-oracle/uniform256    rays   1024 |     0.0 s | full 0.7131 | edge 0.7327 | smooth 0.6462 | PSNR 14.12 PSNR-HVS 11.64 UQI 0.237 UQI-HVS 0.312  best: local9+hann0.5
+22:47:38  [shepp_logan_lodopab_s30] FBP-oracle/all512        rays   2048 |     0.0 s | full 0.7180 | edge 0.7017 | smooth 0.7680 | PSNR 14.06 PSNR-HVS 11.26 UQI 0.278 UQI-HVS 0.340  best: local9+hann0.35
+22:47:40  [shepp_logan_lodopab_s30] YunKR/base               rays    512 |     2.1 s | full 0.6450 | edge 0.6751 | smooth 0.5373 | PSNR 14.99 PSNR-HVS 12.87 UQI 0.309 UQI-HVS 0.350  γ=2^9.0 ν=2^-9.0
+22:47:43  [shepp_logan_lodopab_s30] PG-KR/base               rays    512 |     3.2 s | full 0.6460 | edge 0.6750 | smooth 0.5428 | PSNR 14.98 PSNR-HVS 12.85 UQI 0.307 UQI-HVS 0.348  γ=2^9.0 ω=2^-3.0
+22:47:45  [shepp_logan_lodopab_s30] YunKR/uniform256         rays   1024 |     2.1 s | full 0.5837 | edge 0.6186 | smooth 0.4546 | PSNR 15.86 PSNR-HVS 13.88 UQI 0.359 UQI-HVS 0.393  γ=2^11.0 ν=2^-30.0
+22:47:48  [shepp_logan_lodopab_s30] PG-KR/uniform256         rays   1024 |     3.0 s | full 0.5815 | edge 0.6131 | smooth 0.4662 | PSNR 15.89 PSNR-HVS 13.98 UQI 0.354 UQI-HVS 0.399  γ=2^10.0 ω=2^-4.0
+22:47:50  [shepp_logan_lodopab_s30]   AKR round 1: mean r² 40.20, 1304 significant candidates
+22:47:51  [shepp_logan_lodopab_s30]   AKR round 2: mean r² 11.68, 1174 significant candidates
+22:47:51  [shepp_logan_lodopab_s30]   AKR round 3: mean r² 7.55, 1105 significant candidates
+22:47:51  [shepp_logan_lodopab_s30]   AKR round 4: mean r² 4.00, 894 significant candidates
+22:47:51  [shepp_logan_lodopab_s30] AKR                      rays   1024 |     5.9 s | full 0.5851 | edge 0.6099 | smooth 0.4978 | PSNR 15.84 PSNR-HVS 13.96 UQI 0.352 UQI-HVS 0.396  4 rounds, +512 rays (base 3 s + refinement 3 s)
+22:47:53  [shepp_logan_lodopab_s30] AKR+retune               rays   1024 |     7.7 s | full 0.5851 | edge 0.6099 | smooth 0.4978 | PSNR 15.84 PSNR-HVS 13.96 UQI 0.352 UQI-HVS 0.396  γ=2^9.0 ω=2^-3.0 (retune 2 s)
+22:47:54  ALL DONE -> C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\akr_benchmark_smoke\results_shepp_logan_lodopab_s30.csv

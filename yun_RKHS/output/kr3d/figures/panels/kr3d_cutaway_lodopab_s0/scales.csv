@@ -1,0 +1,7 @@
+panel,colormap,lo,hi
+truth_view1,rgb render | cut faces grey 0.0-0.45,,
+KR_view1,rgb render | cut faces grey 0.0-0.45,,
+KR-PG_view1,rgb render | cut faces grey 0.0-0.45,,
+truth_view2,rgb render | cut faces grey 0.0-0.45,,
+KR_view2,rgb render | cut faces grey 0.0-0.45,,
+KR-PG_view2,rgb render | cut faces grey 0.0-0.45,,

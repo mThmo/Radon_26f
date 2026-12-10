@@ -1,0 +1,10 @@
+SUCCESS: The process with PID 19408 (child process of PID 4444) has been terminated.
+SUCCESS: The process with PID 4444 (child process of PID 10876) has been terminated.
+16:52:08  method test stopped after 2 images
+16:52:08  start krpg_fair_lowres
+18:21:18  end krpg_fair_lowres
+18:21:18  start krpg_fair_full
+19:17:32  end krpg_fair_full
+19:17:32  start krpg_sigma_free2
+19:46:47  end krpg_sigma_free2
+19:46:47  schedule finished

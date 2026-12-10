@@ -1,0 +1,51 @@
+% Closing slides (paper Section 5 and summary). The old stub is in old_stubs/sec5_end.tex.
+\section{Summary}
+
+%------------------------------------------------------------------
+\begin{frame}{Summary}
+\begin{enumerate}
+  \item \textbf{FBP}: Low computational cost, but sensitive to noise, prone to undersampling artifacts.
+  \item \textbf{KR} (Yun and Panaretos): CT as regression in an RKHS; reduces inversion to the linear problem $(\bW+\nu I)\balpha=\bY$.
+  \item \textbf{KR-PG} same framework, but using a likelihood which considers photon-count noise.
+  \begin{itemize}
+    \item the representer theorem still holds;
+    \item Fisher scoring: iteratively performs the KR problem, plus a per-ray ridge $(\bW+2\omega\bD)\balpha=\bzeta$;
+    \item about $3\%$ lower error than KR at low dose, at about $4\times$ the compute time (entirely because of CV).
+  \end{itemize}
+\end{enumerate}
+\end{frame}
+% SAY: Three methods, in order of how much they know about the noise. Our contribution is the third: keep the RKHS
+% framework, change the loss to the count likelihood, and the whole machinery survives, with a ridge per ray.
+
+%------------------------------------------------------------------
+\begin{frame}{Further topics}
+\begin{itemize}
+  \item \textbf{More sophisticated CV algorithms}
+  \item \textbf{Real-world physical complications}: electronic noise on the counts, scatter, beam hardening.
+  \item \textbf{Faster computation}: FFT for equally spaced angles (block-circulant Gram matrix), low-rank approximations.
+  \item \textbf{Cone beams and 3-D}: Much easier to switch geometries in the RKHS framework.
+  \item \textbf{Adaptive scanning}: measure more rays where the residuals are large.
+  \item \textbf{Generalized radon transforms}: Funk transform, etc.
+\end{itemize}
+\end{frame}
+
+%------------------------------------------------------------------
+\begin{frame}{References}
+\small
+\begin{itemize}
+  \item H.~Yun and V.~M.~Panaretos, \emph{Computerized tomography and reproducing kernels}, 2025.
+  \item F.~Natterer, \emph{The Mathematics of Computerized Tomography}, SIAM, 2001.
+  \item A.~C.~Kak and M.~Slaney, \emph{Principles of Computerized Tomographic Imaging}, IEEE Press, 1988.
+  \item Y.~Nievergelt, \emph{Elementary inversion of Radon's transform}, SIAM Review, 1986.
+  \item J.~Leuschner et al., \emph{LoDoPaB-CT, a benchmark dataset for low-dose CT reconstruction}, 2021.
+  \item P.~McCullagh and J.~A.~Nelder, \emph{Generalized Linear Models}, 1989.
+\end{itemize}
+\end{frame}
+
+%------------------------------------------------------------------
+\begin{frame}{}
+\centering
+\textbf{\Large Thank you!}
+
+\bigskip
+\end{frame}

@@ -1,0 +1,4 @@
+05:41:35  checks: gram_rays vs thrd_gweight 0.0e+00 | render_rays vs kr_render 0.0e+00 | sl_image vs shepp_logan 0.0e+00
+05:41:37  analytic vs skimage radon (512 px): rel. L2 diff 0.009
+05:41:37  start: base M=128 N=64 (NM=8192); threads=8
+05:43:07  CV γ=2^8: [42.2957, 32.0131, 35.6348, 35.6348, 35.6348, 35.6348, 35.6348]

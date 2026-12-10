@@ -1,0 +1,11 @@
+panel,colormap,lo,hi
+truth,grays,0.0,10.0
+smooth,grays,0.0,10.0
+smooth_error,inferno,0,3.080949501653418
+sharp,grays,0.0,10.0
+sharp_error,inferno,0,3.080949501653418
+blend_soft,grays,0.0,10.0
+blend_soft_error,inferno,0,3.080949501653418
+blend_oracle,grays,0.0,10.0
+blend_oracle_error,inferno,0,3.080949501653418
+mask,blues,0.0,1.0

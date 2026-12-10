@@ -1,0 +1,8 @@
+panel,colormap,lo,hi
+truth,grays,0.0,10.0
+pilot,grays,0.0,10.0
+pilot_error,inferno,0,3.319715739535876
+base,grays,0.0,10.0
+base_error,inferno,0,3.319715739535876
+final,grays,0.0,10.0
+final_error,inferno,0,3.319715739535876

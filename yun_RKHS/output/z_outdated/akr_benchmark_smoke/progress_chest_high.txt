@@ -1,0 +1,20 @@
+21:32:43  start: M=32 N=16 P=128 threads=8 smoke=true filter="chest_high"
+21:32:57  [chest_high] I0=1000 σ=0.05: mean photons on the dimmest ray 6.74; 1536 candidates for refinement
+21:32:57  [chest_high] FBP-oracle/base          rays    512 |     0.0 s | full 0.4029 | edge 0.3939 | smooth Inf  best: hann0.5
+21:32:58  [chest_high] FBP-oracle/uniform256    rays   1024 |     0.0 s | full 0.4032 | edge 0.3895 | smooth Inf  best: local9+hann0.35
+21:32:58  [chest_high] FBP-oracle/all512        rays   2048 |     0.0 s | full 0.4456 | edge 0.4245 | smooth Inf  best: local9+hann0.35
+21:33:00  [chest_high] YunKR/base               rays    512 |     2.0 s | full 0.3296 | edge 0.3271 | smooth Inf  γ=2^5.0 ν=2^-5.0
+21:33:03  [chest_high] PG-KR/base               rays    512 |     3.3 s | full 0.3148 | edge 0.3116 | smooth Inf  γ=2^6.0 ω=2^0.0
+21:33:04  [chest_high] YunKR/uniform256         rays   1024 |     1.0 s | full 0.2970 | edge 0.2947 | smooth Inf  γ=2^6.0 ν=2^-5.0
+21:33:06  [chest_high] PG-KR/uniform256         rays   1024 |     2.4 s | full 0.2879 | edge 0.2849 | smooth Inf  γ=2^7.0 ω=2^0.0
+21:33:07  [chest_high]   AKR round 1: mean r² 1.83, 376 significant candidates
+21:33:07  [chest_high]   AKR round 2: mean r² 1.52, 177 significant candidates
+21:33:07  [chest_high]   AKR round 3: mean r² 1.36, 25 significant candidates
+21:33:07  [chest_high]   AKR round 4: mean r² 1.33, 14 significant candidates
+21:33:07  [chest_high]   AKR round 5: mean r² 1.32, 9 significant candidates
+21:33:07  [chest_high]   AKR round 6: mean r² 1.30, 6 significant candidates
+21:33:08  [chest_high]   AKR round 7: mean r² 1.31, 2 significant candidates
+21:33:08  [chest_high]   AKR round 8: mean r² 1.30, 0 significant candidates
+21:33:08  [chest_high] AKR                      rays    824 |     4.4 s | full 0.2885 | edge 0.2857 | smooth Inf  8 rounds, +312 rays (base 3 s + refinement 1 s)
+21:33:09  [chest_high] AKR+retune               rays    824 |     5.7 s | full 0.2934 | edge 0.2898 | smooth Inf  γ=2^7.0 ω=2^0.0 (retune 1 s)
+21:33:10  ALL DONE -> C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\akr_benchmark_smoke\results_chest_high.csv

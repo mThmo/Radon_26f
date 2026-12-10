@@ -1,0 +1,15 @@
+18:32:15  start: P=128 M=32 A0=8 BATCH=4 AMAX=16 NMAX=1024 polish=true compare=false threads=2 smoke=true filter="shepp_logan_ultra_low_s0"
+18:32:44  [shepp_logan_ultra_low_s0] I0=1000 σ²=0 (share 0.00) p_max=5; angles 8+4·k ≤ 16; NMAX 1024
+18:32:48  [shepp_logan_ultra_low_s0] stage 0: σ̂² = 0.000139 (true 0), share 0.007 (true 0.00), slope 0.72, weight spread 45
+18:32:52  [shepp_logan_ultra_low_s0] pilot          rays    256 angles   8 |     5.7 s | full 0.6375 edge 0.6873 smooth 0.4583 | PSNR-HVS 13.82 UQI-HVS 0.397  γ=2^10.0 ω=2^-24.0
+18:32:52  [shepp_logan_ultra_low_s0]   batch →  12 angles: 91.6% of the new rays significant (mean r² 70.06) → continue; error 0.6008 (0 s)
+18:32:52  [shepp_logan_ultra_low_s0]   batch →  16 angles: 82.0% of the new rays significant (mean r² 55.93) → continue; error 0.5773 (0 s)
+18:32:56  [shepp_logan_ultra_low_s0] base           rays    512 angles  16 |     9.5 s | full 0.5770 edge 0.6159 smooth 0.4416 | PSNR-HVS 15.71 UQI-HVS 0.471  γ=2^10.0 ω=2^-9.5 (polished)
+18:32:56  [shepp_logan_ultra_low_s0]   KR-Res round 1: mean r² 42.36, 934 significant
+18:32:56  [shepp_logan_ultra_low_s0]   KR-Res round 2: mean r² 15.89, 807 significant
+18:32:57  [shepp_logan_ultra_low_s0]   KR-Res round 3: mean r² 6.68, 676 significant
+18:32:57  [shepp_logan_ultra_low_s0]   KR-Res round 4: mean r² 4.89, 658 significant
+18:32:57  [shepp_logan_ultra_low_s0] final          rays   1024 angles  16 |    10.8 s | full 0.5290 edge 0.5138 smooth 0.5717 | PSNR-HVS 16.97 UQI-HVS 0.508  KR-Res +512 rays in 4 rounds
+18:32:58  [shepp_logan_ultra_low_s0] YunKR/base     rays    512 angles  16 |     0.8 s | full 0.5756 edge 0.6215 smooth 0.4094 | PSNR-HVS 15.79 UQI-HVS 0.471  γ=2^9.0 ν=2^-7.0 (full CV)
+18:32:58  [shepp_logan_ultra_low_s0] stage times: 0 noise 3 s, 1 pilot 2 s, 2 batches 0 s, 3 base 3 s, 4 KR-Res 1 s
+18:33:00  ALL DONE -> C:\Users\Administrator\Desktop\computer\Github\blkMgc\..RADONTHESIS\yun_RKHS\output\staged_kr_smoke\results_shepp_logan_ultra_low_s0.csv

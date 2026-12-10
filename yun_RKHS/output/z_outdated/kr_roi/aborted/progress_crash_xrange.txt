@@ -1,0 +1,11 @@
+05:44:05  checks: gram_rays vs thrd_gweight 0.0e+00 | render_rays vs kr_render 0.0e+00 | sl_image vs shepp_logan 0.0e+00
+05:44:06  analytic vs skimage radon (512 px): rel. L2 diff 0.009
+05:44:06  start: base M=128 N=64 (NM=8192); threads=8
+05:46:49  CV γ=2^8: [14.7802, 11.2601, 11.0836, 12.6567, 15.9776, 21.6846, 32.7238]
+05:48:38  CV γ=2^10: [8.3256, 6.2029, 5.2308, 5.514, 7.3515, 12.6719, 29.3638]
+05:50:13  CV γ=2^12: [5.6522, 4.6047, 4.2764, 4.953, 7.7306, 19.929, 73.2409]
+05:50:13  chosen γ=2^12 ω=2^-2
+05:50:30  base fit done; full-image rel. error (256 grid) 0.3228
+05:50:31  patch A_highest_variance: centre (0.375, 0.750), side 0.250
+05:50:31  patch B_interior_detail: centre (0.562, 0.188), side 0.250
+05:50:31  refined scan: 7168 extra rays -> NM = 15360

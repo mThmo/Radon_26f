@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,graphicx,booktabs,geometry}
+\geometry{margin=1in}
+\title{Poisson--Gaussian kernel reconstruction: summary}
+\author{Matt}
+\date{December 2026}
+\begin{document}\maketitle
+
+\section{Goal}
+Yun \& Panaretos' RKHS kernel reconstruction (KR) recovers an image $f$ from a sampled sinogram assuming i.i.d.\ Gaussian noise, which reduces
+tomography to one linear system $(\mathbf W+\nu I)\boldsymbol\alpha=\mathbf Y$. Real low-dose CT data are photon counts. We (i) extend KR to count data with
+an extra noise source, (ii) choose all tuning parameters from the data, and (iii) compare with filtered backprojection (FBP).
+
+\section{Model and estimator}
+For ray $(i,j)$ with line integral $p_{ij}$, the detector count $N_{ij}$ has mean $\lambda_{ij}=I_0e^{-p_{ij}}$ ($I_0$ = photons per ray) and variance
+$\lambda_{ij}+\sigma^2\lambda_{ij}^2$: Poisson shot noise plus a random multiplicative gain. Equivalently, the line-integral estimate
+$\hat p=-\log(N/I_0)$ has variance $\approx 1/\lambda+\sigma^2$: heteroscedastic shot noise plus a constant floor $\sigma^2$.
+The loss depends on $f$ only through the evaluations $p_{ij}$, so the representer theorem (Yun \& Panaretos, Thm.~3.9) still applies and $p=\mathbf W\boldsymbol\alpha$. We minimize
+\[
+J(\boldsymbol\alpha)=\sum_{ij}\Bigl[N_{ij}p_{ij}+\bigl(N_{ij}+\tfrac1{\sigma^2}\bigr)\log\bigl(1+\sigma^2\lambda_{ij}\bigr)\Bigr]+\omega\,\boldsymbol\alpha^\top\mathbf W\boldsymbol\alpha ,
+\]
+which is the penalized negative-binomial likelihood (Poisson for $\sigma=0$), and a MAP estimate under Yun \& Panaretos' Gaussian prior. $J$ is convex. Its normal
+equation $2\omega\boldsymbol\alpha=(\boldsymbol\lambda-\mathbf N)/(1+\sigma^2\boldsymbol\lambda)$ is nonlinear and is solved by Fisher scoring,
+\[
+\bigl(\mathbf W+2\omega\,\mathrm{diag}(1/\lambda_{ij}+\sigma^2)\bigr)\boldsymbol\alpha^{(k+1)}=\mathbf p^{(k)}+\mathbf 1-\mathbf N/\boldsymbol\lambda ,
+\]
+i.e.\ Yun \& Panaretos' ridge solve with a per-ray ridge, one Cholesky factorization per step (about 5 steps). Full derivation:
+\texttt{writeups/derivation/poisson\_normal\_equations.pdf}.
+
+\section{Choosing parameters}
+The parameters are the penalty $\omega$, the noise floor $\sigma^2$ and the Gaussian-kernel width $\gamma$. All three are chosen by $K$-fold cross-validation that
+holds out \emph{whole projections}: fit on the remaining angles (using sub-blocks of $\mathbf W$), predict the held-out line integrals, and score them by
+their Gaussian-approximation negative log-likelihood. No ground truth is used.
+
+\section{Experiment}
+$64\times64$ images, 32 random angles, four phantoms (Shepp--Logan, a random-ellipse phantom, two chest-CT slices from the Kaggle chest-CT set),
+$I_0\in\{30,300\}$ photons per ray, $\sigma=0.1$, maximum line integral 5 (so the densest rays see $I_0e^{-5}$, i.e.\ $0.2$ or $2$ photons).
+Parameters are tuned on one noise draw; errors are reported on two fresh draws as relative RMSE $\|\hat f-f\|/\|f\|$.
+``FBP best'' picks its window (hann, hamming, Shepp--Logan; several cutoffs) \emph{using the true image}, so it is an optimistic baseline.
+Script: \texttt{experiments/phantom\_study.jl} ($\approx$15 min).
+
+\begin{center}\begin{tabular}{lcccccccc}\toprule
+ & \multicolumn{3}{c}{FBP} & \multicolumn{2}{c}{KR, $\gamma=2^{10}$ fixed} & \multicolumn{3}{c}{KR, all parameters by CV}\\\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+$I_0$ & ramp & Wiener & best$^*$ & untuned & PG & Gauss & Poisson & PG\\\midrule
+30  & 1.031 & 0.434 & 0.429 & 0.526 & 0.438 & 0.410 & 0.395 & \textbf{0.393}\\
+300 & 0.706 & 0.370 & 0.358 & 0.397 & 0.340 & 0.312 & 0.313 & \textbf{0.307}\\\bottomrule
+\end{tabular}\end{center}
+Mean relative RMSE over 4 phantoms $\times$ 2 draws. Paired difference to KR-PG (mean $\pm$ sd, $n=8$): FBP best$^*$ $+0.036\pm0.025$ ($I_0=30$) and $+0.051\pm0.014$ ($I_0=300$);
+KR-Poisson $+0.002\pm0.006$ and $+0.006\pm0.008$; KR-Gauss $+0.017\pm0.021$ and $+0.005\pm0.009$.
+
+\begin{center}\includegraphics[width=\textwidth]{phantom_study.png}\\[2pt]
+\includegraphics[width=0.9\textwidth]{example_chest_normal.png}\end{center}
+
+\section{Findings}
+\begin{enumerate}\itemsep2pt
+\item \textbf{Tuned KR beats the best FBP}, by about 8\% of the error at $I_0=30$ and 14\% at $I_0=300$, on 7 of the 8 phantom/dose cases (the eighth, a chest slice at $I_0=30$, is a tie). The chest slice shows the difference visually: KR keeps the lungs and body outline that FBP smears into streaks.
+\item \textbf{The kernel width $\gamma$ is the most important parameter.} KR with fixed default parameters is \emph{worse} than FBP, and KR with $\gamma=2^{10}$ fixed is only
+on par with it; choosing $\gamma$ by CV (it picks $2^5$--$2^{7}$ in most cases and $2^{10}$ for Shepp--Logan and one chest case) gives most of the gain. Earlier comparisons that fixed $\gamma$
+understated KR.
+\item \textbf{Count-based losses help a little at low dose.} The Poisson/negative-binomial losses beat the Gaussian loss on $-\log$ counts at $I_0=30$ ($\approx$4\%) but not clearly
+at $I_0=300$, where the Gaussian approximation to Poisson noise is already good.
+\item \textbf{The extra $\sigma^2$ term does not measurably help}: KR-PG and KR-Poisson agree within the draw-to-draw noise. CV picks $\sigma^2\in\{0.01,0.1\}$ (truth $0.01$), so $\sigma^2$ is only weakly identifiable;
+its main effect is to cap the weight of high-count rays.
+\item A quick limited-angle check (\texttt{writeups/limited\_angle/}) shows the same ordering on $90^\circ$--$180^\circ$ arcs, with a gap that grows as the arc shrinks.
+\end{enumerate}
+
+\section{Caveats and next steps}
+\begin{itemize}\itemsep1pt
+\item Small study: $64\times64$ images, 4 phantoms, 2 test draws, one $\sigma$. The Gram matrix is $NM\times NM$, so larger images need the circulant/rotation-invariant structure of
+Yun \& Panaretos' Section~4 (follow-up task \texttt{blkMgc-wzc} covers a larger rerun).
+\item The $\sigma^2$ model is multiplicative (random gain). Electronic read noise is additive in counts ($\operatorname{Var}N=\lambda+\sigma_e^2$) and is the more realistic target for ultra-low-dose CT;
+that loss is a natural next derivation.
+\item The chest images are PNG renderings (display-windowed gray levels), used as phantoms only; the supplied DICOM files are raw helical projections and were not used.
+\item Superseded numbers from earlier runs are in \texttt{output/phantom\_study/old\_runs/}. They used a fixed $\gamma$, phantoms with negative attenuation, and zero counts clamped to 1,
+and should not be quoted.
+\end{itemize}
+Code map and how to run: \texttt{yun\_RKHS/README\_poisson.md}. Tests: \texttt{test/test\_poissonkr.jl} (17 checks).
+\end{document}

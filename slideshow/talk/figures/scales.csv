@@ -1,0 +1,13 @@
+file,colormap,lo,hi
+bp_1.png,gray,-1.558e-14,101.5
+fbp_1.png,gray,-4.167,7.244
+bp_4.png,gray,0,82.12
+fbp_4.png,gray,-1.729,2.44
+bp_16.png,gray,0,74.85
+fbp_16.png,gray,-0.5934,1.185
+bp_180.png,gray,0,74.35
+fbp_180.png,gray,0,1
+generator_L2.png,gray_r (normalised to max 1),0,1
+generator_kernel_g1.png,gray_r (normalised to max 1),0,1
+generator_kernel_g2.png,gray_r (normalised to max 1),0,1
+generator_kernel_g3.png,gray_r (normalised to max 1),0,1

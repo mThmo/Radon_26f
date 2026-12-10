@@ -1,0 +1,131 @@
+% Section "Experiments" (paper Section 4). Numbers from writeup/full_paper/generated/ (final results, 9 Dec 2026, 23:17).
+% The old stub is in old_stubs/sec4_results.tex.
+\section{Experiments}
+\newcommand{\resfig}{../../writeup/full_paper/figures}
+
+%------------------------------------------------------------------
+\begin{frame}{Experiment}
+\begin{columns}[t]
+\begin{column}{0.5\textwidth}
+\textbf{Data} (simulated)
+\begin{itemize}
+  \item 9 images: Shepp--Logan, CT slices (chest, abdomen, head, apple), microscope images
+  \item dose $I_0=4096$ (LoDoPaB low-dose) and $1000$
+  \item Gaussian share of the variance: $0$ or $0.3$
+  \item $2048$ rays (3 noise draws) and $8192$ rays
+\end{itemize}
+\end{column}
+\begin{column}{0.46\textwidth}
+\textbf{Methods}
+\begin{itemize}
+  \item FBP$^*$: best of 21 oracle filters, chosen with the true image
+  \item KR (Yun and Panaretos)
+  \item KR-PG (ours)
+\end{itemize}
+\textbf{Error}
+\begin{itemize}
+  \item NRMSE $=\Vert\hat f-f^0\Vert/\Vert f^0\Vert$
+  \item PSNR-HVS (dB)
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: Simulated low-dose scans of nine images, at the dose of a public low-dose benchmark and at a quarter of it, with
+% and without the Gaussian part. Three methods. FBP star is allowed to cheat: it picks its filter using the true image.
+% KR and KR-PG never see the truth. Two error measures: normalized RMS error, and a perceptual PSNR.
+
+%------------------------------------------------------------------
+\begin{frame}{Chest slice, $I_0=4096$, $8192$ rays}
+\centering
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_chest/truth.png}{truth}\hfill
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_chest/FBP.png}{FBP$^*$ \ $0.185$}\hfill
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_chest/KR.png}{KR \ $0.170$}\hfill
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_chest/KR-PG.png}{\alert{KR-PG \ $0.165$}}
+
+\vspace{2mm}
+{\small mean NRMSE of 3 runs (only 1 run shown)}
+\end{frame}
+% SAY: The chest slice at full resolution. FBP star keeps detail but is grainy. KR is smoother. KR-PG looks close to KR;
+% the difference is in the error, next slide.
+
+%------------------------------------------------------------------
+\begin{frame}{Where the error is}
+\centering
+\labelled{0.3\textwidth}{\resfig/panels/fig_full_chest/error_FBP.png}{FBP$^*$}\hfill
+\labelled{0.3\textwidth}{\resfig/panels/fig_full_chest/error_KR.png}{KR}\hfill
+\labelled{0.3\textwidth}{\resfig/panels/fig_full_chest/error_KR-PG.png}{KR-PG}
+
+\vspace{1mm}
+{\small absolute error}
+\end{frame}
+% SAY: Absolute error on one colour scale. KR-PG has less error around the bones and the edges of the lungs. The rays
+% through those regions carry the fewest photons, and KR-PG is the method that knows that.
+
+%------------------------------------------------------------------
+\begin{frame}{Shepp--Logan phantom, $I_0=4096$, $8192$ rays}
+\centering
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_shepp/truth.png}{truth}\hfill
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_shepp/FBP.png}{FBP$^*$ \ $0.418$}\hfill
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_shepp/KR.png}{KR \ $0.361$}\hfill
+\labelled{0.235\textwidth}{\resfig/panels/fig_full_shepp/KR-PG.png}{KR-PG \ $0.360$}
+
+\vspace{2mm}
+{\small NRMSE, mean of 3 runs. Here KR-PG $\approx$ KR.}
+\end{frame}
+% SAY: An honest counterexample. The phantom is piecewise constant, and the error of both kernel methods is dominated by
+% blurred edges, not noise. KR-PG and KR are essentially tied; both are well ahead of FBP star.
+
+%------------------------------------------------------------------
+\begin{frame}{KR-PG against KR: all samples}
+\begin{columns}[c]
+\begin{column}{0.56\textwidth}
+\includegraphics[width=\textwidth]{\resfig/fig_gain_low.png}
+\end{column}
+\begin{column}{0.42\textwidth}
+\textbf{$2048$ rays} (108 samples)
+\begin{itemize}
+  \item KR-PG better in \alert{92 of 108}
+  \item error reduced by $3.0\%\pm0.6$
+  \item PSNR-HVS $+0.30$ dB
+\end{itemize}
+\textbf{$8192$ rays} (14 samples)
+\begin{itemize}
+  \item KR-PG better in \alert{13 of 14}
+  \item error reduced by $3.1\%$
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: Each dot is one image, the bars are means, above the line KR-PG wins. The gain is modest, about three percent in
+% NRMSE, but consistent: 92 of 108 samples at low resolution, 13 of 14 at full resolution. It is largest for pure Poisson
+% noise and shrinks when the Gaussian part grows, as the theory predicts.
+
+%------------------------------------------------------------------
+\begin{frame}{Summary}
+\begin{columns}[t]
+\begin{column}{0.48\textwidth}
+\textbf{Against oracle FBP$^*$}
+\begin{itemize}
+  \item KR-PG more accurate in 103 of 108 samples ($2048$ rays), 12 of 14 ($8192$ rays)
+  \item FBP$^*$ wins on the abdomen slice
+\end{itemize}
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{Cost} (median, 4-core laptop)
+\begin{center}
+\begin{tabular}{lcc}
+rays & KR & KR-PG\\\hline
+$2048$ & 9 s & 39 s\\
+$8192$ & 183 s & 850 s
+\end{tabular}
+\end{center}
+\end{column}
+\end{columns}
+
+\bigskip
+\textbf{Limitations:} simulated data using the exact noise model our framework fits to; even still only gains a few percent
+in reconstruction accuracy, at about $4\times$ the computing time.
+\end{frame}
+% SAY: Both kernel methods usually beat even the oracle FBP; the exception is the abdomen slice. The price of KR-PG is
+% time, about four times KR, because every cross-validation fit is an iteration. And the data are simulated from
+% essentially the model we fit, so this is a best case for us.

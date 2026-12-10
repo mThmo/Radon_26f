@@ -1,0 +1,354 @@
+% Section "The RKHS framework" (paper Section 2): slides 9-16, and section "Kernel reconstruction (KR)": slides 17-20.
+% Statements follow writeup/full_paper/MAIN_DRAFT.tex, Section 2 (paper numbers as compiled on 9 Dec), which follows
+% Yun and Panaretos (2025), Section 3.
+
+
+%------------------------------------------------------------------ 10
+\begin{frame}{Euclidean projection}
+\begin{columns}[t]
+\begin{column}{0.48\textwidth}
+\centering
+\includegraphics[page=1,height=4.1cm]{some_figures.pdf}
+
+\vspace{2mm}
+${\bf P}_R(\bz)=[I_{n-1}:0]\,R\bz$
+\end{column}
+\begin{column}{0.48\textwidth}
+\centering
+\includegraphics[page=2,height=4.1cm]{some_figures.pdf}
+
+\vspace{2mm}
+${\bf P}^*_R(\bx)$ = the point of smallest norm that projects to $\bx$.
+\end{column}
+\end{columns}
+
+\vspace{4mm}
+\centering{(Yun and Panaretos, Prop.~2.1 )}
+\end{frame}
+
+%------------------------------------------------------------------ 11
+\begin{frame}{RKHS: point evaluation is an inner product}
+Let $\mathbb H$ be a Hilbert space of functions on a set $E$. Assume there exists an evaluation functional
+$L_x(f) = f(x)$ at each point, and that it is bounded:
+\[
+  |L_z(f)| = |f(z)|\le C_z\Vert f\Vert_{\mathbb H}\qquad\text{for all } f\in\mathbb H .
+\]
+(By the Riesz representation theorem) there is a unique $k_z\in\mathbb H$ with
+\[
+  f(z)=\langle f,k_z\rangle_{\mathbb H},
+\]
+
+called the \textit{generator}. Then define a kernel $K: E \times E \to \mathbb{R}$ by 
+\[
+K(\cdot,z):=k_z .
+\]
+$K$ is the \emph{reproducing kernel}, and $\mathbb H$ an RKHS (Yun and Panaretos, Def.~3.1).
+i
+\medskip
+(\textit{most} Hilbert spaces are RKHSs. Some set of generators can be found.)
+\end{frame}
+
+%------------------------------------------------------------------ 12
+\begin{frame}{Kernels are symmetric and positive definite}
+\begin{theorem}
+Reproducing kernels are symmetric and positive definite.
+\end{theorem}
+\only<1>{%
+\begin{align*}
+K({\bf z}, {\bf y}) = k_{\bf y}({\bf z}) &= \langle k_{\bf y} , k_{\bf z} \rangle _{\mathbb{H}} &&\text{\color{black!60}reproducing property}\\
+&= \langle k_{\bf z} , k_{\bf y} \rangle _{\mathbb{H}} &&\text{\color{black!60}symmetry of $\langle\cdot,\cdot\rangle$}\\
+&= K({\bf y}, {\bf z}).
+\end{align*}}%
+\only<2->{%
+\begin{align*}
+\sum_{i,j} c_i c_j K(x_i, x_j) &= \sum_{i,j} c_i c_j \langle k_{x_i}, k_{x_j} \rangle_{\mathbb{H}} &&\text{(reproducing property)}\\
+&= \Bigl\langle \sum_{i} c_i k_{x_i} , \sum_{j} c_j k_{x_j} \Bigr\rangle_{\mathbb{H}} &&\text{(linearity)}\\
+&= \Bigl\lVert \sum_{i} c_i k_{x_i} \Bigr\rVert_{\mathbb{H}}^2 \geq 0 . &&\text{(definition of norm)}
+\end{align*}}
+\end{frame}
+
+%--------------------------------------
+\begin{frame}
+\frametitle{Moore-Aronszajn Theorem}
+
+The definition of a RKHS requires that the any reproducing kernel be symmetric positive definite. The Moore-Aronszajn theorem gives the converse:
+
+\medskip 
+
+\begin{block}{Moore-Aronszajn theorem}
+Given a set $E$, each symmetric positive definite kernel $K$ on $E$ induces a unique RKHS, denoted $\mathbb{H}(K)$.
+\end{block}
+with $\langle k_x,k_y\rangle_{\HK}:=K(x,y)$. (using $\langle \cdot,\cdot\rangle_{\HK}$, not  $\langle \cdot,\cdot\rangle_{L_2}$.)
+
+
+Proved by (Aronszajn, 1950). He credits it to E.H. Moore.
+
+\end{frame}
+
+%------------------------------------------------------------------ 13
+\begin{frame}{Induced kernel}
+For each $R \in SO(n)$, we can define an induced kernel (Yun and Panaretos, Prop.~3.3):
+\[
+  \tilde{K}^R({\bf x}_1, {\bf x}_2) := \int_{I_{\Vert{\bf x}_2\Vert}} \int_{I_{\Vert{\bf x}_1\Vert}}
+  K(R^\top[{\bf x}_1: z_1], R^\top[{\bf x}_2: z_2])\, dz_1\, dz_2
+\]
+
+The induced kernel is the kernel with the projection operator applied to each argument first:
+
+\[
+\tilde K^R=(\Pj_R\times\Pj_R)K.
+\]
+
+\medskip
+Since $\tilde K^R$ is a (symmetric positive definite) kernel, there exists an RKHS $\mathbb H(\tilde K^R)$.
+
+Its generator at a detector point $\bx$ is
+\[
+  \tilde k^R_{\bx}(\cdot)=\tilde K^R(\cdot,\bx)
+  =\int_{I_{\Vert\bx\Vert}}\int_{I_{\Vert\cdot\Vert}}K(R^\top[\,\cdot:z_1],R^\top[\bx:z_2])\,dz_1\,dz_2 .
+\]
+
+\end{frame}
+
+
+%------------------------------------------------------------------ 14
+\begin{frame}{Kernel backprojection is a right inverse}
+\footnotesize
+\begin{theorem}[Yun and Panaretos, Thm~3.4]
+For any $R\in SO(n)$, $\Pj_R:\HK\to\mathbb H(\tilde K^R)$ is a contractive, surjective, linear map. Its adjoint operator
+$\Pj_R^*:\mathbb H(\tilde K^R)\to\HK$ is an isometry, uniquely determined by: for any $\bx\in\mathbb B^{n-1}$, $\bz\in\mathbb B^n$,
+\[
+  \Pj_R^*(\tilde k^R_\bx)(\bz)=\bigl\langle\Pj_R^*(\tilde k^R_\bx),k_\bz\bigr\rangle_{\HK}
+  =\int_{I_{\Vert\bx\Vert}}K(\bz,R^\top[\bx:z])\,dz=\Pj_Rk_\bz(\bx).
+\]
+Let $\mathbb H_R(K):=\mathcal R(\Pj_R^*)$ be the range space of the adjoint operator. Then the following hold.
+\begin{enumerate}
+  \item $\Pj_R\circ\Pj_R^*:\mathbb H(\tilde K^R)\to\mathbb H(\tilde K^R)$ is the identity.
+  \item $\mathbb H_R(K)=(\mathcal N(\Pj_R))^\perp$, \ $(\mathbb H_R(K))^\perp=\mathcal N(\Pj_R)$.
+  \item Any $f\in\HK$ can be uniquely expressed as a direct sum
+  $f=(\Pj_R^*\circ\Pj_R)f\oplus\bigl(f-(\Pj_R^*\circ\Pj_R)f\bigr)\in\mathbb H_R(K)\oplus\mathcal N(\Pj_R)$,
+  thus $f\in\mathbb H_R(K)$ if and only if $f=(\Pj_R^*\circ\Pj_R)f$.
+  \item For $g\in\mathbb H(\tilde K^R)$, we have $\{f\in\HK:g=\Pj_Rf\}=\Pj_R^*g\oplus\mathcal N(\Pj_R)$,\\
+  $\Vert g\Vert_{\mathbb H(\tilde K^R)}=\Vert\Pj_R^*g\Vert_{\HK}=\min\bigl\{\Vert f\Vert_{\HK}:g=\Pj_Rf\bigr\}$.
+\end{enumerate}
+\end{theorem}
+\end{frame}
+% SAY: Item 1 is the headline: projecting the kernel backprojection gives the data back, so it is a right inverse.
+% Item 4: the kernel backprojection of g is the image of smallest norm whose projection is g.
+
+%------------------------------------------------------------------ 15a
+\begin{frame}{Observations}
+Projections at orientations ${\bf R} := R_1,\dots,R_N$, evaluated at detector points ${\bf F} := \bx_1,\dots,\bx_M$, with noise. 
+Our observations are 
+\[
+  y_{ij}=\Pj_{R_i}f_0(\bx_j)+\varepsilon_{ij},\qquad 1\le i\le N,\ 1\le j\le M,
+\]
+where $\varepsilon_{ij}:=W_i(\bx_j)$ are i.i.d.\ $N(0,\sigma^2)$.
+
+\medskip
+By the reproducing property in $\mathbb H(\tilde K^{R_i})$ and the definition of the adjoint,
+\[
+  \Pj_{R_i}f_0(\bx_j)=\bigl\langle\Pj_{R_i}f_0,\tilde k^{R_i}_{\bx_j}\bigr\rangle_{\mathbb H(\tilde K^{R_i})}
+  =\bigl\langle f_0,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\bigr\rangle_{\HK},
+\]
+so
+\[
+  y_{ij}=\bigl\langle f_0,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\bigr\rangle_{\HK}+\varepsilon_{ij}.
+\]
+Every observation is an inner product of the unknown image with the respective generator, plus noise.
+\end{frame}
+% SAY: This is the data model. Each reading is the projection of the true image at one detector point, plus Gaussian
+% noise. Because of the reproducing property and the adjoint, the noiseless part is an inner product of f_0 with the
+% kernel backprojection of an induced generator, a function we can compute. That is what makes the next two slides work.
+
+%------------------------------------------------------------------ 15
+\begin{frame}{Splitting}
+For angles ${\bf R} = R_1,\dots,R_N$ and detector points ${\bf F} =\bx_1,\dots,\bx_M$:
+\[
+  \Pj_{R_i}f(\bx_j)=\bigl\langle f,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\bigr\rangle_{\HK}
+\]
+\begin{columns}[c]
+\begin{column}{0.52\textwidth}
+$\HF:=\operatorname{span}\{\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\}$.
+
+\medskip
+$\mathcal P^{\mathbf R}_{\mathbf F}:=$ the orthogonal projection of $\HK$ onto $\HF$.
+
+\medskip
+$f=\mathcal P^{\mathbf R}_{\mathbf F}f+f_\perp$. 
+
+\medskip
+the component $f_\perp$ does not change the measurement. In other words, for a given image,
+there may be portion which is inaccessible to our detector/angle array.
+\end{column}
+\begin{column}{0.46\textwidth}
+\centering
+\begin{tikzpicture}[scale=1.0]
+  \fill[black!6] (-0.6,-0.9) -- (4.4,-0.9) -- (5.2,1.1) -- (0.2,1.1) -- cycle;
+  \node[black!60] at (4.55,0.85) {$\HF$};
+  \draw[-{Stealth[length=3mm]}, very thick, blue!70!black] (0,0) -- (2.69,0.41)
+    node[midway, below=1mm] {$\mathcal P^{\mathbf R}_{\mathbf F}f$};
+  \draw[-{Stealth[length=3mm]}, very thick] (0,0) -- (2.4,2.2) node[above] {$f$};
+  \coordinate (P) at (2.69,0.41); \coordinate (A) at ($(P)!0.2cm!(0,0)$); \coordinate (B) at ($(P)!0.2cm!(2.4,2.2)$);
+  \draw[thin] (A) -- ($(A)+(B)-(P)$) -- (B);                                            % right angle
+  \draw[dashed, thick, orange!90!black] (2.69,0.41) -- (2.4,2.2) node[midway, right] {$f_\perp$};
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: By the reproducing property and the theorem, each measurement is an inner product of f with a known function. The
+% NM known functions span a finite-dimensional subspace. Split f into its projection onto it plus an orthogonal part;
+% the orthogonal part is invisible to every measurement, so the best we can do is estimate the projection.
+
+%------------------------------------------------------------------ 16
+\begin{frame}{Representer theorem}
+For an empirical risk functional on an RKHS,
+\[
+  L(f)=\mathcal E\bigl(\text{measurements of }f\bigr)+g\bigl(\Vert f\Vert_{\HK}\bigr),\qquad g\text{ non-decreasing}
+\]
+\vspace{-2mm}
+\begin{theorem}[Representer theorem]
+If $L$ has a minimizer, it has one of the form
+$\displaystyle\hat f=\sum_{i,j}\alpha_{ij}\,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\in\HF$.
+\end{theorem}
+
+\vspace{-1mm}
+$f_\perp$ is orthogonal to every $\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}$, so $f$ and $\mathcal P^{\mathbf R}_{\mathbf F}f$ have the
+same measurements:
+\vspace{-1mm}
+\begin{align*}
+\Pj_{R_i}\bigl(\mathcal P^{\mathbf R}_{\mathbf F}f\bigr)(\bx_j)
+  =\bigl\langle f-f_\perp,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\bigr\rangle_{\HK}&=\Pj_{R_i}f(\bx_j)\\
+\Vert\mathcal P^{\mathbf R}_{\mathbf F}f\Vert_{\HK}&\le\Vert f\Vert_{\HK}\\
+\Longrightarrow\quad L(\mathcal P^{\mathbf R}_{\mathbf F}f)&\le L(f)
+\end{align*}
+
+\end{frame}
+% SAY: Any loss that sees f only through its measurements, plus a non-decreasing function of the norm. Projecting f onto
+% the span keeps the data term and does not increase the norm, so it can only do better. Hence we may look for the
+% answer among NM known functions. The proof uses nothing about the loss; we will use that for photon counts later.
+
+%==================================================================
+\section{Kernel reconstruction (KR)}
+
+%------------------------------------------------------------------ 17
+\begin{frame}{The Gram matrix}
+By the representer theorem we look for $\hat f=\sum_{i,j}\alpha_{ij}\,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}$. Vectorize:
+\[
+  \balpha=\operatorname{vec}[\alpha_{ij}]\in\mathbb R^{NM},\qquad\bY=\operatorname{vec}[y_{ij}]\in\mathbb R^{NM},
+\]
+\[
+  \bW=\Bigl[w_{ij,i'j'}=\bigl\langle\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j},\Pj^*_{R_{i'}}\tilde k^{R_{i'}}_{\bx_{j'}}\bigr\rangle_{\HK}\Bigr]
+  \in\mathbb R^{NM\times NM}.
+\]
+$\bW$ is the Gram matrix. It is symmetric and positive semi-definite. Its entries are
+\[
+  w_{ij,i'j'}=\int_{I_{\Vert\bx_{j'}\Vert}}\int_{I_{\Vert\bx_j\Vert}}K\bigl(R_i^\top[\bx_j:z_1],R_{i'}^\top[\bx_{j'}:z_2]\bigr)\,dz_1\,dz_2 ,
+\]
+$\bW$ depends only on the scanner and the kernel. (in practice, this means it can be precomputed.)
+
+\end{frame}
+% SAY: Stack the coefficients and the data into vectors of length NM, ordered by angle and then detector. W holds the
+% inner products of the NM known functions; each entry is the double integral of the kernel over two rays. It has one
+% block per pair of angles, and it does not depend on the image or the data.
+
+%------------------------------------------------------------------ 17b
+\begin{frame}{}
+For $\hat f=\sum_{i,j}\alpha_{ij}\,\Pj^*_{R_{i}}\tilde k^{R_{i}}_{\bx_{j}}\in\HF$, each measurement is an inner product:
+\[
+  \Pj_{R_i}\hat f(\bx_j)=\bigl\langle\hat f,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}\bigr\rangle_{\HK}
+  =\sum_{i',j'}\alpha_{i'j'}\,w_{ij,i'j'}=(\bW\balpha)_{ij} .
+\]
+\[
+  \operatorname{vec}\bigl[\Pj_{R_i}\hat f(\bx_j)\bigr]=\bW\balpha
+\]
+In the same way, $\Vert\hat f\Vert^2_{\HK}=\langle\hat f,\hat f\rangle_{\HK}=\sum\sum\alpha_{ij}\alpha_{i'j'}w_{ij,i'j'}$. So
+\[
+  \Vert\hat f\Vert^2_{\HK}=\balpha^\top\bW\balpha .
+\]
+
+
+\medskip
+On $\HF$, the measurements and the norm are functions of the vector $\balpha$ alone.
+\end{frame}
+% SAY: Why are the measurements W alpha? A measurement of f-hat is its inner product with one of the known functions;
+% f-hat is a combination of those same functions, so by linearity we get a sum of Gram entries, which is one row of W
+% times alpha. The squared norm expands the same way. So the risk is a function of alpha only.
+
+%------------------------------------------------------------------ 17c
+\begin{frame}{KR (Kernel reconstruction)}
+Least squares with Tikhonov regularization, (regularization coefficient $\nu>0$).:
+\[
+  \hat L^\nu(f)=\sum_{i,j}\bigl(y_{ij}-\Pj_{R_i}f(\bx_j)\bigr)^2+\nu\Vert f\Vert^2_{\HK}
+  \quad\xrightarrow\quad
+  J(\balpha):=\Vert\bY-\bW\balpha\Vert^2+\nu\,\balpha^\top\bW\balpha .
+\]
+Since $\bf W$ is positive semi-definite,  $J$ is a convex quadratic. Get the normal equations by setting the gradient to $0$:
+\begin{align*}
+\nabla J(\balpha)&=-2\bW\bY+2\bW^2\balpha+2\nu\bW\balpha=2\bW\bigl((\bW+\nu I)\balpha-\bY\bigr)=0
+\end{align*}
+\begin{theorem}[Yun and Panaretos, Thm~3.9]
+The unique minimizer of $\hat L^\nu$ is
+$\displaystyle\hat f^\nu=\sum_{i,j}\hat\alpha^\nu_{ij}\,\Pj^*_{R_i}\tilde k^{R_i}_{\bx_j}$ with
+$\ \hat\balpha^\nu=(\bW+\nu I)^{-1}\bY$.
+\end{theorem}
+\end{frame}
+% SAY: With squared error and penalty nu times the squared norm (Tikhonov regularization), the risk becomes a quadratic
+% in alpha. Setting the gradient to zero gives one symmetric positive definite system, (W + nu I) alpha = Y, solved by
+% Cholesky. That is KR.
+
+%------------------------------------------------------------------ 18
+\begin{frame}{The Gaussian kernel and its width $\gamma$}
+  We have yet to specify the kernel. We choose a Gaussian, since it is conducive to numerical computation.
+\[
+  K(\bz_1,\bz_2)=\exp\bigl(-\gamma\Vert\bz_1-\bz_2\Vert^2\bigr),\qquad\gamma>0
+\]
+\centering
+\labelled{0.24\textwidth}{generator_kernel_g1.png}{small $\gamma$}\hfill
+\labelled{0.24\textwidth}{generator_kernel_g2.png}{medium $\gamma$}\hfill
+\labelled{0.24\textwidth}{generator_kernel_g3.png}{large $\gamma$}
+
+\vspace{2mm}
+\raggedright
+Large $\gamma$: narrow generators, fine detail, and noise. Small $\gamma$: smooth images.\\
+The Gram entries have a closed form.
+\end{frame}
+% SAY: We use the Gaussian kernel, which is strictly positive definite, so W is invertible. Its width gamma decides what
+% one ray contributes to the image: a Gaussian ridge of standard deviation 1/sqrt(2 gamma) (here gamma = 10, 60, 400).
+% We cap gamma so that the ridge is no narrower than the detector spacing.
+
+%------------------------------------------------------------------ 19
+\begin{frame}{cross-validation on $\gamma$ and $\nu$}
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+\centering
+\only<1>{\includegraphics[width=\textwidth]{cv_folds.png}}%
+\only<2>{\includegraphics[width=\textwidth]{cv_holdout.png}}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{enumerate}
+  \item Split the angles into 3 folds.
+  \item Hold out one fold; fit KR on the rest.
+  \item Score the prediction of the held-out rays.
+  \item Repeat over a grid of $(\gamma,\nu)$; keep the best.
+\end{enumerate}
+\end{column}
+\end{columns}
+\end{frame}
+% SAY: The true image is unknown, so gamma and nu are chosen from the data. We hold out whole projection angles, not
+% single rays: neighbouring rays of one projection are so similar that a single held-out ray would be predicted by its
+% neighbours. The prediction needs only blocks of W that we already have.
+
+%------------------------------------------------------------------ 20
+\begin{frame}{KR against FBP on a low-dose chest scan}
+\centering
+\labelled{0.3\textwidth}{truth.png}{truth}\hfill
+\labelled{0.3\textwidth}{FBP.png}{FBP$^*$ (best oracle window)}\hfill
+\labelled{0.3\textwidth}{KR.png}{KR}
+
+\vspace{4mm}
+KR assumes the same Gaussian noise on every ray.
+\end{frame}
+% SAY: A simulated low-dose chest scan. FBP* is filtered backprojection with the best oracle Wiener window, which no real
+% scanner could use; KR still has fewer streaks and less noise. But KR fits by least squares, which is right only if every
+% ray has the same Gaussian noise. At low dose the detector counts photons, and that is where our method comes in.

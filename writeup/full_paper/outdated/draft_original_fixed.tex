@@ -1,0 +1,561 @@
+\documentclass[11pt]{article}
+\usepackage{amsfonts}
+\usepackage{setspace}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{cleveref}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+
+%QUESTIONS FOR NIEVERGELT/NOTES TO SELF:
+%   should in-line theorem-references using \cref be formatted differently? So that they appear bold or something?
+%   should theorems cited from Yun match their theorem numbers? How should they be cited?
+%
+%       (Answer from MathStackExchange):        
+%           Smith proved the following, which appears as theorem 13.b of [4]
+%           Theorem 3: All objects have property
+
+
+
+%\onehalfspacing
+
+\newtheoremstyle{breakthm}
+  {\topsep}   
+  {\topsep}   
+  {\itshape} 
+  {}          
+  {\bfseries} 
+  {}         
+  {\newline}  
+  {}          
+
+\newtheoremstyle{breakdef}
+  {\topsep}   
+  {\topsep}   
+  {\normalfont}
+  {}          
+  {\bfseries} 
+  {}         
+  {\newline}  
+  {}          
+
+\theoremstyle{breakthm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+
+\theoremstyle{breakdef}
+\newtheorem{definition}[theorem]{Definition}
+
+\title{RKHS Computed Tomography with Shot Noise}
+\date{4th December, 2026}
+\author{Matthew Thompson \\ Eastern Washington University}
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction} %Status: (40% done)
+
+Computed tomography is an inverse problem. Measuring the attenuation of x-ray beams passing through the body gives data in the Radon
+transform domain. Through Radon inversion techniques, the image of the body can be reconstructed from this data. 
+Traditional techniques (filtered backprojection) can be sensitive to noise, undersampling, and limited angles. Filtering 
+in the Fourier domain can mitigate artifacts from these sources to some extent. Traditionally, the Radon transform is considered
+to be a transform between $l_2$ spaces.
+
+Yun and Panaretos \cite{yun2025} present an alternative framework, that of reproducing kernels. The Radon transform is considered as 
+a transformation between reproducing kernel Hilbert spaces. Then by the representer theorem, an optimal solution to
+
+Beer's law describes the intensity of an x-ray beam passing through material \cite{natterer2001}. 
+\begin{align*}
+    I &= I_0  e^{-vt}
+\end{align*}
+
+Throughout, path length will be normalized to $1$, so we can simplify the attenuation equation to
+\begin{align}
+    I &= I_0 e^{-v}
+\end{align}
+
+More accurately, Beer's law gives the expectation of the intensity. For a given beam, the initial emitter
+strength as well as the intensity after attenuation is drawn from a Poisson distribution. (We discuss this in section 3.)
+
+
+
+\begin{definition}[Radon transform in $\mathbb{R}^n$]
+    Radon definition
+\end{definition}
+
+\begin{definition}[X-ray transform in $\mathbb{R}^n$]
+    x-ray definition
+\end{definition}
+
+In $\mathbb{R}^2$, the Radon transform is equivalent to the x-ray transform.
+
+%exposition about Radon transform and euclidean projection
+
+%euclidean projection image, xray transform image
+
+\begin{definition}[Adjoint Radon transform]
+    adjoint Radon transform
+\end{definition}
+
+\subsection{FBP}
+
+%remark: assumptions about continuity and smoothness of f
+
+\begin{theorem}[Fourier slice theorem]
+Fourier slice theorem
+\end{theorem}
+
+\begin{proof}
+proof
+\end{proof}
+
+%remark: adjoint Radon transform fails to invert Radon transform.
+%remark: low-frequency amplification, smearing artifacts, etc.
+
+%Introduce ramp filter as solution
+%\cite{Natterer}
+
+%remark: ramp filter introduces the new problem of high-frequency amplification, which makes noise very problematic
+
+%Introduce filter window/transfer function
+%Define common filter windows, such as shepp-logan, hamming, hann, cosine, etc.
+
+
+\subsection{Wiener filter ramp window}
+- Minimizes MSE 
+- uses power spectrum
+- For comparison, we will use an oracle weiner filter as the "best case scenario" of FBP. 
+(Oracle meaning has access to the ground truth image, so that power spectra can be read directly.)
+
+%drawbacks of fbp approach
+
+%inversion formulae
+%Helgason-Ludwig consistency conditions
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
+
+\section{Reproducing Kernel Hilbert Space (RKHS)} %Status: (20% done)
+
+\subsection{Euclidean Projection, revisited} %relegate this subsection to section 2? or even 1?
+
+Given an orientation $R \in SO(n)$ with ${\bf r} = R^\top e_n \in S^{n-1}$ 
+the unit vector mapped to $e_n$ by $R$, for any $z \in \mathbb{R}^n$ 
+there is a unique element $x \in \mathbb{R}^{n-1}$ such that $Rz = [x : w]$ 
+for some $w \in \mathbb{R}$, which is seen to be $w = z^T r$. 
+Since $x$ is a linear function of $z$, we define ${\bf P}_R: \mathbb{R}^{n} \to \mathbb{R}^{n-1}$ 
+as $x = {\bf P}_R(z) = [I_{n-1} : 0 ]Rz$.
+
+\begin{proposition}[{\cite{yun2025}}] %yun Proposition 2.1:
+For any $R \in SO(n)$, ${\bf P}_R: \mathbb{R}^n \to \mathbb{R}^{n-1}$ is a contractive, surjective linear map.
+Its adjoint ${\bf P}^*_R$ is an isometry. The following hold:
+\begin{align*}
+\operatorname{Range}({\bf P}^*_R) = \mathcal{N}({\bf P}_R)^\perp = {\bf r}^\perp. \\
+{\bf P}_R \circ {\bf P}_R^* = I_{n-1}. \\
+z \in {\bf r}^\perp \iff z = {\bf P}_R^* \circ {\bf P}_R(z). \\
+{\bf P}_R = {\bf P}_I \cdot R, \\
+{\bf P}_R^* = R^\top \cdot {\bf P}_I^*  .
+\end{align*}
+\end{proposition}
+Thus, the backprojection ${\bf P}^*_R$ takes $x$ to the $z$ with minimal norm; equivalently, to the $z \in {\bf P}^*_R(x) \oplus \mathcal{N}({\bf P}_R)$  
+with component 0 in $\mathcal{N}({\bf P}_R)$. Since for any $z \in \mathbb{R}^n$, 
+
+\begin{align*}
+\Vert z \Vert^2 &= \Vert {\bf P}^*_R(x) \Vert^2 + \Vert w \Vert^2 
+\end{align*}
+(where $w \in \mathcal{N}({\bf P}_R) = \operatorname{Range}({\bf P}^*_R)^\perp$)
+\begin{align*}
+&= \Vert x \Vert^2 + \Vert w \Vert^2
+\end{align*}
+(by ${\bf P}^*_R$ is an isometry, and so preserves norms) which is minimized when $w = 0$.
+
+This motivates the following definition of the X-ray transform: 
+
+\begin{definition}[{\cite{yun2025}}] %yun definition 2.2
+    Let $f \in \mathcal{L}_2(\mathbb{R}^n)$, and $(R, x) \in SO(n) \times \mathbb{R}^{n-1}$.
+
+\begin{align*}
+    \mathscr{P}f(R,{\bf x}) &= \mathscr{P}_Rf({\bf x}) := \int_{\infty}^{\infty} f(R^\top [{\bf x} : z]) dz \\
+\end{align*}
+provided the integral exists.
+\end{definition}
+
+Note that, as stated in \cite[Remark~2.3]{yun2025}, whenever 
+${\bf P^*}_{R_1}({\bf x_1}) = {\bf P^*}_{R_2}({\bf x_2}) \in {\bf r}_1^\perp$ and ${\bf r}_1 = \pm {\bf r}_2$,
+we have $\mathscr{P}_{R_1}f({\bf x}_1)  = \mathscr{P}_{R_2}f({\bf x}_2)$. 
+
+
+\subsection{RKHS definition}
+
+For a Hilbert space $\mathbb{H}$ of real-valued functions $f$ defined on the set $E$, for each 
+$z \in E$ we could consider a point-evaluation functional $L_z(f) := f(z)$. Assume $\mathbb{H}$ is such a Hilbert space that we can define such a set of $L_z$ satisfying
+$L_z(f)$ is bounded for all $z \in E, f \in \mathbb{H}$. (This simplification narrows our definition to not be a full, general description of the RKHS, but rather a subclass of 
+RKHSs.) For a reproducing kernel Hilbert space, the idea is that
+For each point $z \in E$, there is a corresponding function $k_z \in \mathbb{H}$ called a generator, which performs point evaluation via the inner product:
+\begin{align*}
+\langle f, k_z  \rangle_{\mathbb{H}} = L_z(f) = f(z)
+\end{align*}
+for all $f \in \mathbb{H}$. Then, the reproducing kernel  $K: E \times E \to \mathbb{R}$ is defined as 
+\begin{align*}
+    K(\cdot, z) := k_z(\cdot).
+\end{align*}
+
+
+\begin{definition}[{\cite[Definition~3.1]{yun2025}} Reproducing Kernel Hilbert Space]
+\label{def:RKHS}
+We say that $K: E \times E \to \mathbb{R}$ is a reproducing kernel for $\mathbb{H}$ if the following hold:
+\begin{itemize}
+\item For each point $z \in E$, a generator $k_z(\cdot) := K(\cdot, z)$ exists in $\mathbb{H}$.
+\item $K$ satisfies the \textit{reproducing property}: for any $f \in \mathbb{H}$, point evaluation at $z \in E$ is given by $f(z) = \langle f, k_z \rangle _\mathbb{H}$.
+\end{itemize}
+A Hilbert space equipped with a reproducing kernel is a RKHS.
+\end{definition}
+
+
+\begin{theorem} 
+Reproducing kernels are symmetric and positive definite.
+\end{theorem}
+
+\begin{proof}
+For any ${\bf z}, {\bf y} \in E$,
+
+\begin{align*}
+K({\bf z}, {\bf y}) = k_{\bf y}({\bf z}) &= \langle k_{\bf y} , k_{\bf z} \rangle _{\mathbb{H}} \\
+&= \langle k_{\bf z} , k_{\bf y} \rangle _{\mathbb{H}} \tag{by symmetry of inner product} \\
+&= K({\bf y}, {\bf z}).
+\end{align*}
+
+For any $\{c_i\}_{i=1}^n \subset \mathbb{R}$, $\{x_i\}_{i=1}^n$, $d \leq n$, 
+
+\begin{align*}
+\sum_{i=1}^d \sum_{j=1}^d c_i c_j K(x_i, x_j) &= \sum_{i=1}^d \sum_{j=1}^d c_i c_j \langle k_{x_i}, k_{x_j} \rangle_{\mathbb{H}} \\
+&= \biggl \langle \sum_{i=1}^d c_i k_{x_i} , \sum_{j=1}^d c_j k_{x_j} \biggr \rangle_{\mathbb{H}} \tag{by linearity of $\langle \cdot , \cdot \rangle _{\mathbb{H}}$} \\
+&= \biggl \lVert \sum_{i=1}^d c_i k_{x_i} \biggr \rVert_{\mathbb{H}} ^2 \geq 0, \tag{by definition of norm} \\
+\end{align*}
+
+which is the definition of a positive definite kernel. %\cite{}
+\end{proof}
+
+
+\vspace{15pt}
+
+\begin{theorem}[Moore-Aronszajn] 
+\label{thm:MA} 
+Conversely, any symmetric positive definite kernel induces a unique RKHS, denoted $\mathbb{H}(K)$.
+\end{theorem} %(SOURCE: Aronszaj, Rudin)
+
+%\begin{proof} 
+%(see Aronszajn, or Rudin's Functional Analysis.) 
+%\end{proof}
+
+Then we can get into \textit{induced kernels}, for which 
+$K(z_1, z_2) = \langle T(z_1), T(z_2) \rangle_{\mathbb{H}}$,
+where $T$ is some \textit{feature map} $T:E \to \mathbb{H}$. 
+The canonical feature map is $K(z_1, z_2) = \langle k_{z_1}, k_{z_2} \rangle_{\mathbb{H}}$, with $T(z) := k_{z}(\cdot)$.
+
+
+\begin{definition}[Induced kernel]
+For a reproducing kernel $K: \mathbb{B}^{n} \times \mathbb{B}^{n} \to \mathbb{R}$ and an orientation $R \in SO(n)$, 
+a kernel $\tilde{K}^R: \mathbb{B}^{n-1} \times \mathbb{B}^{n-1} \to \mathbb{R}$, 
+
+\begin{align*} 
+\tilde{K}^R({\bf x}_1, {\bf x}_2) := \int_{I_{||{\bf x}_2||}} \int_{I_{||{\bf x}_1||}} K(R^\top[{\bf x}_1: z_1], R^\top[{\bf x}_2: z_2]) dz_1 dz_2 
+\end{align*}
+is induced. 
+\end{definition}
+
+Notice that this formulation is performing the X-ray projection (in the direction $R$) on each component. $\tilde{K}^R = (\mathscr{P}_R \times \mathscr{P}_R)K$. If we 
+require $K: \mathbb{B}^{n} \times \mathbb{B}^{n} \to \mathbb{R}$ be continuous, then (since $\mathbb{B}^{n}$ is compact), $K$ is bounded and 
+the above integral is well-defined for all $x_1, x_2 \in \mathbb{B}^{n-1}$. %\cite{yun 3.??}
+
+\begin{proposition} %[Yun \& Panaretos, proposition 3.3] 
+\label{prop:Y3.3}
+if $K$ is strictly positive definite, then the restriction of $\tilde{K}^R$ to the interior of $B^{n-1}$ is also strictly positive definite.
+\end{proposition}
+(See %\cite[6.???]{yunsupp} for proof).
+
+
+\begin{proposition} 
+For ${\bf z} = R^{\top}[{\bf x} : z]$, the generator $\tilde{k}_{\bf z}^R(\cdot)$ corresponding to $\tilde{K}^R$ is $\tilde{K}^R(\cdot, {\bf x})$.
+\begin{align*} 
+\tilde{k}_z^R(\cdot) = \tilde{K}^R(\cdot, {\bf x}) = \int_{I_{||x||}} \int_{I_{||\cdot||}} K(R^{\top}[\cdot : z_1], R^{\top}[{\bf x}: z_2]) dz_1 dz_2 
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+Since $\tilde{K}$ is positive definite by \Cref{prop:Y3.3}, it is the unique reproducing kernel for $\mathbb{H}(\tilde{K})$ by \Cref{thm:MA}, 
+and so by \Cref{def:RKHS} we define the generator $\tilde{k}_{\bf z}^R(\cdot)$ as such. 
+\end{proof}
+
+\subsection{Kernel decomposition}
+
+For any function $f$, we can split it into $f = f_R + f_{\perp}$. %(By the Riesz representation theorem. (???) See %(SOURCE: Rudin).)
+
+Analogous to the splitting of ${\bf z}$ with respect to the range and null space of ${\bf P}^*_R$ in section 1, 
+
+any function $f$ can be decomposed into $ \oplus $ 
+
+
+
+Theorem 3.4 from \cite{yun2025} states 
+\begin{theorem}
+(theorem 3.4 from yun and panaretos)
+\end{theorem}
+
+%The projection $\mathcal{P}_{\bf F}^{\bf R}f$ onto $\mathbb{H}_{\bf F}^{\bf R}$ ...
+
+\subsection{Representer theorem}
+%\subsection{Risk functional}
+Let's define an empirical risk functional. Another name for it could be "(empirical) regularized loss functional." 
+
+\begin{definition}[Empirical risk functional] %\cite{}
+    an empirical risk functional $L(f)$ is defined as 
+    \begin{align*}
+        L(f) = \mathbb{E}({(x_i, y_i, f(x_i))}_{i=1}^k) + g(\Vert f \Vert),
+    \end{align*}
+where \begin{itemize}
+    \item ${(x_i, y_i)}_{i=1}^k$ is an observed dataset with $k$ data points,
+    \item $\mathbb{E}$ is an error function, and
+    \item $r(f)$ is a non-decreasing regularization term.
+\end{itemize}
+\end{definition}
+
+Given a sample data set, a function measuring error between data points, and also a regularization term, we seek to find 
+some optimal function $\hat{f}$ such that the regularized error is minimized when we apply $\hat{f}$ to the same inputs as the dataset, measure the 
+error between what we actually recorded and what $\hat{f}$ produces, and then also regularize.
+
+For this application, we will use mean squared error and Tikhonov regularization. Thus
+
+\begin{align}
+ \hat{L}(f) = \sum_{i=1}^k (y_i - f(x_i))^2  + \nu||f||_{\mathbb{H(\tilde{K})}}.
+\end{align}
+
+%\representer theorem
+%(just restate everything from y&p, pretty much)
+%representer theorem gives that, for any RKHS, an empirical risk function can be minimized by taking a linear combination
+%   of the kernel evaluated at the observed data points.
+
+%\begin{align}
+%   \hat{f} &= \sum_{ij = 1}^{NM} \alpha_{ij} \mathscr{P}^*_{R_i} \tilde{k}_{{\bf x}_j}^{R_i}
+%\end{align}
+
+%\subsection{Vectorization, Gram matrix}
+Define the vectorizations \begin{align*}
+{\bf \alpha} &= \operatorname{Vec}[\alpha_{ij}] \in \mathbb{R}^{NM}, \\
+{\bf W} &= \left[w_{ij, i'j'} = \langle \mathscr{P}^*_{R_i}\tilde{k}^{R_i}_{{\bf x}_j}, \mathscr{P}^*_{R_i'}\tilde{k}^{R_i'}_{{\bf x}_j'} \rangle \right]
+\end{align*}
+
+${\bf W}$ is the Gram matrix. Note that by %\Cref{},
+
+\begin{align*}
+    w_{ij, i'j'} &= \\
+    &= \int \int K(R^\top[x_1: z_1] , R^\top[x_2: z_2] dz_1 dz_2
+\end{align*}
+
+
+
+% (the below is messed up)
+% \tilde{K}({\bf x}_i, {\bf x}_j)
+%           &= \sum_{ij = 1}^{NM} \alpha_{ij} \langle \mathscr{P}^*_R{\bf x}_i, {\bf x}_j \rangle
+
+
+% \begin{align*}    
+% {\bf \hat{\alpha}} &=  \operatorname{argmin}_{\bf \alpha} \min_{\hat{f}} 
+% L_0 = \Vert {\bf W \alpha}^0 = {\bf W \alpha} \Vert^2 + NM\sigma^2 \\
+%\end{align*}
+
+
+\subsection{Normal equations, penalized MLE}
+% by (...), we can use the gram matrix to construct the normal equations and solve the linear regression problem.
+\begin{align*}
+{\bf W \hat{\alpha}}^0 = {\bf W Y} &\iff {\bf W \hat{\alpha}} = {\bf W W^\dagger Y} \\
+& \iff \mathcal{P}^{\bf R}_{\bf F} \hat{f}^0 = %(\scrI R F ) - 1(\bfW α\^0) = (\scrI R F ) - 1(\bfW \bfW \dagger \bfY ). 
+\end{align*}
+
+(For justification, see \cite[Theorem~3.8]{yun2025}).
+
+
+%\subsection{Regularization, penalized MLE} (cut this subsection heading, just put it under representaer theorem)
+% Minimizing error corresponds with maximizing likelihood. 
+% regularization, among other things, mitigates overfitting.
+
+\begin{align}
+\hat{L}^\nu (f) = \sum _{i=1} ^N \sum  _{j=1} ^M %(yij  - PRif(\bfx j))2 + \nu \| f\2 | \BbbH (K). 
+\end{align}
+
+By \cite[Theorem~3.9]{yun2025}, the unique minimizer of $\hat{L}^\nu$ is given by  
+$\hat{f}^\nu = \sum_{i=1}^N \sum_{j=1}^M$ 
+
+
+
+%\subsection{MAP}
+
+\subsection{Gaussian kernel}
+% Gaussian kernel is positive definite, i.e it is a RK
+% Gram matrix elements have closed form solution $\exp(\gamma||x_1 - x_2||)$
+% Kernel width paramater lets us trades smoothness for sharpness;
+%       capped above by detector spacing. Analogous to Nyquist.
+Aside from the boundedness of $L_z$ assumption we made at the beginning, we have not yet constrained ourselves to any 
+particular choice of kernel $K$. Now let us choose $K$ to be the Gaussian kernel
+
+\begin{align*}
+    K(\hat{k},) = \exp(-\gamma \Vert \Vert^2)
+\end{align*}
+
+Then, the elements of $\bf W$ have a closed form that is conducive to numerical computation. One big advantage of the 
+RKHS framework is that for a fixed detector/angle array, the Gram matrix can be precomputed, and reused for subsequent scans.
+%This is because... (demonstrate that W does not depend on f).
+
+
+\subsection{Cross-Validation, parameters $(\gamma, \nu, \sigma^2)$}
+% now we use cross-validation to determine the paramater values which maximize the likelihood. 
+% CV involves partitioning the dataset, and then withholding certain subsets, running the model on the leftovers,
+%   developing a working model, and then testing it against some of the withheld values. Adjust, repeat, and continue
+%   until the parameters are as optimized as possible.
+
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
+
+\section{RKHS with shot noise. KR-PG model} %Status: (7% done)
+
+\subsection{Shot noise}
+%state the low-dose scenario, and explain quantum mottling/shot noise.
+%explain why our model is contrived and not realistic (...or why not?)
+
+%\subsection{Deriving KR-Poisson, summary}
+% we can derive KR-Poisson, quick informal rundown, 1 paragraph of prose.
+% 
+
+\subsection{Derivation of penalized MLE for KR-PG}
+%negative log likelihood
+%negative binomial distribution
+%delta method (\cite{})
+%\subsection{Risk functional, representer theorem}
+%\subsection{Normal equations}
+
+\subsection{Fisher scoring / IRLS}
+%explanation of Fisher scoring, why we're using gamma gain instead of gaussian noise
+
+\subsection{Cross-validation}
+%KR-PG contains both the KR and KR-Poisson models, for $I_0=$High and $\sigma^2=0$, respectively.
+
+
+
+
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
+
+\section{Experiment} %Status: (40% done, not typed yet but done.)
+
+\subsection{Experimental design}
+%models: 
+%   FBP-WienerOracle  
+%   KR
+%   KR-PG
+%   (other models, maybe?: FBP-Ramp, KR-Untuned, KR-Res.)
+
+%images: Shepp-phantom, Chest-ct, (other images?)
+
+%noise levels:
+%   Gaussian: 
+%   Poisson:
+
+%I_0 dosage levels: 
+
+%error functions: NRMSE, PSNR-HVS
+%   (get rid of MSE and relative error)
+
+\subsection{Results}
+% lots of pictures.
+% 1 good table (or a few), instead of a bunch of flimsy ones.
+% conclusions
+
+\subsection{Discussion}
+%hardware limitations
+%extra time in CV vs increased image accuracy, at same dose
+Relevance of our constructed scenario aside, we have constructed a model which far outperforms FBP and slightly
+outperforms KR in the measure of image reconstruction accuracy. Our method involves a non-linear, far more computationally-intensive
+Cross-validation step compared to KR. However, a tradeoff which decreases patient radiation exposure seems
+highly worthwhile, even if the cost in increased compute is great.
+
+There appears to be ample room for increased accuracy of the model, (see the below section on KR-Residual). The other axis of 
+improvement, increased computational efficiency, seems trickier.
+
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
+
+\section{Further topics} %Status: (30% done)
+%LITERALLY JUST CUT THIS ENTIRE SECTION IF TIME IS GETTING SHORT.
+
+\subsection{KR-Res model} 
+%(maybe just give this 4-5 sentences/one paragraph, instead of a whole subsection?)
+    % idea, derivation
+    % impracticality of each of the two options: 
+    %   separate pilot and refinement scans on breathing (moving) subjects, or
+    %   unnecesary dosage from unused scans 
+    %   (unless "unused" scans still give us information; and make reconstruction better by NOT including them?)
+    % improved efficiency CV, surrogate tuning
+    % stacked bar chart for runtime of each stage, comparing between methods.
+    % edge masking from data, vary \gamma on one image.
+    % variable I_0 (bowtie). Instead of doing additional scans very close to ROI, 
+    %   just do a stronger scan.
+
+\subsection{Other topics} 
+%(One paragraph; a couple sentences each)
+    % Switching geometry to cone beam, 3d x-ray, is fairly simple to switch to from parallel beam. 
+    %       just need to use general bivariate-normal formula. (since detector angle is now a variable.) 
+    %       Much simpler than in the l_2 setting, where the entire inversion method needs to be re-derived.
+    % stability
+    % on-detector gaussian noise
+    % other physical factors in low dose: scatter, cupping, blur, polychromatic beam, etc. 
+    % optimizing for industry-standard hardware (detectors and computation), instead of my cheap laptop
+    % approximate kernel methods, to speed up CV, maybe bridge gap between KR-PG and KR compute time?
+    % state of the art (post-processing, iterative methods, deep learning, etc)
+    % 
+    % sampling theory, nyquist condition
+    % "band-limiting" as it relates to RKHS kernel width
+    % KR is a weiner filter, in terms of the kernel (MSE minimizer)
+    % generalized Radon transform, symmetric spaces
+    % etc.
+
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+%-------------------------------------------------------------- 
+\newpage
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\section*{} 
+%link to Yun and Panaretos github
+%link to my github
+%link to data sources
+
+\end{document}

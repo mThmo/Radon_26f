@@ -1,0 +1,26 @@
+01:22:38  start: γ2 = γ1 / 2^2.0, c ∈ [0.0, 0.015625, 0.0625, 0.25, 1.0], threads=8, filter="^(chest_lodopab_s0|chest_lodopab_s30|chest_ultra_low_s30|shepp_logan_ultra_low_s30)$"
+01:23:30  [chest_lodopab_s30] c=0 (PG)   ω=2^0.0   CV -1.32882 | NRMSE 0.1636  edge 0.2473  smooth 0.1032  PSNR-HVS 17.69
+01:24:10  [chest_lodopab_s30] c=2^-6     ω=2^0.0   CV -1.32970 | NRMSE 0.1636  edge 0.2473  smooth 0.1032  PSNR-HVS 17.70
+01:24:52  [chest_lodopab_s30] c=2^-4     ω=2^0.0   CV -1.33172 | NRMSE 0.1635  edge 0.2471  smooth 0.1033  PSNR-HVS 17.70
+01:25:30  [chest_lodopab_s30] c=2^-2     ω=2^0.0   CV -1.33526 | NRMSE 0.1636  edge 0.2465  smooth 0.1039  PSNR-HVS 17.70
+01:26:15  [chest_lodopab_s30] c=2^0      ω=2^0.5   CV -1.33771 | NRMSE 0.1642  edge 0.2498  smooth 0.1018  PSNR-HVS 17.65
+01:26:16  [chest_lodopab_s30] CV picks c=2^0: NRMSE 0.1642 vs plain KR-PG 0.1636 (+0.4%); edge 0.2498 vs 0.2473; smooth 0.1018 vs 0.1032; 217 s
+01:27:40  [shepp_logan_ultra_low_s30] c=0 (PG)   ω=2^-3.0  CV -0.69815 | NRMSE 0.3942  edge 0.4082  smooth 0.3681  PSNR-HVS 15.14
+01:28:25  [shepp_logan_ultra_low_s30] c=2^-6     ω=2^-3.0  CV -0.69911 | NRMSE 0.3943  edge 0.4080  smooth 0.3687  PSNR-HVS 15.14
+01:28:58  [shepp_logan_ultra_low_s30] c=2^-4     ω=2^-3.0  CV -0.70133 | NRMSE 0.3946  edge 0.4077  smooth 0.3704  PSNR-HVS 15.13
+01:29:33  [shepp_logan_ultra_low_s30] c=2^-2     ω=2^-2.5  CV -0.70763 | NRMSE 0.3911  edge 0.4122  smooth 0.3507  PSNR-HVS 15.23
+01:30:13  [shepp_logan_ultra_low_s30] c=2^0      ω=2^-2.0  CV -0.71097 | NRMSE 0.3912  edge 0.4158  smooth 0.3436  PSNR-HVS 15.23
+01:30:14  [shepp_logan_ultra_low_s30] CV picks c=2^0: NRMSE 0.3912 vs plain KR-PG 0.3942 (-0.7%); edge 0.4158 vs 0.4082; smooth 0.3436 vs 0.3681; 216 s
+01:31:05  [chest_ultra_low_s30] c=0 (PG)   ω=2^-1.0  CV -0.80006 | NRMSE 0.1916  edge 0.2802  smooth 0.1308  PSNR-HVS 16.13
+01:31:48  [chest_ultra_low_s30] c=2^-6     ω=2^-1.0  CV -0.80036 | NRMSE 0.1916  edge 0.2802  smooth 0.1308  PSNR-HVS 16.13
+01:32:32  [chest_ultra_low_s30] c=2^-4     ω=2^-1.0  CV -0.80106 | NRMSE 0.1916  edge 0.2801  smooth 0.1309  PSNR-HVS 16.13
+01:33:18  [chest_ultra_low_s30] c=2^-2     ω=2^-1.0  CV -0.80229 | NRMSE 0.1917  edge 0.2798  smooth 0.1314  PSNR-HVS 16.13
+01:34:05  [chest_ultra_low_s30] c=2^0      ω=2^-0.5  CV -0.80304 | NRMSE 0.1912  edge 0.2826  smooth 0.1276  PSNR-HVS 16.14
+01:34:05  [chest_ultra_low_s30] CV picks c=2^0: NRMSE 0.1912 vs plain KR-PG 0.1916 (-0.2%); edge 0.2826 vs 0.2802; smooth 0.1276 vs 0.1308; 230 s
+01:34:59  [chest_lodopab_s0] c=0 (PG)   ω=2^-0.5  CV -1.42367 | NRMSE 0.1603  edge 0.2198  smooth 0.1230  PSNR-HVS 17.87
+01:35:43  [chest_lodopab_s0] c=2^-6     ω=2^-0.5  CV -1.42723 | NRMSE 0.1602  edge 0.2194  smooth 0.1230  PSNR-HVS 17.88
+01:36:36  [chest_lodopab_s0] c=2^-4     ω=2^-0.5  CV -1.43500 | NRMSE 0.1599  edge 0.2187  smooth 0.1231  PSNR-HVS 17.89
+01:37:22  [chest_lodopab_s0] c=2^-2     ω=2^0.0   CV -1.45425 | NRMSE 0.1568  edge 0.2198  smooth 0.1161  PSNR-HVS 18.09
+01:38:04  [chest_lodopab_s0] c=2^0      ω=2^0.5   CV -1.46871 | NRMSE 0.1549  edge 0.2193  smooth 0.1126  PSNR-HVS 18.20
+01:38:04  [chest_lodopab_s0] CV picks c=2^0: NRMSE 0.1549 vs plain KR-PG 0.1603 (-3.4%); edge 0.2193 vs 0.2198; smooth 0.1126 vs 0.1230; 237 s
+01:38:05  ALL DONE

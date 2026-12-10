@@ -1,0 +1,16 @@
+14:06:44  start: 9 images × 4 levels × 2 seeds, threads 8
+14:06:53  [chest_bench_lodopab_s30_seed1] I0 4096, σ 0.0631, p_max 7, 8192 rays, γmax 2^11.0
+14:06:57  [chest_bench_lodopab_s30_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.1830 (edge 0.2461, smooth 0.1442)  PSNR-HVS 16.72  filter=local5+hann1.0
+14:10:02  [chest_bench_lodopab_s30_seed1] KR        114 s (+Gram  70 s)  NRMSE 0.1728 (edge 0.2645, smooth 0.1051)  PSNR-HVS 17.09  log2γ=8.0 log2ν=-5.0
+14:20:04  [chest_bench_lodopab_s30_seed1] KR-PG     602 s (+Gram   0 s)  NRMSE 0.1636 (edge 0.2473, smooth 0.1032)  PSNR-HVS 17.69  log2γ=9.0 log2ω=0.0
+14:20:24  [chest_bench_lodopab_s0_seed1] I0 4096, σ 0.0000, p_max 7, 8192 rays, γmax 2^11.0
+14:20:26  [chest_bench_lodopab_s0_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.1812 (edge 0.2431, smooth 0.1431)  PSNR-HVS 16.83  filter=local5+hann1.0
+14:23:30  [chest_bench_lodopab_s0_seed1] KR        107 s (+Gram  76 s)  NRMSE 0.1707 (edge 0.2642, smooth 0.1005)  PSNR-HVS 17.19  log2γ=8.0 log2ν=-5.0
+14:29:35  [chest_bench_lodopab_s0_seed1] KR-PG     365 s (+Gram   0 s)  NRMSE 0.1640 (edge 0.2173, smooth 0.1318)  PSNR-HVS 17.63  log2γ=11.0 log2ω=-1.0
+14:29:37  [chest_bench_ultra_low_s30_seed1] I0 1000, σ 0.1276, p_max 7, 8192 rays, γmax 2^11.0
+14:29:39  [chest_bench_ultra_low_s30_seed1] FBP         1 s (+Gram   0 s)  NRMSE 0.2029 (edge 0.2722, smooth 0.1605)  PSNR-HVS 15.75  filter=spectral
+14:32:26  [chest_bench_ultra_low_s30_seed1] KR        104 s (+Gram  63 s)  NRMSE 0.1957 (edge 0.2899, smooth 0.1299)  PSNR-HVS 15.92  log2γ=8.0 log2ν=-3.0
+14:47:41  [chest_bench_ultra_low_s30_seed1] KR-PG     914 s (+Gram   0 s)  NRMSE 0.1916 (edge 0.2803, smooth 0.1308)  PSNR-HVS 16.13  log2γ=8.0 log2ω=-1.0
+14:47:43  [chest_bench_ultra_low_s0_seed1] I0 1000, σ 0.0000, p_max 7, 8192 rays, γmax 2^11.0
+14:47:45  [chest_bench_ultra_low_s0_seed1] FBP         2 s (+Gram   0 s)  NRMSE 0.2006 (edge 0.2794, smooth 0.1500)  PSNR-HVS 15.85  filter=local5+hann0.7
+14:48:01  stopped for the low-resolution run (scheduler)

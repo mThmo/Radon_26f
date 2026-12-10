@@ -1,0 +1,32 @@
+[ Info: Gram matrix M=80 N=40
+[ Info: shepp_logan I0=30.0
+[ Info: shepp_logan I0=300.0
+[ Info: circles1 I0=30.0
+[ Info: circles1 I0=300.0
+[ Info: circles2 I0=30.0
+[ Info: circles2 I0=300.0
+[ Info: circles3 I0=30.0
+[ Info: circles3 I0=300.0
+[ Info: done
+shepp_logan  I0=  30 | ramp 1.081 wien 0.619 FBPbest 0.614 | Gauss 0.587 | Poisson 0.578 | PG 0.577  (rel. RMSE, mean of 3 draws; σ²cv=0.1)
+shepp_logan  I0= 300 | ramp 0.726 wien 0.544 FBPbest 0.542 | Gauss 0.495 | Poisson 0.477 | PG 0.485  (rel. RMSE, mean of 3 draws; σ²cv=0.1)
+circles1     I0=  30 | ramp 1.632 wien 0.459 FBPbest 0.434 | Gauss 0.506 | Poisson 0.472 | PG 0.464  (rel. RMSE, mean of 3 draws; σ²cv=0.01)
+circles1     I0= 300 | ramp 0.736 wien 0.365 FBPbest 0.351 | Gauss 0.326 | Poisson 0.331 | PG 0.345  (rel. RMSE, mean of 3 draws; σ²cv=0.01)
+circles2     I0=  30 | ramp 0.967 wien 0.326 FBPbest 0.313 | Gauss 0.379 | Poisson 0.349 | PG 0.346  (rel. RMSE, mean of 3 draws; σ²cv=0.01)
+circles2     I0= 300 | ramp 1.060 wien 0.210 FBPbest 0.196 | Gauss 0.287 | Poisson 0.195 | PG 0.240  (rel. RMSE, mean of 3 draws; σ²cv=0.01)
+circles3     I0=  30 | ramp 1.250 wien 0.531 FBPbest 0.518 | Gauss 0.502 | Poisson 0.520 | PG 0.513  (rel. RMSE, mean of 3 draws; σ²cv=0.01)
+circles3     I0= 300 | ramp 0.652 wien 0.442 FBPbest 0.435 | Gauss 0.374 | Poisson 0.397 | PG 0.385  (rel. RMSE, mean of 3 draws; σ²cv=0.01)
+
+OVERALL mean relative RMSE (± sd of per-run paired difference vs KR-PG)
+I0=  30 ramp    1.232   diff vs PG +0.757 ± 0.267  (n=12)
+I0=  30 wiener  0.484   diff vs PG +0.009 ± 0.026  (n=12)
+I0=  30 fbp     0.470   diff vs PG -0.005 ± 0.030  (n=12)
+I0=  30 g       0.494   diff vs PG +0.018 ± 0.022  (n=12)
+I0=  30 po      0.480   diff vs PG +0.005 ± 0.003  (n=12)
+I0=  30 pg      0.475   diff vs PG +0.000 ± 0.000  (n=12)
+I0= 300 ramp    0.794   diff vs PG +0.430 ± 0.247  (n=12)
+I0= 300 wiener  0.390   diff vs PG +0.026 ± 0.039  (n=12)
+I0= 300 fbp     0.381   diff vs PG +0.017 ± 0.043  (n=12)
+I0= 300 g       0.371   diff vs PG +0.007 ± 0.027  (n=12)
+I0= 300 po      0.350   diff vs PG -0.014 ± 0.022  (n=12)
+I0= 300 pg      0.364   diff vs PG +0.000 ± 0.000  (n=12)

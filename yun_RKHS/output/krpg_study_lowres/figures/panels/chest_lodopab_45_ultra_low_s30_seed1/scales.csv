@@ -1,0 +1,8 @@
+panel,colormap,lo,hi
+truth,grays,0.0,9.634524583816528
+FBP,grays,0.0,9.634524583816528
+error_FBP,inferno,0.0,2.408631145954132
+KR,grays,0.0,9.634524583816528
+error_KR,inferno,0.0,2.408631145954132
+KR-PG,grays,0.0,9.634524583816528
+error_KR-PG,inferno,0.0,2.408631145954132

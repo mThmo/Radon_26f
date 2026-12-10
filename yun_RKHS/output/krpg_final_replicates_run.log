@@ -1,0 +1,18 @@
+start: 2 images × 1 levels × 3 seeds, threads 8
+[chest_bench_lodopab_s30_seed2] I0 4096, σ 0.0631, p_max 7, 8192 rays, γmax 2^11.0
+[chest_bench_lodopab_s30_seed2] FBP         5 s (+Gram   0 s)  NRMSE 0.1836 (edge 0.2650, smooth 0.1289)  PSNR-HVS 16.69  filter=local5+hann0.7
+[chest_bench_lodopab_s30_seed2] KR        156 s (+Gram 102 s)  NRMSE 0.1687 (edge 0.2504, smooth 0.1114)  PSNR-HVS 17.39  log2γ=9.0 log2ν=-5.0
+[chest_bench_lodopab_s30_seed2] KR-PG     635 s (+Gram   0 s)  NRMSE 0.1658 (edge 0.2435, smooth 0.1122)  PSNR-HVS 17.55  log2γ=9.0 log2ω=-1.0
+[shepp_logan_lodopab_s30_seed2] I0 4096, σ 0.0418, p_max 5, 8192 rays, γmax 2^11.0
+[shepp_logan_lodopab_s30_seed2] FBP         2 s (+Gram   0 s)  NRMSE 0.4182 (edge 0.4377, smooth 0.3812)  PSNR-HVS 14.50  filter=local5+hann1.0
+[shepp_logan_lodopab_s30_seed2] KR        100 s (+Gram  66 s)  NRMSE 0.3625 (edge 0.3858, smooth 0.3169)  PSNR-HVS 16.09  log2γ=11.0 log2ν=-9.0
+[shepp_logan_lodopab_s30_seed2] KR-PG     782 s (+Gram   0 s)  NRMSE 0.3608 (edge 0.3851, smooth 0.3133)  PSNR-HVS 16.16  log2γ=11.0 log2ω=-3.0
+[chest_bench_lodopab_s30_seed3] I0 4096, σ 0.0631, p_max 7, 8192 rays, γmax 2^11.0
+[chest_bench_lodopab_s30_seed3] FBP         2 s (+Gram   0 s)  NRMSE 0.1879 (edge 0.2683, smooth 0.1346)  PSNR-HVS 16.52  filter=local5+hann0.7
+[chest_bench_lodopab_s30_seed3] KR         97 s (+Gram  68 s)  NRMSE 0.1674 (edge 0.2499, smooth 0.1090)  PSNR-HVS 17.44  log2γ=9.0 log2ν=-5.0
+[chest_bench_lodopab_s30_seed3] KR-PG     527 s (+Gram   0 s)  NRMSE 0.1657 (edge 0.2442, smooth 0.1112)  PSNR-HVS 17.56  log2γ=9.0 log2ω=-1.0
+[shepp_logan_lodopab_s30_seed3] I0 4096, σ 0.0418, p_max 5, 8192 rays, γmax 2^11.0
+[shepp_logan_lodopab_s30_seed3] FBP         2 s (+Gram   0 s)  NRMSE 0.4192 (edge 0.4373, smooth 0.3853)  PSNR-HVS 14.47  filter=local5+hann1.0
+[shepp_logan_lodopab_s30_seed3] KR        103 s (+Gram  68 s)  NRMSE 0.3603 (edge 0.3849, smooth 0.3119)  PSNR-HVS 16.17  log2γ=11.0 log2ν=-9.0
+[shepp_logan_lodopab_s30_seed3] KR-PG     666 s (+Gram   0 s)  NRMSE 0.3600 (edge 0.3840, smooth 0.3130)  PSNR-HVS 16.18  log2γ=11.0 log2ω=-3.0
+ALL DONE
